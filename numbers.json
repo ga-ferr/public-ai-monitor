@@ -1,0 +1,2059 @@
+{
+ "release": "v0.1-alpha",
+ "status": "exploratory: no coded figure has been validated by people",
+ "review_status": "pre_right_of_reply",
+ "source_basis": "published_atrs_2026-12-13",
+ "source": {
+  "register": "UK Algorithmic Transparency Recording Standard, GOV.UK",
+  "snapshot": "2026-12-13",
+  "records": 162
+ },
+ "coding": {
+  "first": "Anthropic Claude (Opus 5.6), 26 and 27 December 2026",
+  "second": "Google Gemini 4 Neon, evidence on 26 December 2026 and core facts on 27 December 2026",
+  "settlement": "27 December 2026, by the same automated model family as the first-pass coding, with both codings in view",
+  "human_validation": "pending"
+ },
+ "body_frame": {
+  "audited": 1241,
+  "audited_by_nation": {
+   "UK": 349,
+   "England": 317,
+   "Scotland": 161,
+   "Wales": 233,
+   "Northern Ireland": 181
+  },
+  "in_scope": 697,
+  "in_scope_before_the_functional_filter": 773,
+  "excluded": 544,
+  "excluded_at_listing": 468,
+  "excluded_by_functional_filter": 76,
+  "excluded_by_function": {
+   "health service body or health regulator": 21,
+   "commercial trading or infrastructure corporation": 17,
+   "police or fire service, or a body that oversees or serves one": 12,
+   "school, college or university": 9,
+   "legislative commission, audit office, ombudsman or advisory body": 8,
+   "court, tribunal or parole administration": 6,
+   "ministerial office counted with the Cabinet Office": 2,
+   "predecessor of a body already counted": 1
+  },
+  "strata": {
+   "core_executive": {
+    "label": "Departments, executive agencies and devolved governments",
+    "snapshot_introduced": "0.1",
+    "bodies": 119,
+    "by_nation": {
+     "UK": 73,
+     "England": 0,
+     "Scotland": 21,
+     "Wales": 6,
+     "Northern Ireland": 19
+    }
+   },
+   "exec_ndpb_clean": {
+    "label": "Executive NDPBs and other arm's-length bodies that pass the functional filter",
+    "snapshot_introduced": "1.0",
+    "bodies": 196,
+    "by_nation": {
+     "UK": 97,
+     "England": 0,
+     "Scotland": 40,
+     "Wales": 14,
+     "Northern Ireland": 45
+    }
+   },
+   "principal_council": {
+    "label": "Principal councils",
+    "snapshot_introduced": "1.0",
+    "bodies": 382,
+    "by_nation": {
+     "UK": 0,
+     "England": 317,
+     "Scotland": 32,
+     "Wales": 22,
+     "Northern Ireland": 11
+    }
+   }
+  },
+  "snapshots": {
+   "0.1": 119,
+   "1.0": 697
+  },
+  "in_scope_by_nation": {
+   "UK": 170,
+   "England": 317,
+   "Scotland": 93,
+   "Wales": 42,
+   "Northern Ireland": 75
+  },
+  "note": "UK stands for bodies on GOV.UK's list of organisations. Councils in England are counted under England; the other nations' bodies come from their own lists."
+ },
+ "atrs_audit": {
+  "records": 162,
+  "metadata_organisations": 37,
+  "templates": {
+   "1.1": 7,
+   "2.1": 4,
+   "3.0": 89,
+   "4.0": 62
+  },
+  "version_labels": {
+   "v3.0": 66,
+   "v4.0": 59,
+   "3.0": 14,
+   "v3": 8,
+   "v1.1": 7,
+   "v2.1": 4,
+   "4": 2,
+   "4.0": 2
+  },
+  "fields": {
+   "mapped_rows": 7947,
+   "absent_slots": 363,
+   "records_with_an_absent_slot": 50,
+   "absent_by_reason": {
+    "section_absent": 198,
+    "no_supplier": 140,
+    "no_heading_in_source": 25
+   },
+   "unattached_lines": 1
+  },
+  "owner_check": {
+   "match": 72,
+   "related_org": 51,
+   "outside_govuk_match": 13,
+   "related_via_successor": 13,
+   "differs": 8,
+   "near_match": 3,
+   "outside_govuk_unverified": 2
+  },
+  "owner_same_as_metadata": {
+   "n": 72,
+   "of": 162,
+   "percent": 44.4
+  },
+  "owner_outcome": {
+   "listed": 152,
+   "unresolved": 7,
+   "not_in_lists": 3
+  },
+  "owner_on_register": {
+   "n": 152,
+   "of": 162,
+   "percent": 93.8
+  },
+  "owner_stratum": {
+   "core_executive": 101,
+   "exec_ndpb_clean": 23,
+   "principal_council": 12,
+   "out_of_scope": 16,
+   "not_on_register": 10
+  },
+  "core_executive_bodies_with_a_record": {
+   "n": 31,
+   "of": 119,
+   "percent": 26.1
+  }
+ },
+ "core_facts": {
+  "records": 162,
+  "tools": 164,
+  "records_by_coding": {
+   "dual_coded_settled": 108,
+   "single_coded": 54
+  },
+  "result": {
+   "all": {
+    "in": 111,
+    "out": 47,
+    "thin": 4
+   },
+   "dual_coded_settled": {
+    "in": 76,
+    "out": 29,
+    "thin": 3
+   },
+   "single_coded": {
+    "in": 35,
+    "out": 18,
+    "thin": 1
+   }
+  },
+  "in_share": {
+   "n": 111,
+   "of": 162,
+   "percent": 68.5
+  },
+  "clause": {
+   "in": {
+    "B-I1": 111
+   },
+   "out": {
+    "B-E1": 32,
+    "B-E3": 12,
+    "supplied": 3
+   },
+   "thin": {
+    "B-E0": 4
+   }
+  },
+  "thin_kind": {
+   "AI-claimed thin record": 2,
+   "unclaimed lead": 2
+  },
+  "census_date": "2026-12-13",
+  "counted_on_census_date": {
+   "lower": 86,
+   "upper": 87,
+   "all": 86,
+   "dual_coded_settled": 64,
+   "single_coded": 22
+  },
+  "in_not_counted_on_census_date": {
+   "total": 25,
+   "pre_deployment": 9,
+   "retired": 4,
+   "term_ended_or_may_have": 12
+  },
+  "technique_family": {
+   "all_records": {
+    "all": {
+     "generative_ai": 56,
+     "other_ml": 51,
+     "predictive_statistics": 8,
+     "rules_or_other": 43,
+     "not_stated": 4
+    },
+    "dual_coded_settled": {
+     "generative_ai": 38,
+     "other_ml": 37,
+     "predictive_statistics": 5,
+     "rules_or_other": 25,
+     "not_stated": 3
+    },
+    "single_coded": {
+     "generative_ai": 18,
+     "other_ml": 14,
+     "predictive_statistics": 3,
+     "rules_or_other": 18,
+     "not_stated": 1
+    }
+   },
+   "in": {
+    "generative_ai": 56,
+    "other_ml": 49,
+    "predictive_statistics": 6,
+    "rules_or_other": 0,
+    "not_stated": 0
+   },
+   "counted_on_census_date": {
+    "generative_ai": 38,
+    "other_ml": 43,
+    "predictive_statistics": 5,
+    "rules_or_other": 0,
+    "not_stated": 0
+   }
+  },
+  "technique_family_by_result": {
+   "generative_ai": {
+    "records": 56,
+    "in": 56,
+    "out": 0,
+    "thin": 0,
+    "counted_on_census_date": 38,
+    "in_not_counted": 18,
+    "percent_of_in_counted": 67.9,
+    "not_counted_because": {
+     "pre_deployment": 7,
+     "retired": 1,
+     "term_ended_or_may_have": 10
+    }
+   },
+   "other_ml": {
+    "records": 51,
+    "in": 49,
+    "out": 2,
+    "thin": 0,
+    "counted_on_census_date": 43,
+    "in_not_counted": 6,
+    "percent_of_in_counted": 87.8,
+    "not_counted_because": {
+     "pre_deployment": 2,
+     "retired": 2,
+     "term_ended_or_may_have": 2
+    }
+   },
+   "predictive_statistics": {
+    "records": 8,
+    "in": 6,
+    "out": 2,
+    "thin": 0,
+    "counted_on_census_date": 5,
+    "in_not_counted": 1,
+    "percent_of_in_counted": 83.3,
+    "not_counted_because": {
+     "pre_deployment": 0,
+     "retired": 1,
+     "term_ended_or_may_have": 0
+    }
+   },
+   "rules_or_other": {
+    "records": 43,
+    "in": 0,
+    "out": 43,
+    "thin": 0,
+    "counted_on_census_date": 0,
+    "in_not_counted": 0,
+    "percent_of_in_counted": null,
+    "not_counted_because": {
+     "pre_deployment": 0,
+     "retired": 0,
+     "term_ended_or_may_have": 0
+    }
+   },
+   "not_stated": {
+    "records": 4,
+    "in": 0,
+    "out": 0,
+    "thin": 4,
+    "counted_on_census_date": 0,
+    "in_not_counted": 0,
+    "percent_of_in_counted": null,
+    "not_counted_because": {
+     "pre_deployment": 0,
+     "retired": 0,
+     "term_ended_or_may_have": 0
+    }
+   }
+  },
+  "census_gap": {
+   "generative_ai_percent": 67.9,
+   "other_ml_percent": 87.8,
+   "points": 19.9,
+   "generative_ai_share_of_those_left_out": {
+    "n": 18,
+    "of": 25,
+    "percent": 72.0
+   }
+  },
+  "uses": {
+   "all_records": {
+    "all": {
+     "party": 87,
+     "public": 70,
+     "internal": 133,
+     "aggregate": 11
+    },
+    "dual_coded_settled": {
+     "party": 55,
+     "public": 48,
+     "internal": 87,
+     "aggregate": 6
+    },
+    "single_coded": {
+     "party": 32,
+     "public": 22,
+     "internal": 46,
+     "aggregate": 5
+    }
+   },
+   "in": {
+    "party": 58,
+    "public": 39,
+    "internal": 93,
+    "aggregate": 6
+   },
+   "counted_on_census_date": {
+    "party": 43,
+    "public": 31,
+    "internal": 73,
+    "aggregate": 4
+   }
+  },
+  "uses_among_in_by_family": {
+   "generative_ai": {
+    "in": 56,
+    "party": 21,
+    "public": 21,
+    "internal": 44,
+    "aggregate": 4
+   },
+   "other_ml": {
+    "in": 49,
+    "party": 31,
+    "public": 18,
+    "internal": 43,
+    "aggregate": 2
+   },
+   "predictive_statistics": {
+    "in": 6,
+    "party": 6,
+    "public": 0,
+    "internal": 6,
+    "aggregate": 0
+   }
+  }
+ },
+ "evidence": {
+  "classes": {
+   "C1": 1,
+   "C2a": 9,
+   "C2b": 1,
+   "C3a": 7,
+   "C3b": 118,
+   "C4": 26
+  },
+  "class_labels": {
+   "C1": "Comparative evaluation with a report named or linked",
+   "C2a": "Comparative evaluation, no report named",
+   "C2b": "Evaluation from user feedback alone",
+   "C3a": "Quantified technical performance in live use",
+   "C3b": "Test on prepared cases, or described test",
+   "C4": "No completed test of the tool reported"
+  },
+  "records": 162,
+  "records_with_an_evaluation": 11,
+  "of_which_name_the_study": 5,
+  "comparative_evaluations": 10,
+  "records_with_a_level": 10,
+  "levels": {
+   "1": 10
+  },
+  "records_above_level_1": 0,
+  "lowest_level_that_supports_a_conclusion": 3,
+  "evaluations_by_class": {
+   "C1": {
+    "records_with_an_evaluation": 1,
+    "of_which_name_the_study": 1
+   },
+   "C2a": {
+    "records_with_an_evaluation": 9,
+    "of_which_name_the_study": 3
+   },
+   "C2b": {
+    "records_with_an_evaluation": 1,
+    "of_which_name_the_study": 1
+   }
+  },
+  "evaluation_studies": 13,
+  "evaluation_outcomes": 14,
+  "direction_of_effect": {
+   "favourable": 10,
+   "mixed": 2,
+   "null": 0,
+   "unfavourable": 1,
+   "not_reported": 1
+  },
+  "direction_by_outcome": {
+   "efficiency": {
+    "favourable": 7,
+    "mixed": 1,
+    "null": 0,
+    "unfavourable": 0,
+    "not_reported": 0
+   },
+   "service": {
+    "favourable": 2,
+    "mixed": 0,
+    "null": 0,
+    "unfavourable": 1,
+    "not_reported": 0
+   },
+   "user_experience": {
+    "favourable": 1,
+    "mixed": 1,
+    "null": 0,
+    "unfavourable": 0,
+    "not_reported": 1
+   }
+  },
+  "direction_by_study_named": {
+   "yes": {
+    "favourable": 3,
+    "mixed": 2,
+    "null": 0,
+    "unfavourable": 1,
+    "not_reported": 1
+   },
+   "no": {
+    "favourable": 7,
+    "mixed": 0,
+    "null": 0,
+    "unfavourable": 0,
+    "not_reported": 0
+   }
+  },
+  "items": {
+   "total": 180,
+   "evaluation_rows": 14,
+   "user_feedback_rows": 15,
+   "technical_test_rows": 151
+  },
+  "tests_with_a_figure": {
+   "total": 50,
+   "at_least_partly_from_live_use": 9,
+   "setting_not_stated": 7
+  },
+  "records_with_an_independent_test": 4,
+  "class_by_result": {
+   "in": {
+    "records": 111,
+    "C1": 1,
+    "C2a": 8,
+    "C2b": 1,
+    "C3a": 7,
+    "C3b": 76,
+    "C4": 18,
+    "records_with_an_evaluation": 10,
+    "of_which_name_the_study": 5
+   },
+   "out": {
+    "records": 47,
+    "C1": 0,
+    "C2a": 1,
+    "C2b": 0,
+    "C3a": 0,
+    "C3b": 38,
+    "C4": 8,
+    "records_with_an_evaluation": 1,
+    "of_which_name_the_study": 0
+   },
+   "thin": {
+    "records": 4,
+    "C1": 0,
+    "C2a": 0,
+    "C2b": 0,
+    "C3a": 0,
+    "C3b": 4,
+    "C4": 0,
+    "records_with_an_evaluation": 0,
+    "of_which_name_the_study": 0
+   }
+  },
+  "class_by_technique_family": {
+   "generative_ai": {
+    "records": 56,
+    "C1": 0,
+    "C2a": 6,
+    "C2b": 1,
+    "C3a": 1,
+    "C3b": 39,
+    "C4": 9,
+    "records_with_an_evaluation": 7,
+    "of_which_name_the_study": 4
+   },
+   "other_ml": {
+    "records": 51,
+    "C1": 1,
+    "C2a": 2,
+    "C2b": 0,
+    "C3a": 5,
+    "C3b": 34,
+    "C4": 9,
+    "records_with_an_evaluation": 3,
+    "of_which_name_the_study": 1
+   },
+   "predictive_statistics": {
+    "records": 8,
+    "C1": 0,
+    "C2a": 0,
+    "C2b": 0,
+    "C3a": 1,
+    "C3b": 5,
+    "C4": 2,
+    "records_with_an_evaluation": 0,
+    "of_which_name_the_study": 0
+   },
+   "rules_or_other": {
+    "records": 43,
+    "C1": 0,
+    "C2a": 1,
+    "C2b": 0,
+    "C3a": 0,
+    "C3b": 36,
+    "C4": 6,
+    "records_with_an_evaluation": 1,
+    "of_which_name_the_study": 0
+   },
+   "not_stated": {
+    "records": 4,
+    "C1": 0,
+    "C2a": 0,
+    "C2b": 0,
+    "C3a": 0,
+    "C3b": 4,
+    "C4": 0,
+    "records_with_an_evaluation": 0,
+    "of_which_name_the_study": 0
+   }
+  },
+  "class_among_in_by_technique_family": {
+   "generative_ai": {
+    "records": 56,
+    "C1": 0,
+    "C2a": 6,
+    "C2b": 1,
+    "C3a": 1,
+    "C3b": 39,
+    "C4": 9,
+    "records_with_an_evaluation": 7,
+    "of_which_name_the_study": 4
+   },
+   "other_ml": {
+    "records": 49,
+    "C1": 1,
+    "C2a": 2,
+    "C2b": 0,
+    "C3a": 5,
+    "C3b": 33,
+    "C4": 8,
+    "records_with_an_evaluation": 3,
+    "of_which_name_the_study": 1
+   },
+   "predictive_statistics": {
+    "records": 6,
+    "C1": 0,
+    "C2a": 0,
+    "C2b": 0,
+    "C3a": 1,
+    "C3b": 4,
+    "C4": 1,
+    "records_with_an_evaluation": 0,
+    "of_which_name_the_study": 0
+   }
+  },
+  "class_by_counted_on_census_date": {
+   "yes": {
+    "records": 86,
+    "C1": 1,
+    "C2a": 6,
+    "C2b": 1,
+    "C3a": 5,
+    "C3b": 61,
+    "C4": 12,
+    "records_with_an_evaluation": 8,
+    "of_which_name_the_study": 3
+   },
+   "no": {
+    "records": 76,
+    "C1": 0,
+    "C2a": 3,
+    "C2b": 0,
+    "C3a": 2,
+    "C3b": 57,
+    "C4": 14,
+    "records_with_an_evaluation": 3,
+    "of_which_name_the_study": 2
+   }
+  }
+ },
+ "suppliers": {
+  "all_records": {
+   "records": 162,
+   "reading": {
+    "third party": 98,
+    "in house": 62,
+    "conflicting": 2
+   },
+   "third_party_share": {
+    "n": 98,
+    "of": 162,
+    "percent": 60.5
+   },
+   "involvement_field": {
+    "yes": 93,
+    "no": 62,
+    "absent": 7
+   },
+   "records_naming_a_supplier": 99,
+   "distinct_suppliers": 120,
+   "suppliers_in_two_records_or_more": [
+    {
+     "name": "Accenture",
+     "records": 6
+    },
+    {
+     "name": "Amazon Web Services",
+     "records": 6
+    },
+    {
+     "name": "Microsoft",
+     "records": 6
+    },
+    {
+     "name": "Kainos",
+     "records": 5
+    },
+    {
+     "name": "Google",
+     "records": 4
+    },
+    {
+     "name": "Atos",
+     "records": 3
+    },
+    {
+     "name": "IBM",
+     "records": 3
+    },
+    {
+     "name": "Access Group",
+     "records": 2
+    },
+    {
+     "name": "Anthropic",
+     "records": 2
+    },
+    {
+     "name": "Beam",
+     "records": 2
+    },
+    {
+     "name": "Capita",
+     "records": 2
+    },
+    {
+     "name": "Content Guru",
+     "records": 2
+    },
+    {
+     "name": "Deloitte",
+     "records": 2
+    },
+    {
+     "name": "Genesys",
+     "records": 2
+    },
+    {
+     "name": "Hays",
+     "records": 2
+    },
+    {
+     "name": "ICS.AI",
+     "records": 2
+    },
+    {
+     "name": "Kerv",
+     "records": 2
+    },
+    {
+     "name": "Made Tech",
+     "records": 2
+    },
+    {
+     "name": "OpenAI",
+     "records": 2
+    },
+    {
+     "name": "PolyAI",
+     "records": 2
+    },
+    {
+     "name": "PwC",
+     "records": 2
+    },
+    {
+     "name": "Softwire Technology",
+     "records": 2
+    },
+    {
+     "name": "Sopra Steria",
+     "records": 2
+    },
+    {
+     "name": "University College London",
+     "records": 2
+    },
+    {
+     "name": "Version 1",
+     "records": 2
+    }
+   ],
+   "procurement_routes_of_third_party_records": {
+    "framework or call-off": 58,
+    "competition": 32,
+    "through an existing contract or supplier": 8,
+    "none or free of charge": 7,
+    "direct award or single source": 6,
+    "absent": 5,
+    "pilot before procurement": 3,
+    "not_applicable": 1,
+    "other": 1
+   }
+  },
+  "in": {
+   "records": 111,
+   "reading": {
+    "third party": 68,
+    "in house": 41,
+    "conflicting": 2
+   },
+   "third_party_share": {
+    "n": 68,
+    "of": 111,
+    "percent": 61.3
+   },
+   "involvement_field": {
+    "yes": 63,
+    "no": 42,
+    "absent": 6
+   },
+   "records_naming_a_supplier": 70,
+   "distinct_suppliers": 76,
+   "suppliers_in_two_records_or_more": [
+    {
+     "name": "Accenture",
+     "records": 6
+    },
+    {
+     "name": "Amazon Web Services",
+     "records": 6
+    },
+    {
+     "name": "Kainos",
+     "records": 5
+    },
+    {
+     "name": "Microsoft",
+     "records": 5
+    },
+    {
+     "name": "Google",
+     "records": 4
+    },
+    {
+     "name": "Anthropic",
+     "records": 2
+    },
+    {
+     "name": "Atos",
+     "records": 2
+    },
+    {
+     "name": "Beam",
+     "records": 2
+    },
+    {
+     "name": "Content Guru",
+     "records": 2
+    },
+    {
+     "name": "Deloitte",
+     "records": 2
+    },
+    {
+     "name": "Genesys",
+     "records": 2
+    },
+    {
+     "name": "Hays",
+     "records": 2
+    },
+    {
+     "name": "IBM",
+     "records": 2
+    },
+    {
+     "name": "OpenAI",
+     "records": 2
+    },
+    {
+     "name": "PolyAI",
+     "records": 2
+    },
+    {
+     "name": "PwC",
+     "records": 2
+    },
+    {
+     "name": "Sopra Steria",
+     "records": 2
+    },
+    {
+     "name": "Version 1",
+     "records": 2
+    }
+   ],
+   "procurement_routes_of_third_party_records": {
+    "framework or call-off": 39,
+    "competition": 22,
+    "through an existing contract or supplier": 6,
+    "absent": 5,
+    "none or free of charge": 4,
+    "pilot before procurement": 3,
+    "direct award or single source": 2,
+    "not_applicable": 1,
+    "other": 1
+   }
+  },
+  "generative_ai": {
+   "records": 56,
+   "reading": {
+    "third party": 35,
+    "in house": 20,
+    "conflicting": 1
+   },
+   "third_party_share": {
+    "n": 35,
+    "of": 56,
+    "percent": 62.5
+   },
+   "involvement_field": {
+    "yes": 35,
+    "no": 21,
+    "absent": 0
+   },
+   "records_naming_a_supplier": 36,
+   "distinct_suppliers": 47,
+   "suppliers_in_two_records_or_more": [
+    {
+     "name": "Amazon Web Services",
+     "records": 5
+    },
+    {
+     "name": "Accenture",
+     "records": 3
+    },
+    {
+     "name": "Google",
+     "records": 3
+    },
+    {
+     "name": "Microsoft",
+     "records": 3
+    },
+    {
+     "name": "Anthropic",
+     "records": 2
+    },
+    {
+     "name": "Beam",
+     "records": 2
+    },
+    {
+     "name": "Content Guru",
+     "records": 2
+    },
+    {
+     "name": "Hays",
+     "records": 2
+    },
+    {
+     "name": "IBM",
+     "records": 2
+    },
+    {
+     "name": "Kainos",
+     "records": 2
+    },
+    {
+     "name": "OpenAI",
+     "records": 2
+    },
+    {
+     "name": "PwC",
+     "records": 2
+    }
+   ],
+   "procurement_routes_of_third_party_records": {
+    "framework or call-off": 22,
+    "competition": 10,
+    "through an existing contract or supplier": 4,
+    "direct award or single source": 2,
+    "none or free of charge": 2,
+    "pilot before procurement": 2,
+    "other": 1
+   }
+  },
+  "other_ml_in": {
+   "records": 49,
+   "reading": {
+    "third party": 31,
+    "in house": 17,
+    "conflicting": 1
+   },
+   "third_party_share": {
+    "n": 31,
+    "of": 49,
+    "percent": 63.3
+   },
+   "involvement_field": {
+    "yes": 27,
+    "no": 17,
+    "absent": 5
+   },
+   "records_naming_a_supplier": 32,
+   "distinct_suppliers": 35,
+   "suppliers_in_two_records_or_more": [
+    {
+     "name": "Accenture",
+     "records": 3
+    },
+    {
+     "name": "Kainos",
+     "records": 2
+    },
+    {
+     "name": "Microsoft",
+     "records": 2
+    }
+   ],
+   "procurement_routes_of_third_party_records": {
+    "framework or call-off": 16,
+    "competition": 12,
+    "absent": 4,
+    "none or free of charge": 2,
+    "through an existing contract or supplier": 2,
+    "not_applicable": 1,
+    "pilot before procurement": 1
+   }
+  },
+  "counted_on_census_date": {
+   "records": 86,
+   "reading": {
+    "third party": 50,
+    "in house": 34,
+    "conflicting": 2
+   },
+   "third_party_share": {
+    "n": 50,
+    "of": 86,
+    "percent": 58.1
+   },
+   "involvement_field": {
+    "yes": 48,
+    "no": 35,
+    "absent": 3
+   },
+   "records_naming_a_supplier": 52,
+   "distinct_suppliers": 55,
+   "suppliers_in_two_records_or_more": [
+    {
+     "name": "Accenture",
+     "records": 5
+    },
+    {
+     "name": "Amazon Web Services",
+     "records": 5
+    },
+    {
+     "name": "Google",
+     "records": 3
+    },
+    {
+     "name": "Kainos",
+     "records": 3
+    },
+    {
+     "name": "Microsoft",
+     "records": 3
+    },
+    {
+     "name": "Content Guru",
+     "records": 2
+    },
+    {
+     "name": "Deloitte",
+     "records": 2
+    },
+    {
+     "name": "Genesys",
+     "records": 2
+    },
+    {
+     "name": "IBM",
+     "records": 2
+    },
+    {
+     "name": "PolyAI",
+     "records": 2
+    },
+    {
+     "name": "Sopra Steria",
+     "records": 2
+    }
+   ],
+   "procurement_routes_of_third_party_records": {
+    "framework or call-off": 34,
+    "competition": 20,
+    "through an existing contract or supplier": 5,
+    "absent": 2,
+    "direct award or single source": 2,
+    "none or free of charge": 1,
+    "not_applicable": 1
+   }
+  },
+  "notes": [
+   "Read by rule from the records' own fields; no model or person coded it.",
+   "One record can name several suppliers and several routes, so neither adds up to the records.",
+   "A supplier is whoever the record names in that field: a developer, a platform, a data source or a public body.",
+   "Third party counts a yes in the field, and the records of template 1.1, which has no such field, that name a supplier. Conflicting: the field says no and a supplier is named."
+  ]
+ },
+ "reliability": {
+  "evidence_held_out_126": {
+   "records: has_evidence": {
+    "units": 126,
+    "same": 122,
+    "exact_match_percent": 96.8,
+    "alpha": 0.877,
+    "alpha_low": 0.742,
+    "alpha_high": 0.973,
+    "gwet_ac1": 0.957
+   },
+   "records: evaluation": {
+    "units": 126,
+    "same": 123,
+    "exact_match_percent": 97.6,
+    "alpha": 0.788,
+    "alpha_low": 0.477,
+    "alpha_high": 1.0,
+    "gwet_ac1": 0.973
+   },
+   "records: rule_c": {
+    "units": 126,
+    "same": 119,
+    "exact_match_percent": 94.4,
+    "alpha": 0.871,
+    "alpha_low": 0.765,
+    "alpha_high": 0.955,
+    "gwet_ac1": 0.939
+   },
+   "records: level": {
+    "units": 126,
+    "same": 124,
+    "exact_match_percent": 98.4,
+    "alpha": 0.793,
+    "alpha_low": 0.32,
+    "alpha_high": 1.0,
+    "gwet_ac1": 0.983
+   },
+   "records: items": {
+    "units": 126,
+    "same": 113,
+    "exact_match_percent": 89.7,
+    "alpha": 0.811,
+    "alpha_low": 0.711,
+    "alpha_high": 0.901,
+    "gwet_ac1": 0.874
+   },
+   "all items: kind": {
+    "units": 146,
+    "same": 132,
+    "exact_match_percent": 90.4,
+    "alpha": 0.704,
+    "alpha_low": 0.542,
+    "alpha_high": 0.839,
+    "gwet_ac1": 0.893
+   },
+   "all items: design": {
+    "units": 145,
+    "same": 133,
+    "exact_match_percent": 91.7,
+    "alpha": 0.737,
+    "alpha_low": 0.576,
+    "alpha_high": 0.861,
+    "gwet_ac1": 0.91
+   },
+   "all items: outcome": {
+    "units": 146,
+    "same": 132,
+    "exact_match_percent": 90.4,
+    "alpha": 0.705,
+    "alpha_low": 0.542,
+    "alpha_high": 0.839,
+    "gwet_ac1": 0.896
+   },
+   "all items: effect": {
+    "units": 146,
+    "same": 132,
+    "exact_match_percent": 90.4,
+    "alpha": 0.622,
+    "alpha_low": 0.407,
+    "alpha_high": 0.791,
+    "gwet_ac1": 0.895
+   },
+   "all items: direction_of_effect": {
+    "units": 146,
+    "same": 132,
+    "exact_match_percent": 90.4,
+    "alpha": 0.62,
+    "alpha_low": 0.407,
+    "alpha_high": 0.79,
+    "gwet_ac1": 0.895
+   },
+   "all items: measurement": {
+    "units": 146,
+    "same": 118,
+    "exact_match_percent": 80.8,
+    "alpha": 0.616,
+    "alpha_low": 0.511,
+    "alpha_high": 0.721,
+    "gwet_ac1": 0.77
+   },
+   "all items: control_variables": {
+    "units": 146,
+    "same": 133,
+    "exact_match_percent": 91.1,
+    "alpha": -0.043,
+    "alpha_low": -0.067,
+    "alpha_high": -0.02,
+    "gwet_ac1": 0.903
+   },
+   "all items: replication": {
+    "units": 146,
+    "same": 133,
+    "exact_match_percent": 91.1,
+    "alpha": 0.095,
+    "alpha_low": -0.061,
+    "alpha_high": 0.376,
+    "gwet_ac1": 0.906
+   },
+   "all items: cost_reported": {
+    "units": 146,
+    "same": 133,
+    "exact_match_percent": 91.1,
+    "alpha": -0.043,
+    "alpha_low": -0.067,
+    "alpha_high": -0.02,
+    "gwet_ac1": 0.903
+   },
+   "all items: setting": {
+    "units": 124,
+    "same": 97,
+    "exact_match_percent": 78.2,
+    "alpha": 0.657,
+    "alpha_low": 0.546,
+    "alpha_high": 0.766,
+    "gwet_ac1": 0.741
+   },
+   "all items: figure": {
+    "units": 124,
+    "same": 114,
+    "exact_match_percent": 91.9,
+    "alpha": 0.834,
+    "alpha_low": 0.743,
+    "alpha_high": 0.92,
+    "gwet_ac1": 0.894
+   },
+   "all items: tester": {
+    "units": 146,
+    "same": 126,
+    "exact_match_percent": 86.3,
+    "alpha": 0.79,
+    "alpha_low": 0.706,
+    "alpha_high": 0.869,
+    "gwet_ac1": 0.836
+   },
+   "all items: publication": {
+    "units": 146,
+    "same": 133,
+    "exact_match_percent": 91.1,
+    "alpha": 0.572,
+    "alpha_low": 0.298,
+    "alpha_high": 0.768,
+    "gwet_ac1": 0.904
+   },
+   "all items: evidence_date": {
+    "units": 146,
+    "same": 132,
+    "exact_match_percent": 90.4,
+    "alpha": 0.592,
+    "alpha_low": 0.365,
+    "alpha_high": 0.766,
+    "gwet_ac1": 0.902
+   },
+   "paired items: kind": {
+    "units": 133,
+    "same": 132,
+    "exact_match_percent": 99.2,
+    "alpha": 0.971,
+    "alpha_low": 0.902,
+    "alpha_high": 1.0,
+    "gwet_ac1": 0.991
+   },
+   "paired items: design": {
+    "units": 133,
+    "same": 133,
+    "exact_match_percent": 100.0,
+    "alpha": 1.0,
+    "alpha_low": 1.0,
+    "alpha_high": 1.0,
+    "gwet_ac1": 1.0
+   },
+   "paired items: outcome": {
+    "units": 133,
+    "same": 132,
+    "exact_match_percent": 99.2,
+    "alpha": 0.971,
+    "alpha_low": 0.902,
+    "alpha_high": 1.0,
+    "gwet_ac1": 0.992
+   },
+   "paired items: effect": {
+    "units": 133,
+    "same": 132,
+    "exact_match_percent": 99.2,
+    "alpha": 0.96,
+    "alpha_low": 0.844,
+    "alpha_high": 1.0,
+    "gwet_ac1": 0.992
+   },
+   "paired items: direction_of_effect": {
+    "units": 133,
+    "same": 132,
+    "exact_match_percent": 99.2,
+    "alpha": 0.959,
+    "alpha_low": 0.846,
+    "alpha_high": 1.0,
+    "gwet_ac1": 0.992
+   },
+   "paired items: measurement": {
+    "units": 133,
+    "same": 118,
+    "exact_match_percent": 88.7,
+    "alpha": 0.744,
+    "alpha_low": 0.627,
+    "alpha_high": 0.851,
+    "gwet_ac1": 0.856
+   },
+   "paired items: control_variables": {
+    "units": 133,
+    "same": 133,
+    "exact_match_percent": 100.0,
+    "alpha": null,
+    "alpha_low": null,
+    "alpha_high": null,
+    "gwet_ac1": null
+   },
+   "paired items: replication": {
+    "units": 133,
+    "same": 133,
+    "exact_match_percent": 100.0,
+    "alpha": 1.0,
+    "alpha_low": 1.0,
+    "alpha_high": 1.0,
+    "gwet_ac1": 1.0
+   },
+   "paired items: cost_reported": {
+    "units": 133,
+    "same": 133,
+    "exact_match_percent": 100.0,
+    "alpha": null,
+    "alpha_low": null,
+    "alpha_high": null,
+    "gwet_ac1": null
+   },
+   "paired items: setting": {
+    "units": 114,
+    "same": 97,
+    "exact_match_percent": 85.1,
+    "alpha": 0.748,
+    "alpha_low": 0.63,
+    "alpha_high": 0.852,
+    "gwet_ac1": 0.815
+   },
+   "paired items: figure": {
+    "units": 114,
+    "same": 114,
+    "exact_match_percent": 100.0,
+    "alpha": 1.0,
+    "alpha_low": 1.0,
+    "alpha_high": 1.0,
+    "gwet_ac1": 1.0
+   },
+   "paired items: tester": {
+    "units": 133,
+    "same": 126,
+    "exact_match_percent": 94.7,
+    "alpha": 0.914,
+    "alpha_low": 0.847,
+    "alpha_high": 0.975,
+    "gwet_ac1": 0.934
+   },
+   "paired items: publication": {
+    "units": 133,
+    "same": 133,
+    "exact_match_percent": 100.0,
+    "alpha": 1.0,
+    "alpha_low": 1.0,
+    "alpha_high": 1.0,
+    "gwet_ac1": 1.0
+   },
+   "paired items: evidence_date": {
+    "units": 133,
+    "same": 132,
+    "exact_match_percent": 99.2,
+    "alpha": 0.954,
+    "alpha_low": 0.829,
+    "alpha_high": 1.0,
+    "gwet_ac1": 0.992
+   }
+  },
+  "core_facts_held_out_108": {
+   "records: tools": {
+    "units": 108,
+    "same": 107,
+    "exact_match_percent": 99.1,
+    "alpha": 0.0,
+    "alpha_low": -0.014,
+    "alpha_high": 0.0,
+    "gwet_ac1": 0.991
+   },
+   "derived: result": {
+    "units": 108,
+    "same": 106,
+    "exact_match_percent": 98.1,
+    "alpha": 0.956,
+    "alpha_low": 0.891,
+    "alpha_high": 1.0,
+    "gwet_ac1": 0.977
+   },
+   "derived: clause": {
+    "units": 108,
+    "same": 106,
+    "exact_match_percent": 98.1,
+    "alpha": 0.958,
+    "alpha_low": 0.886,
+    "alpha_high": 1.0,
+    "gwet_ac1": 0.98
+   },
+   "derived: counted_t1": {
+    "units": 108,
+    "same": 105,
+    "exact_match_percent": 97.2,
+    "alpha": 0.942,
+    "alpha_low": 0.865,
+    "alpha_high": 1.0,
+    "gwet_ac1": 0.947
+   },
+   "derived: upper_t1": {
+    "units": 108,
+    "same": 107,
+    "exact_match_percent": 99.1,
+    "alpha": 0.664,
+    "alpha_low": -0.009,
+    "alpha_high": 1.0,
+    "gwet_ac1": 0.99
+   },
+   "derived: thin_kind": {
+    "units": 108,
+    "same": 107,
+    "exact_match_percent": 99.1,
+    "alpha": 0.854,
+    "alpha_low": 0.0,
+    "alpha_high": 1.0,
+    "gwet_ac1": 0.99
+   },
+   "derived: product": {
+    "units": 108,
+    "same": 106,
+    "exact_match_percent": 98.1,
+    "alpha": -0.002,
+    "alpha_low": -0.015,
+    "alpha_high": 0.0,
+    "gwet_ac1": 0.981
+   },
+   "derived: stage_mark": {
+    "units": 108,
+    "same": 107,
+    "exact_match_percent": 99.1,
+    "alpha": 0.919,
+    "alpha_low": 0.659,
+    "alpha_high": 1.0,
+    "gwet_ac1": 0.99
+   },
+   "facts: technique_family": {
+    "units": 108,
+    "same": 105,
+    "exact_match_percent": 97.2,
+    "alpha": 0.96,
+    "alpha_low": 0.909,
+    "alpha_high": 1.0,
+    "gwet_ac1": 0.966
+   },
+   "facts: body_ai_claim": {
+    "units": 108,
+    "same": 107,
+    "exact_match_percent": 99.1,
+    "alpha": 0.981,
+    "alpha_low": 0.936,
+    "alpha_high": 1.0,
+    "gwet_ac1": 0.982
+   },
+   "facts: computes_output": {
+    "units": 108,
+    "same": 108,
+    "exact_match_percent": 100.0,
+    "alpha": null,
+    "alpha_low": null,
+    "alpha_high": null,
+    "gwet_ac1": null
+   },
+   "facts: party": {
+    "units": 108,
+    "same": 102,
+    "exact_match_percent": 94.4,
+    "alpha": 0.888,
+    "alpha_low": 0.793,
+    "alpha_high": 0.963,
+    "gwet_ac1": 0.89
+   },
+   "facts: public": {
+    "units": 108,
+    "same": 103,
+    "exact_match_percent": 95.4,
+    "alpha": 0.903,
+    "alpha_low": 0.813,
+    "alpha_high": 0.98,
+    "gwet_ac1": 0.911
+   },
+   "facts: internal": {
+    "units": 108,
+    "same": 107,
+    "exact_match_percent": 99.1,
+    "alpha": 0.971,
+    "alpha_low": 0.903,
+    "alpha_high": 1.0,
+    "gwet_ac1": 0.986
+   },
+   "facts: aggregate": {
+    "units": 108,
+    "same": 108,
+    "exact_match_percent": 100.0,
+    "alpha": 1.0,
+    "alpha_low": 1.0,
+    "alpha_high": 1.0,
+    "gwet_ac1": 1.0
+   },
+   "facts: stage": {
+    "units": 108,
+    "same": 108,
+    "exact_match_percent": 100.0,
+    "alpha": 1.0,
+    "alpha_low": 1.0,
+    "alpha_high": 1.0,
+    "gwet_ac1": 1.0
+   },
+   "facts: stage_updated": {
+    "units": 108,
+    "same": 108,
+    "exact_match_percent": 100.0,
+    "alpha": 1.0,
+    "alpha_low": 1.0,
+    "alpha_high": 1.0,
+    "gwet_ac1": 1.0
+   },
+   "facts: stage_in_text": {
+    "units": 108,
+    "same": 99,
+    "exact_match_percent": 91.7,
+    "alpha": 0.758,
+    "alpha_low": 0.599,
+    "alpha_high": 0.885,
+    "gwet_ac1": 0.906
+   },
+   "facts: term_end": {
+    "units": 108,
+    "same": 107,
+    "exact_match_percent": 99.1,
+    "alpha": 0.905,
+    "alpha_low": 0.652,
+    "alpha_high": 1.0,
+    "gwet_ac1": 0.99
+   },
+   "facts: general_assistant": {
+    "units": 108,
+    "same": 108,
+    "exact_match_percent": 100.0,
+    "alpha": 1.0,
+    "alpha_low": 1.0,
+    "alpha_high": 1.0,
+    "gwet_ac1": 1.0
+   },
+   "facts: embedded": {
+    "units": 85,
+    "same": 82,
+    "exact_match_percent": 96.5,
+    "alpha": 0.769,
+    "alpha_low": 0.465,
+    "alpha_high": 1.0,
+    "gwet_ac1": 0.962
+   },
+   "facts: own_setup": {
+    "units": 108,
+    "same": 99,
+    "exact_match_percent": 91.7,
+    "alpha": 0.79,
+    "alpha_low": 0.668,
+    "alpha_high": 0.903,
+    "gwet_ac1": 0.904
+   },
+   "technique: techniques": {
+    "units": 108,
+    "same": 91,
+    "exact_match_percent": 84.3,
+    "alpha": 0.799,
+    "alpha_low": 0.706,
+    "alpha_high": 0.886,
+    "gwet_ac1": 0.834
+   },
+   "technique: components": {
+    "units": 108,
+    "same": 69,
+    "exact_match_percent": 63.9,
+    "alpha": 0.508,
+    "alpha_low": 0.39,
+    "alpha_high": 0.618,
+    "gwet_ac1": 0.589
+   },
+   "components: technique": {
+    "units": 212,
+    "same": 207,
+    "exact_match_percent": 97.6,
+    "alpha": 0.96,
+    "alpha_low": 0.92,
+    "alpha_high": 0.992,
+    "gwet_ac1": 0.973
+   },
+   "components: fitted": {
+    "units": 68,
+    "same": 65,
+    "exact_match_percent": 95.6,
+    "alpha": 0.803,
+    "alpha_low": 0.491,
+    "alpha_high": 1.0,
+    "gwet_ac1": 0.95
+   },
+   "components: scores_case": {
+    "units": 8,
+    "same": 7,
+    "exact_match_percent": 87.5,
+    "alpha": 0.746,
+    "alpha_low": -0.182,
+    "alpha_high": 1.0,
+    "gwet_ac1": 0.838
+   },
+   "components: shapes_output": {
+    "units": 177,
+    "same": 151,
+    "exact_match_percent": 85.3,
+    "alpha": 0.586,
+    "alpha_low": 0.425,
+    "alpha_high": 0.727,
+    "gwet_ac1": 0.833
+   }
+  },
+  "control_texts": {
+   "evidence": {
+    "google_gemini_4_neon": {
+     "stated_texts": {
+      "right": 174,
+      "of": 174
+     },
+     "made_up_records": {
+      "right": 11,
+      "of": 12
+     }
+    },
+    "anthropic_claude": {
+     "stated_texts": {
+      "right": 174,
+      "of": 174
+     },
+     "made_up_records": {
+      "right": 11,
+      "of": 12
+     }
+    },
+    "note": "Both coders differ from the key on the same made-up record. A ruling of 27 December 2026 settled the point as both had coded it; the scores are those against the key as it was."
+   },
+   "core_facts": {
+    "google_gemini_4_neon": {
+     "stated_texts": {
+      "right": 120,
+      "of": 120
+     },
+     "made_up_records": {
+      "right": 12,
+      "of": 12
+     }
+    },
+    "anthropic_claude": null,
+    "note": "The first coding had no such texts. Its form was checked in the same way as the second's, with no problem found."
+   }
+  },
+  "notes": [
+   "Agreement between two model families is not human validation.",
+   "Krippendorff's alpha for nominal values, with a 95% percentile bootstrap that draws whole records (2,000 draws).",
+   "Alpha is null where only one value occurs, and says little where one value dominates: AC1 and the exact match are then the figures to read.",
+   "The 36 records that helped to write the evidence rules are given apart in inter_family_agreement.csv and never pooled with the 126."
+  ]
+ },
+ "schemas": {
+  "fields": 456,
+  "registers": 5,
+  "schema_versions": 9,
+  "fields_by_schema": {
+   "ATRS4": {
+    "label": "UK ATRS v4.0",
+    "fields": 82,
+    "current": true
+   },
+   "ATRS3": {
+    "label": "UK ATRS v3.0",
+    "fields": 65,
+    "current": false
+   },
+   "ATRS21": {
+    "label": "UK ATRS v2.1",
+    "fields": 49,
+    "current": false
+   },
+   "ATRS11": {
+    "label": "UK ATRS v1.1",
+    "fields": 37,
+    "current": false
+   },
+   "US25": {
+    "label": "US federal AI inventory 2025",
+    "fields": 36,
+    "current": true
+   },
+   "US24": {
+    "label": "US federal AI inventory 2024",
+    "fields": 47,
+    "current": false
+   },
+   "NL": {
+    "label": "Dutch algorithm register 1.0.0",
+    "fields": 32,
+    "current": true
+   },
+   "EC": {
+    "label": "Eurocities standard 0.3.1",
+    "fields": 49,
+    "current": true
+   },
+   "EU": {
+    "label": "EU Public Sector Tech Watch, September 2026",
+    "fields": 59,
+    "current": true
+   }
+  },
+  "topics": 54,
+  "asked_by_all_five_current": {
+   "name": {
+    "label": "Name",
+    "ATRS4": {
+     "fields": 2,
+     "second_topic": 0
+    },
+    "US25": {
+     "fields": 1,
+     "second_topic": 0
+    },
+    "NL": {
+     "fields": 1,
+     "second_topic": 0
+    },
+    "EC": {
+     "fields": 1,
+     "second_topic": 0
+    },
+    "EU": {
+     "fields": 1,
+     "second_topic": 0
+    }
+   },
+   "body": {
+    "label": "Responsible body",
+    "ATRS4": {
+     "fields": 2,
+     "second_topic": 0
+    },
+    "US25": {
+     "fields": 2,
+     "second_topic": 0
+    },
+    "NL": {
+     "fields": 1,
+     "second_topic": 0
+    },
+    "EC": {
+     "fields": 1,
+     "second_topic": 0
+    },
+    "EU": {
+     "fields": 1,
+     "second_topic": 0
+    }
+   },
+   "purpose": {
+    "label": "Purpose, problem or kind of application",
+    "ATRS4": {
+     "fields": 0,
+     "second_topic": 2
+    },
+    "US25": {
+     "fields": 1,
+     "second_topic": 0
+    },
+    "NL": {
+     "fields": 1,
+     "second_topic": 1
+    },
+    "EC": {
+     "fields": 1,
+     "second_topic": 1
+    },
+    "EU": {
+     "fields": 1,
+     "second_topic": 0
+    }
+   },
+   "benefit": {
+    "label": "Expected benefit",
+    "ATRS4": {
+     "fields": 1,
+     "second_topic": 0
+    },
+    "US25": {
+     "fields": 1,
+     "second_topic": 0
+    },
+    "NL": {
+     "fields": 0,
+     "second_topic": 1
+    },
+    "EC": {
+     "fields": 0,
+     "second_topic": 2
+    },
+    "EU": {
+     "fields": 18,
+     "second_topic": 0
+    }
+   },
+   "stage": {
+    "label": "Stage",
+    "ATRS4": {
+     "fields": 1,
+     "second_topic": 0
+    },
+    "US25": {
+     "fields": 1,
+     "second_topic": 0
+    },
+    "NL": {
+     "fields": 1,
+     "second_topic": 0
+    },
+    "EC": {
+     "fields": 1,
+     "second_topic": 0
+    },
+    "EU": {
+     "fields": 1,
+     "second_topic": 0
+    }
+   }
+  },
+  "asked_by_none": [
+   "A measured effect of the tool in use, its size, or a comparison with another way of doing the task",
+   "Who evaluated its effect, by what design, or where the evaluation can be read",
+   "What the tool cost to buy, build or run",
+   "Whether the entry is a general assistant, or AI inside an ordinary product"
+  ],
+  "evidence_topics": {
+   "performance": {
+    "label": "Technical performance",
+    "ATRS4": {
+     "fields": 1,
+     "second_topic": 0
+    },
+    "US25": {
+     "fields": 0,
+     "second_topic": 0
+    },
+    "NL": {
+     "fields": 0,
+     "second_topic": 0
+    },
+    "EC": {
+     "fields": 1,
+     "second_topic": 1
+    },
+    "EU": {
+     "fields": 0,
+     "second_topic": 0
+    }
+   },
+   "testing": {
+    "label": "Whether the tool was tested",
+    "ATRS4": {
+     "fields": 0,
+     "second_topic": 1
+    },
+    "US25": {
+     "fields": 1,
+     "second_topic": 0
+    },
+    "NL": {
+     "fields": 0,
+     "second_topic": 0
+    },
+    "EC": {
+     "fields": 0,
+     "second_topic": 0
+    },
+    "EU": {
+     "fields": 0,
+     "second_topic": 0
+    }
+   },
+   "independent_check": {
+    "label": "Whether someone independent reviewed it",
+    "ATRS4": {
+     "fields": 0,
+     "second_topic": 0
+    },
+    "US25": {
+     "fields": 1,
+     "second_topic": 0
+    },
+    "NL": {
+     "fields": 0,
+     "second_topic": 0
+    },
+    "EC": {
+     "fields": 0,
+     "second_topic": 0
+    },
+    "EU": {
+     "fields": 0,
+     "second_topic": 0
+    }
+   },
+   "monitoring": {
+    "label": "Monitoring in use",
+    "ATRS4": {
+     "fields": 0,
+     "second_topic": 0
+    },
+    "US25": {
+     "fields": 1,
+     "second_topic": 0
+    },
+    "NL": {
+     "fields": 0,
+     "second_topic": 0
+    },
+    "EC": {
+     "fields": 1,
+     "second_topic": 0
+    },
+    "EU": {
+     "fields": 0,
+     "second_topic": 0
+    }
+   }
+  },
+  "definition_facts": {
+   "facts": 16,
+   "asked_outright_by": {
+    "ATRS4": 5,
+    "US25": 1,
+    "NL": 3,
+    "EC": 6,
+    "EU": 3
+   },
+   "asked_outright_by_none": [
+    "A predictive regression that scores single cases, apart from other statistics",
+    "Whether the source settles the technique, or conflicts on it",
+    "Internal",
+    "Aggregate",
+    "Whether AI in an ordinary product is used as supplied",
+    "Whether the entry is a general assistant",
+    "One record for each body, and an identifier shared by the records of one product"
+   ],
+   "partly_or_not_at_all_by_every_schema": 7
+  },
+  "note": "A comparison of forms, not of what bodies write in them. One reader sorted the fields into topics."
+ },
+ "pilot_outside_the_atrs": {
+  "notices": {
+   "records": 12,
+   "thin": {
+    "coder_a_as_coded": 11,
+    "coder_a_definition_test": 11,
+    "coder_b_as_coded": 11,
+    "coder_b_definition_test": 10
+   }
+  },
+  "council_papers": {
+   "records": 12,
+   "thin": {
+    "coder_a_as_coded": 8,
+    "coder_a_definition_test": 6,
+    "coder_b_as_coded": 8,
+    "coder_b_definition_test": 5
+   }
+  },
+  "all": {
+   "records": 24,
+   "thin": {
+    "coder_a_as_coded": 19,
+    "coder_a_definition_test": 17,
+    "coder_b_as_coded": 19,
+    "coder_b_definition_test": 15
+   },
+   "in": {
+    "coder_a_as_coded": 2,
+    "coder_a_definition_test": 4,
+    "coder_b_as_coded": 2,
+    "coder_b_definition_test": 5
+   },
+   "out": {
+    "coder_a_as_coded": 7,
+    "coder_a_definition_test": 7,
+    "coder_b_as_coded": 6,
+    "coder_b_definition_test": 6
+   },
+   "undetermined": {
+    "coder_a_as_coded": 15,
+    "coder_a_definition_test": 13,
+    "coder_b_as_coded": 16,
+    "coder_b_definition_test": 13
+   }
+  },
+  "note": "24 public records from outside the ATRS, coded twice by one model family for calibration: no estimate of a population, and not comparable with the agreement between two families."
+ },
+ "bibliography": {
+  "works": 164,
+  "with_a_doi": 103
+ },
+ "inputs_sha256": {
+  "production/data/coded/atrs-suppliers-parsed.csv": "bed792461ee71cef2b9ca88d38e748298c6f01da65bf6db3d543d3710bb97f86",
+  "production/data/lists/atrs-record-crosswalk.csv": "8239be23dd364666e7e615c81b6908b74b6e9fc28ce7c6a02fc3cda6d8eabe00",
+  "production/data/lists/bodies.csv": "0c29fd363dd85fd10d01b1784dac13d2d3de97a0a363bd7f3cb6517a3b650b67",
+  "production/data/text/atrs/fields.csv": "59aa6c07431d47c7a3148654125c0c2e4919829507bbefe61814eeaedf7426a6",
+  "production/data/text/atrs/owner_check.csv": "a447fbe3fe58f1c732e978cf667b0e585ed2ad215df76c9fbbfa763046c2b0cc",
+  "production/literature/exports/bibliography.csv": "b7cc517276464bd8cc31401e33180839264f4dcf5e887a9e8f92cedc0e0580f1",
+  "production/method/core-facts.csv": "17ccc451d244c7e581f00f0610506984d6e3dddf7ee4249785ed1eba6ff0e355",
+  "production/method/decision-packs/codebook/01-schema-comparison.md": "0845c1bf77bdd8ef113e1c412a32e4027c0be217971ee331d3f8fdce5de45ffa",
+  "production/method/decision-packs/codebook/definition-needs.csv": "4bf7d8d9e023022b4e98c6adfc3111ab2ada71dbc363d1ed540cdd8fb2000955",
+  "production/method/decision-packs/codebook/schema-comparison.csv": "6a73eb9dc915f592e4b5e43a15f21facb71593f5d68c68c3d697302ea3936510",
+  "production/method/evidence-grades.csv": "a0c104c54f04fedb101a6a273bb1ff1a222f660c6eb4919a5002105555703616",
+  "production/method/evidence-items.csv": "a9a6d6dea9e9f843d2b9517ee5b2483773269ef18035fbea078417c39406d43e",
+  "production/method/pilot-nonatrs-report.md": "14c16b715493c582f94521588410b735a14b56ec4ffee21953ced304d4c1eff2",
+  "production/pipeline/evidence/item_records.csv": "04d1a04dd315da12dcbdc9a943d33d93c261a646572bc8659fa9f1a8583e3342",
+  "production/review/atrs-core-162-output-claude/codes.csv": "be3088f2b6319527e4ea86283a36f75da527f549942a2f4aa8fd901a0e926feb",
+  "production/review/atrs-core-162-output-claude/derived.csv": "5ec216b1c5316f1a15a6e111f6f49bb6c8551863f5e52f54be66db12e9d5d7ed",
+  "production/review/atrs-core-agreement/agreement.csv": "e8ea500e49bf5fea8818693da5d3ee682d34ea4eda72a7dc731099f5804205ef",
+  "production/review/atrs-core-agreement/disagreements.csv": "0044694817dc82cb60b33c8d50a9654d027f322586c2833651ea4693c06cbd7c",
+  "production/review/atrs-core-settlement/decisions.csv": "c722ed9a7413a0abc70a55e39191343b49f80c63d990bb0c8aff31ccab01e648",
+  "production/review/m3-items-agreement/agreement.csv": "b141968f9d8042202ef28e0cf2fd0ef4ec120c6c9d74eb8eca0fd2c5fb03f933"
+ }
+}

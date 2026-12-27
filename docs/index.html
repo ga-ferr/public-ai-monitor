@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exploratory UK ATRS Audit &amp; Findings — Public AI Monitor (v0.1-alpha)</title>
+  <meta name="description" content="Public AI Monitor v0.1-alpha: independent methodology and exploratory audit of all 162 UK ATRS records archived on 13 December 2026.">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <div class="status-banner" role="region" aria-label="Release status notice">
+    <div class="status-banner__inner">
+      <div>
+        <span class="status-banner__tag">v0.1-alpha Pre-Release Consultation Draft</span>
+        Published UK ATRS Text Only (Snapshot 13 December 2026), <strong>Pre-Right-of-Reply</strong> ·
+        <strong>Exploratory:</strong> automated coding pending human validation.
+      </div>
+      <div>
+        <a href="https://github.com/ga-ferr/public-ai-monitor/discussions" target="_blank" rel="noopener">Submit consultation feedback &nearr;</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__top">
+          <span class="brand__name">Public AI Monitor</span>
+          <span class="brand__ver">v0.1-alpha</span>
+        </span>
+        <span class="brand__sub">UK Public-Sector AI Inventory &amp; Evidence Audit</span>
+      </a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" data-site-nav aria-label="Primary navigation">
+        <a href="index.html" class="active" aria-current="page">Findings</a>
+        <a href="explorer.html">ATRS Explorer (162)</a>
+        <a href="methodology.html">Methodology &amp; Paper</a>
+        <a href="data.html">Open Data &amp; Roadmap</a>
+        <a class="nav-ext" href="https://github.com/ga-ferr/public-ai-monitor" target="_blank" rel="noopener">GitHub &nearr;</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <section class="hero">
+        <p class="hero__kicker">Methodological Prototype &amp; Exploratory UK ATRS Baseline</p>
+        <h1>How is AI used across UK public services — and what evidence exists that it works?</h1>
+        <p class="hero__lead">An independent, method-transparent audit of all <strong>162</strong> published UK Algorithmic Transparency Recording Standard (ATRS) records archived on <strong>13 December 2026</strong>, anchored in a comparable four-nation body frame (<strong>697</strong> bodies in scope), an audited OECD/EU AI definition, and item-level evidence grading.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="explorer.html">Explore all 162 ATRS records &rarr;</a>
+          <a class="btn btn--secondary" href="assets/paper/PAIM-v0.1-alpha-Working-Paper.pdf">Download Working Paper (PDF, 18 pp.)</a>
+          <a class="btn btn--secondary" href="data.html">Open Data &amp; Verifier</a>
+        </div>
+        <div class="hero__meta">
+          <span><strong>Lead author:</strong> Gabriele Ferretti (LSE MPA in Data Science for Public Policy)</span>
+          <span><strong>Snapshot census date:</strong> 13 December 2026</span>
+          <span><strong>Status:</strong> Exploratory · Pre-Right-of-Reply</span>
+          <span><strong>Cadence:</strong> Frozen versioned snapshots (never rolling updates)</span>
+        </div>
+      </section>
+
+      <section class="kpi-grid" aria-label="Headline baseline indicators">
+        <article class="kpi-card">
+          <div class="kpi-card__label">Official Register Audit</div>
+          <div class="kpi-card__value">162 <span>records (164 tools)</span></div>
+          <p class="kpi-card__detail"><strong>31 of 119</strong> (26.1%) core executive bodies represented; <strong>72 of 162</strong> (44.4%) direct metadata-owner matches.</p>
+          <div class="kpi-card__tag">Deterministic parse &amp; crosswalk</div>
+        </article>
+
+        <article class="kpi-card">
+          <div class="kpi-card__label">Qualifying AI &amp; Active</div>
+          <div class="kpi-card__value">111 <span>in (68.5%)</span></div>
+          <p class="kpi-card__detail"><strong>86–87</strong> active on 13 Dec 2026. GenAI active share <strong>67.9%</strong> vs. other ML <strong>87.8%</strong> (19.9 pp gap).</p>
+          <div class="kpi-card__tag">Exploratory · 108 dual-coded / 54 single-coded</div>
+        </article>
+
+        <article class="kpi-card">
+          <div class="kpi-card__label">Evaluations &amp; Causal Ceiling</div>
+          <div class="kpi-card__value">11 <span>(5 naming study)</span></div>
+          <p class="kpi-card__detail">All <strong>10</strong> comparative evaluations sit at <strong>Maryland SMS Level 1</strong> (<strong>0 above Level 1</strong>). None supports a causal conclusion.</p>
+          <div class="kpi-card__tag">Exploratory · Blind dual-coded (162)</div>
+        </article>
+
+        <article class="kpi-card">
+          <div class="kpi-card__label">Third-Party Reliance</div>
+          <div class="kpi-card__value">60.5% <span>(98 of 162)</span></div>
+          <p class="kpi-card__detail"><strong>61.3%</strong> of qualifying AI (68/111) and <strong>62.5%</strong> of GenAI; <strong>120</strong> distinct named suppliers.</p>
+          <div class="kpi-card__tag">Deterministic supplier extraction</div>
+        </article>
+
+        <article class="kpi-card">
+          <div class="kpi-card__label">International Schema Audit</div>
+          <div class="kpi-card__value">0 of 5 <span>registers</span></div>
+          <p class="kpi-card__detail">Across <strong>456</strong> fields in 5 registers (UK, US, NL, Eurocities, EU), <strong>none</strong> asks for a measured real-world effect, comparator, or tool cost.</p>
+          <div class="kpi-card__tag">9 published schema versions audited</div>
+        </article>
+      </section>
+
+      <section class="section">
+        <div class="section__head">
+          <h2>Six Exploratory Baseline Findings</h2>
+          <p class="section__sub">Every chart below renders directly from the frozen <code>v0.1-alpha</code> data package (<code>numbers.json</code>).</p>
+        </div>
+
+        <div class="chart-stack">
+          <article class="chart-card">
+            <div class="chart-card__grid">
+              <div>
+                <div class="chart-card__num">Finding 1 · Register Data Quality</div>
+                <h3 class="chart-card__title">Only 44.4% of ATRS records match their GOV.UK metadata organisation directly</h3>
+                <p class="chart-card__body">Across <strong>162</strong> records spanning <strong>4</strong> template versions and <strong>8</strong> inconsistent version labels, deterministic parsing mapped <strong>7,947</strong> field rows and logged <strong>363</strong> absent expected slots across <strong>50</strong> records. Comparing GOV.UK's <strong>37</strong> metadata tags against field 1.1 yields <strong>72</strong> direct matches, <strong>51</strong> parent/child links, <strong>13</strong> machinery-of-government successor links, and <strong>8</strong> records naming a different organisation.</p>
+                <p class="chart-card__meta">Reconciling against PAIM's 697-body frame maps 152 of 162 records (93.8%) to 65 listed bodies; only 31 of 119 (26.1%) core executive bodies own a record.</p>
+                <a class="btn btn--secondary btn--sm" href="explorer.html?owner_check=differs">Inspect mismatched records &rarr;</a>
+              </div>
+              <div class="chart-card__viz">
+                <img src="assets/charts/1-owner-audit.svg" alt="Chart 1: Owner in the ATRS metadata against the owner in field 1.1 of the record, and template version breakdown">
+              </div>
+            </div>
+          </article>
+
+          <article class="chart-card">
+            <div class="chart-card__grid">
+              <div>
+                <div class="chart-card__num">Finding 2 · AI Definition &amp; Census-Date Gap</div>
+                <h3 class="chart-card__title">Generative AI leads registrations, yet lags other ML by 19.9 percentage points in active use</h3>
+                <p class="chart-card__body">Under PAIM's learning-from-data operationalisation of the OECD and EU AI definitions, <strong>111 of 162</strong> records (68.5%) qualify as AI (<code>B-I1</code>), <strong>47</strong> fall outside (32 written-rule systems, 12 established statistical/analytic methods, 3 embedded commercial products used as supplied), and <strong>4</strong> are too thin to classify. On the 13 December 2026 census date, <strong>86</strong> records count as active (range <strong>86–87</strong>): only <strong>38 of 56</strong> (67.9%) generative AI tools versus <strong>43 of 49</strong> (87.8%) other ML tools — with generative AI making up <strong>18 of 25</strong> (72.0%) excluded AI tools.</p>
+                <p class="chart-card__meta">Exploratory · Core-facts provenance: 108 dual-coded settled (76 in, 64 active) and 54 single-coded (35 in, 22 active; 36 from earlier worked test).</p>
+                <a class="btn btn--secondary btn--sm" href="explorer.html?family=generative_ai">Inspect all 56 generative AI records &rarr;</a>
+              </div>
+              <div class="chart-card__viz">
+                <img src="assets/charts/2-ai-and-census-date.svg" alt="Chart 2: Technique family, AI inclusion status, and active share on the 13 December 2026 census date">
+              </div>
+            </div>
+          </article>
+
+          <article class="chart-card">
+            <div class="chart-card__grid">
+              <div>
+                <div class="chart-card__num">Finding 3 · Evidence Scale v2</div>
+                <h3 class="chart-card__title">11 evaluations (5 naming a study), all at Maryland Level 1 — zero supporting a causal conclusion</h3>
+                <p class="chart-card__body">Across all <strong>162</strong> records, <strong>11</strong> report a completed evaluation, of which <strong>5</strong> name the study or activity behind the result (<strong>1</strong> C1, <strong>9</strong> C2a, <strong>1</strong> C2b). All <strong>10</strong> comparative evaluations sit at <strong>Maryland SMS Level 1</strong> (<strong>0 above Level 1</strong>; minimum Level 3 for causal inference). Meanwhile, <strong>118</strong> sit at C3b, <strong>26</strong> report no completed test (C4), and <strong>7</strong> report quantified live technical performance (C3a). Strikingly, all <strong>7 of 7</strong> unnamed-study outcomes are reported as favourable, whereas the <strong>7</strong> named-study outcomes include 3 favourable, 2 mixed, 1 unfavourable (the sole C1 record), and 1 not reported.</p>
+                <p class="chart-card__meta">Exploratory · Blind dual-coded across all 162 records (180 canonical evidence items; 4 records with an independent test). Grades assess published ATRS disclosure only, never the owning body.</p>
+                <a class="btn btn--secondary btn--sm" href="explorer.html?eval=yes">Inspect all 11 evaluated records &rarr;</a>
+              </div>
+              <div class="chart-card__viz">
+                <img src="assets/charts/3-evidence-classes.svg" alt="Chart 3: Rule C evidence classes with study-named sub-counts and direction of effect across 14 evaluation outcomes">
+              </div>
+            </div>
+          </article>
+
+          <article class="chart-card">
+            <div class="chart-card__grid">
+              <div>
+                <div class="chart-card__num">Finding 4 · Digital Dependencies</div>
+                <h3 class="chart-card__title">Three-fifths of documented tools rely on external suppliers, procured largely via frameworks</h3>
+                <p class="chart-card__body">Read deterministically from parsed supplier fields, <strong>98 of 162</strong> records (60.5%) involve third parties (<strong>62</strong> in-house; <strong>2</strong> conflicting). External reliance holds steadily at <strong>61.3%</strong> among qualifying AI (68/111) and <strong>62.5%</strong> among generative AI (35/56). Across 99 records naming suppliers, <strong>120</strong> distinct entities appear — led by Accenture (6), AWS (6), Microsoft (6), Kainos (5), and Google (4) — procured primarily via frameworks or call-offs (<strong>58</strong>) and competitions (<strong>32</strong>).</p>
+                <p class="chart-card__meta">Deterministic rule extraction from parsed ATRS fields; a single record can name multiple suppliers and procurement routes.</p>
+                <a class="btn btn--secondary btn--sm" href="explorer.html?result=in&amp;supplier=third%20party">Inspect third-party AI tools &rarr;</a>
+              </div>
+              <div class="chart-card__viz">
+                <img src="assets/charts/4-make-or-buy.svg" alt="Chart 4: Third-party versus in-house involvement and most frequently named suppliers">
+              </div>
+            </div>
+          </article>
+
+          <article class="chart-card">
+            <div class="chart-card__grid">
+              <div>
+                <div class="chart-card__num">Finding 5 · International Register Audit</div>
+                <h3 class="chart-card__title">Across 456 fields in 5 international registers, none asks what an AI tool achieved</h3>
+                <p class="chart-card__body">Comparing <strong>456</strong> fields across <strong>9</strong> published schema versions of <strong>5</strong> registers (UK ATRS v1.1–v4.0, US Federal AI Inventory 2024–2025, Dutch Algorithm Register 1.0.0, Eurocities 0.3.1, EU Public Sector Tech Watch Sept 2026) shows all five current schemas converge on just five fields (name, body, purpose, expected benefit, stage). None asks for a measured real-world effect, comparator, evaluation link, total cost, or embedded/general-assistant status.</p>
+                <p class="chart-card__meta">Forms audited directly from SHA-256 archived schema specifications; 7 of PAIM's 16 definition facts are asked outright by no current register.</p>
+                <a class="btn btn--secondary btn--sm" href="methodology.html#schemas">Read schema audit summary &rarr;</a>
+              </div>
+              <div class="chart-card__viz">
+                <img src="assets/charts/5-schema-gap.svg" alt="Chart 5: Comparison of what five international public-sector AI registers ask about a tool">
+              </div>
+            </div>
+          </article>
+
+          <article class="chart-card">
+            <div class="chart-card__grid">
+              <div>
+                <div class="chart-card__num">Finding 6 · Cross-Family Coding Reliability</div>
+                <h3 class="chart-card__title">High blind inter-family agreement on headline classifications, with weaker sub-fields flagged</h3>
+                <p class="chart-card__body">Blind coding by <strong>Anthropic Claude (Opus 5.6)</strong> and <strong>Google Gemini 4 Neon</strong> on held-out ATRS records achieved nominal Krippendorff's &alpha; of <strong>0.96</strong> for AI inclusion (n=108), <strong>0.96</strong> for technique family, <strong>0.94</strong> for census-date count, <strong>0.88</strong> for whether any evidence is reported (n=126), and <strong>0.87</strong> for Rule C class. Weaker fields — test setting (&alpha;=0.66) and measurement (&alpha;=0.62) — are explicitly flagged, and raw component counts (&alpha;=0.51) are withheld.</p>
+                <p class="chart-card__meta">Agreement between two model families is a consistency screen, not human validation; disagreements were settled by the first-pass model family.</p>
+                <a class="btn btn--secondary btn--sm" href="methodology.html#validation">Read validation protocol &rarr;</a>
+              </div>
+              <div class="chart-card__viz">
+                <img src="assets/charts/6-agreement.svg" alt="Chart 6: Nominal Krippendorff's alpha and 95% bootstrap intervals between Anthropic Claude and Google Gemini 4 Neon">
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section__head">
+          <h2>All 11 Evaluated UK ATRS Records (Click Any Row to Inspect Verbatim Quotes)</h2>
+          <p class="section__sub">Rare categories (&lt;20 units) are reported transparently as quote-backed lists rather than fragile shares.</p>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>ATRS Record</th>
+                <th>Reconciled Owner</th>
+                <th>Class</th>
+                <th class="num">Maryland SMS</th>
+                <th>Study Named</th>
+                <th>Reported Outcome(s) &amp; Direction</th>
+                <th class="num">Quotes</th>
+              </tr>
+            </thead>
+            <tbody>
+          <tr class="clickable" onclick="window.location='explorer.html?record=dwp-universal-credit-advances-model'">
+            <td><strong>DWP: Universal Credit Advances Model</strong></td>
+            <td>Department for Work and Pensions</td>
+            <td><span class="pill pill--navy">C1</span></td>
+            <td class="num">Level 1</td>
+            <td><strong>Yes</strong></td>
+            <td>service: unfavourable</td>
+            <td class="num"><a href="explorer.html?record=dwp-universal-credit-advances-model">Inspect &rarr;</a></td>
+          </tr>
+          <tr class="clickable" onclick="window.location='explorer.html?record=dsit-consult'">
+            <td><strong>DSIT: Consult</strong></td>
+            <td>Department for Digital, Culture, Media and Sport</td>
+            <td><span class="pill pill--blue">C2a</span></td>
+            <td class="num">Level 1</td>
+            <td><strong>Yes</strong></td>
+            <td>efficiency: favourable</td>
+            <td class="num"><a href="explorer.html?record=dsit-consult">Inspect &rarr;</a></td>
+          </tr>
+          <tr class="clickable" onclick="window.location='explorer.html?record=dsit-gov-dot-uk-chat'">
+            <td><strong>DSIT: GOV.UK Chat</strong></td>
+            <td>Department for Digital, Culture, Media and Sport</td>
+            <td><span class="pill pill--blue">C2a</span></td>
+            <td class="num">Level 1</td>
+            <td><strong>Yes</strong></td>
+            <td>efficiency: mixed; user_experience: mixed</td>
+            <td class="num"><a href="explorer.html?record=dsit-gov-dot-uk-chat">Inspect &rarr;</a></td>
+          </tr>
+          <tr class="clickable" onclick="window.location='explorer.html?record=disclosure-and-barring-service-barring-referral-ai-summary-tool'">
+            <td><strong>Disclosure and Barring Service Barring Referral AI Summary Tool</strong></td>
+            <td>Disclosure and Barring Service</td>
+            <td><span class="pill pill--blue">C2a</span></td>
+            <td class="num">Level 1</td>
+            <td><strong>Yes</strong></td>
+            <td>efficiency: favourable; user_experience: not_reported</td>
+            <td class="num"><a href="explorer.html?record=disclosure-and-barring-service-barring-referral-ai-summary-tool">Inspect &rarr;</a></td>
+          </tr>
+          <tr class="clickable" onclick="window.location='explorer.html?record=dvla-contact-centre-natural-language-ivr'">
+            <td><strong>DVLA: Contact Centre Natural Language IVR</strong></td>
+            <td>Driver and Vehicle Licensing Agency</td>
+            <td><span class="pill pill--blue">C2a</span></td>
+            <td class="num">Level 1</td>
+            <td>No</td>
+            <td>efficiency: favourable; user_experience: favourable</td>
+            <td class="num"><a href="explorer.html?record=dvla-contact-centre-natural-language-ivr">Inspect &rarr;</a></td>
+          </tr>
+          <tr class="clickable" onclick="window.location='explorer.html?record=environment-agency-hello-lamp-post'">
+            <td><strong>Environment Agency: Hello Lamp Post</strong></td>
+            <td>Environment Agency</td>
+            <td><span class="pill pill--blue">C2a</span></td>
+            <td class="num">Level 1</td>
+            <td>No</td>
+            <td>service: favourable</td>
+            <td class="num"><a href="explorer.html?record=environment-agency-hello-lamp-post">Inspect &rarr;</a></td>
+          </tr>
+          <tr class="clickable" onclick="window.location='explorer.html?record=hmrc-logo-detection-and-classification-toolkit-ldk'">
+            <td><strong>HMRC: Logo Detection and Classification Toolkit (LDK)</strong></td>
+            <td>HM Revenue &amp; Customs</td>
+            <td><span class="pill pill--blue">C2a</span></td>
+            <td class="num">Level 1</td>
+            <td>No</td>
+            <td>efficiency: favourable</td>
+            <td class="num"><a href="explorer.html?record=hmrc-logo-detection-and-classification-toolkit-ldk">Inspect &rarr;</a></td>
+          </tr>
+          <tr class="clickable" onclick="window.location='explorer.html?record=health-research-authority-proportionate-review-toolkit'">
+            <td><strong>Health Research Authority: Proportionate Review Toolkit</strong></td>
+            <td>Health Research Authority</td>
+            <td><span class="pill pill--blue">C2a</span></td>
+            <td class="num">Level 1</td>
+            <td>No</td>
+            <td>service: favourable</td>
+            <td class="num"><a href="explorer.html?record=health-research-authority-proportionate-review-toolkit">Inspect &rarr;</a></td>
+          </tr>
+          <tr class="clickable" onclick="window.location='explorer.html?record=nice-norma-nice-ons-recommendation-matching-algorithm'">
+            <td><strong>NICE: NORMA (NICE-ONS Recommendation Matching Algorithm)</strong></td>
+            <td>National Institute for Health and Care Excellence</td>
+            <td><span class="pill pill--blue">C2a</span></td>
+            <td class="num">Level 1</td>
+            <td>No</td>
+            <td>efficiency: favourable</td>
+            <td class="num"><a href="explorer.html?record=nice-norma-nice-ons-recommendation-matching-algorithm">Inspect &rarr;</a></td>
+          </tr>
+          <tr class="clickable" onclick="window.location='explorer.html?record=standards-and-testing-agency-llm-ks2-writing-sample-generator'">
+            <td><strong>Standards and Testing Agency: LLM - KS2 Writing Sample Generator</strong></td>
+            <td>Standards and Testing Agency</td>
+            <td><span class="pill pill--blue">C2a</span></td>
+            <td class="num">Level 1</td>
+            <td>No</td>
+            <td>efficiency: favourable</td>
+            <td class="num"><a href="explorer.html?record=standards-and-testing-agency-llm-ks2-writing-sample-generator">Inspect &rarr;</a></td>
+          </tr>
+          <tr class="clickable" onclick="window.location='explorer.html?record=cabinet-office-assist'">
+            <td><strong>Cabinet Office: Assist</strong></td>
+            <td>Cabinet Office</td>
+            <td><span class="pill pill--teal">C2b</span></td>
+            <td class="num">—</td>
+            <td><strong>Yes</strong></td>
+            <td>efficiency: favourable</td>
+            <td class="num"><a href="explorer.html?record=cabinet-office-assist">Inspect &rarr;</a></td>
+          </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div>
+        <h4>Public AI Monitor (v0.1-alpha)</h4>
+        <p style="margin:0 0 8px;">An independent research project led by <strong>Gabriele Ferretti</strong> at the London School of Economics and Political Science (MPA in Data Science for Public Policy). Independent of UK government departments and not formally endorsed by the LSE Data Science Institute or any public authority.</p>
+        <p style="margin:0;color:#9eb0c7;font-size:12px;">Frozen snapshot release (<code>source_basis: published_atrs_2026-12-13</code> · <code>review_status: pre_right_of_reply</code>). PAIM publishes frozen, dated, versioned snapshots with SHA-256 manifests — never rolling updates.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Findings &amp; Charts</a></li>
+          <li><a href="explorer.html">Interactive 162-Record Explorer</a></li>
+          <li><a href="methodology.html">Methodology &amp; Working Paper</a></li>
+          <li><a href="data.html">Open Data, SHA-256 &amp; Roadmap</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Repository &amp; Consultation</h4>
+        <ul>
+          <li><a href="https://github.com/ga-ferr/public-ai-monitor" target="_blank" rel="noopener">GitHub: ga-ferr/public-ai-monitor</a></li>
+          <li><a href="https://github.com/ga-ferr/public-ai-monitor/discussions" target="_blank" rel="noopener">Consultation Discussions</a></li>
+          <li><a href="https://github.com/ga-ferr/public-ai-monitor/issues" target="_blank" rel="noopener">Corrections &amp; Issues</a></li>
+          <li><a href="assets/paper/PAIM-v0.1-alpha-Working-Paper.pdf">Working Paper PDF (18 pp.)</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+
+</body>
+</html>

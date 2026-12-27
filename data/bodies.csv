@@ -1,0 +1,1242 @@
+paim_id,name,nation,tier,format,in_scope,stratum,snapshot_introduced,excluded_at,exclusion_reason,atrs_mandate,govuk_slug
+PAIM-B-0001,Attorney General's Office,UK,central,Ministerial department,yes,core_executive,0.1,,,mandatory,attorney-generals-office
+PAIM-B-0002,Cabinet Office,UK,central,Ministerial department,yes,core_executive,0.1,,,mandatory,cabinet-office
+PAIM-B-0003,"Department for Business, Innovation, Science and Trade",UK,central,Ministerial department,yes,core_executive,0.1,,,mandatory,department-for-business-innovation-science-and-trade
+PAIM-B-0004,"Department for Digital, Culture, Media and Sport",UK,central,Ministerial department,yes,core_executive,0.1,,,mandatory,department-for-digital-culture-media-and-sport
+PAIM-B-0005,Department for Education,UK,central,Ministerial department,yes,core_executive,0.1,,,mandatory,department-for-education
+PAIM-B-0006,Department for Energy Security and Net Zero,UK,central,Ministerial department,yes,core_executive,0.1,,,mandatory,department-for-energy-security-and-net-zero
+PAIM-B-0007,"Department for Environment, Food & Rural Affairs",UK,central,Ministerial department,yes,core_executive,0.1,,,mandatory,department-for-environment-food-rural-affairs
+PAIM-B-0008,Department for Transport,UK,central,Ministerial department,yes,core_executive,0.1,,,mandatory,department-for-transport
+PAIM-B-0009,Department for Work and Pensions,UK,central,Ministerial department,yes,core_executive,0.1,,,mandatory,department-for-work-pensions
+PAIM-B-0010,Department of Health and Social Care,UK,central,Ministerial department,yes,core_executive,0.1,,,mandatory,department-of-health-and-social-care
+PAIM-B-0011,"Foreign, Commonwealth & Development Office",UK,central,Ministerial department,yes,core_executive,0.1,,,mandatory,foreign-commonwealth-development-office
+PAIM-B-0012,HM Treasury,UK,central,Ministerial department,yes,core_executive,0.1,,,mandatory,hm-treasury
+PAIM-B-0013,Home Office,UK,central,Ministerial department,yes,core_executive,0.1,,,mandatory,home-office
+PAIM-B-0014,Ministry of Defence,UK,central,Ministerial department,yes,core_executive,0.1,,,mandatory,ministry-of-defence
+PAIM-B-0015,"Ministry of Housing, Communities and Local Government",UK,central,Ministerial department,yes,core_executive,0.1,,,mandatory,ministry-of-housing-communities-local-government
+PAIM-B-0016,Ministry of Justice,UK,central,Ministerial department,yes,core_executive,0.1,,,mandatory,ministry-of-justice
+PAIM-B-0017,Northern Ireland Office,UK,central,Ministerial department,yes,core_executive,0.1,,,mandatory,northern-ireland-office
+PAIM-B-0018,Office of the Advocate General for Scotland,UK,central,Ministerial department,yes,core_executive,0.1,,,mandatory,office-of-the-advocate-general-for-scotland
+PAIM-B-0019,Office of the Leader of the House of Commons,UK,central,Ministerial department,no,,,functional filter,"ministerial office counted with the Cabinet Office, PAIM-B-0002",mandatory,the-office-of-the-leader-of-the-house-of-commons
+PAIM-B-0020,Office of the Leader of the House of Lords,UK,central,Ministerial department,no,,,functional filter,"ministerial office counted with the Cabinet Office, PAIM-B-0002",mandatory,office-of-the-leader-of-the-house-of-lords
+PAIM-B-0021,Scotland Office,UK,central,Ministerial department,yes,core_executive,0.1,,,mandatory,scotland-office
+PAIM-B-0022,UK Export Finance,UK,central,Ministerial department,yes,core_executive,0.1,,,mandatory,uk-export-finance
+PAIM-B-0023,Wales Office,UK,central,Ministerial department,yes,core_executive,0.1,,,mandatory,wales-office
+PAIM-B-0024,Competition and Markets Authority,UK,central,Non-ministerial department,yes,core_executive,0.1,,,mandatory,competition-and-markets-authority
+PAIM-B-0025,Crown Prosecution Service,UK,central,Non-ministerial department,yes,core_executive,0.1,,,mandatory,crown-prosecution-service
+PAIM-B-0026,Food Standards Agency,UK,central,Non-ministerial department,yes,core_executive,0.1,,,mandatory,food-standards-agency
+PAIM-B-0027,Forestry Commission,UK,central,Non-ministerial department,yes,core_executive,0.1,,,mandatory,forestry-commission
+PAIM-B-0028,Government Actuary's Department,UK,central,Non-ministerial department,yes,core_executive,0.1,,,mandatory,government-actuarys-department
+PAIM-B-0029,Government Legal Department,UK,central,Non-ministerial department,yes,core_executive,0.1,,,mandatory,government-legal-department
+PAIM-B-0030,HM Land Registry,UK,central,Non-ministerial department,yes,core_executive,0.1,,,mandatory,land-registry
+PAIM-B-0031,HM Revenue & Customs,UK,central,Non-ministerial department,yes,core_executive,0.1,,,mandatory,hm-revenue-customs
+PAIM-B-0032,National Crime Agency,UK,central,Non-ministerial department,no,,,functional filter,"police or fire service, or a body that oversees or serves one",mandatory,national-crime-agency
+PAIM-B-0033,National Savings and Investments,UK,central,Non-ministerial department,yes,core_executive,0.1,,,mandatory,nsandi
+PAIM-B-0034,Office of Rail and Road,UK,central,Non-ministerial department,yes,core_executive,0.1,,,mandatory,office-of-rail-and-road
+PAIM-B-0035,Ofgem,UK,central,Non-ministerial department,yes,core_executive,0.1,,,mandatory,ofgem
+PAIM-B-0036,Ofqual,UK,central,Non-ministerial department,yes,core_executive,0.1,,,mandatory,ofqual
+PAIM-B-0037,Ofsted,UK,central,Non-ministerial department,yes,core_executive,0.1,,,mandatory,ofsted
+PAIM-B-0038,Ofwat,UK,central,Non-ministerial department,yes,core_executive,0.1,,,mandatory,the-water-services-regulation-authority
+PAIM-B-0039,Serious Fraud Office,UK,central,Non-ministerial department,yes,core_executive,0.1,,,mandatory,serious-fraud-office
+PAIM-B-0040,Supreme Court of the United Kingdom,UK,central,Non-ministerial department,no,,,listing,"a judicial body, outside the executive the Monitor covers",not_assessed,supreme-court-of-the-united-kingdom
+PAIM-B-0041,The Charity Commission,UK,central,Non-ministerial department,yes,core_executive,0.1,,,mandatory,charity-commission
+PAIM-B-0042,The National Archives,UK,central,Non-ministerial department,yes,core_executive,0.1,,,mandatory,the-national-archives
+PAIM-B-0043,UK Statistics Authority,UK,central,Non-ministerial department,yes,core_executive,0.1,,,mandatory,uk-statistics-authority
+PAIM-B-0044,Active Travel England,UK,central,Executive agency,yes,core_executive,0.1,,,conditional,active-travel-england
+PAIM-B-0045,Animal and Plant Health Agency,UK,central,Executive agency,yes,core_executive,0.1,,,conditional,animal-and-plant-health-agency
+PAIM-B-0046,"Centre for Environment, Fisheries and Aquaculture Science",UK,central,Executive agency,yes,core_executive,0.1,,,conditional,centre-for-environment-fisheries-and-aquaculture-science
+PAIM-B-0047,Companies House,UK,central,Executive agency,yes,core_executive,0.1,,,conditional,companies-house
+PAIM-B-0048,Criminal Injuries Compensation Authority,UK,central,Executive agency,yes,core_executive,0.1,,,conditional,criminal-injuries-compensation-authority
+PAIM-B-0049,Defence Science and Technology Laboratory,UK,central,Executive agency,yes,core_executive,0.1,,,conditional,defence-science-and-technology-laboratory
+PAIM-B-0050,Driver and Vehicle Licensing Agency,UK,central,Executive agency,yes,core_executive,0.1,,,conditional,driver-and-vehicle-licensing-agency
+PAIM-B-0051,Driver and Vehicle Standards Agency,UK,central,Executive agency,yes,core_executive,0.1,,,conditional,driver-and-vehicle-standards-agency
+PAIM-B-0052,Fair Work Agency,UK,central,Executive agency,yes,core_executive,0.1,,,conditional,fair-work-agency
+PAIM-B-0053,FCDO Services ,UK,central,Executive agency,yes,core_executive,0.1,,,conditional,fcdo-services
+PAIM-B-0054,Forest Research,UK,central,Executive agency,yes,core_executive,0.1,,,conditional,forest-research
+PAIM-B-0055,Forestry England,UK,central,Executive agency,yes,core_executive,0.1,,,conditional,forest-enterprise-england
+PAIM-B-0056,Government Commercial Agency,UK,central,Executive agency,yes,core_executive,0.1,,,conditional,government-commercial-agency
+PAIM-B-0057,Government Internal Audit Agency,UK,central,Executive agency,yes,core_executive,0.1,,,conditional,government-internal-audit-agency
+PAIM-B-0058,Government Property Agency,UK,central,Executive agency,yes,core_executive,0.1,,,conditional,government-property-agency
+PAIM-B-0059,HM Courts & Tribunals Service,UK,central,Executive agency,no,,,functional filter,"court, tribunal or parole administration",conditional,hm-courts-and-tribunals-service
+PAIM-B-0060,HM Prison and Probation Service,UK,central,Executive agency,yes,core_executive,0.1,,,mandatory,hm-prison-and-probation-service
+PAIM-B-0061,Intellectual Property Office,UK,central,Executive agency,yes,core_executive,0.1,,,conditional,intellectual-property-office
+PAIM-B-0062,Legal Aid Agency,UK,central,Executive agency,yes,core_executive,0.1,,,conditional,legal-aid-agency
+PAIM-B-0063,Legal Services Agency (Northern Ireland),Northern Ireland,devolved,Core Government - Executive Agency,yes,core_executive,0.1,,,not_covered_devolved,legal-services-agency-northern-ireland
+PAIM-B-0064,Maritime and Coastguard Agency,UK,central,Executive agency,yes,core_executive,0.1,,,conditional,maritime-and-coastguard-agency
+PAIM-B-0065,Medicines and Healthcare products Regulatory Agency,UK,central,Executive agency,no,,,functional filter,health service body or health regulator,conditional,medicines-and-healthcare-products-regulatory-agency
+PAIM-B-0066,Met Office,UK,central,Executive agency,yes,core_executive,0.1,,,conditional,met-office
+PAIM-B-0067,Northern Ireland Courts and Tribunals Service,Northern Ireland,devolved,Core Government - Executive Agency,no,,,functional filter,"court, tribunal or parole administration",not_covered_devolved,northern-ireland-court-service
+PAIM-B-0068,Northern Ireland Prison Service,Northern Ireland,devolved,Core Government - Executive Agency,yes,core_executive,0.1,,,not_covered_devolved,northern-ireland-prison-service
+PAIM-B-0069,Northern Ireland Statistics and Research Agency,Northern Ireland,devolved,Core Government - Executive Agency,yes,core_executive,0.1,,,not_covered_devolved,northern-ireland-statistics-and-research-agency
+PAIM-B-0070,Office of the Public Guardian,UK,central,Executive agency,yes,core_executive,0.1,,,conditional,office-of-the-public-guardian
+PAIM-B-0071,Planning Inspectorate,UK,central,Executive agency,yes,core_executive,0.1,,,conditional,planning-inspectorate
+PAIM-B-0072,Queen Elizabeth II Conference Centre,UK,central,Executive agency,yes,core_executive,0.1,,,conditional,queen-elizabeth-ii-conference-centre
+PAIM-B-0073,Rural Payments Agency,UK,central,Executive agency,yes,core_executive,0.1,,,conditional,rural-payments-agency
+PAIM-B-0074,Skills England,UK,central,Executive agency,yes,core_executive,0.1,,,conditional,skills-england
+PAIM-B-0075,Standards and Testing Agency,UK,central,Executive agency,yes,core_executive,0.1,,,conditional,standards-and-testing-agency
+PAIM-B-0076,Submarine Delivery Agency,UK,central,Executive agency,yes,core_executive,0.1,,,conditional,submarine-delivery-agency
+PAIM-B-0077,Teaching Regulation Agency,UK,central,Executive agency,yes,core_executive,0.1,,,conditional,teaching-regulation-agency
+PAIM-B-0078,The Insolvency Service,UK,central,Executive agency,yes,core_executive,0.1,,,conditional,insolvency-service
+PAIM-B-0079,UK Debt Management Office,UK,central,Executive agency,yes,core_executive,0.1,,,conditional,uk-debt-management-office
+PAIM-B-0080,UK Health Security Agency,UK,central,Executive agency,no,,,functional filter,health service body or health regulator,conditional,uk-health-security-agency
+PAIM-B-0081,UK Hydrographic Office,UK,central,Executive agency,yes,core_executive,0.1,,,conditional,uk-hydrographic-office
+PAIM-B-0082,Vehicle Certification Agency,UK,central,Executive agency,yes,core_executive,0.1,,,conditional,vehicle-certification-agency
+PAIM-B-0083,Veterinary Medicines Directorate,UK,central,Executive agency,yes,core_executive,0.1,,,conditional,veterinary-medicines-directorate
+PAIM-B-0084,Wilton Park,UK,central,Executive agency,yes,core_executive,0.1,,,conditional,wilton-park
+PAIM-B-0085,Youth Justice Agency of Northern Ireland,Northern Ireland,devolved,Core Government - Executive Agency,yes,core_executive,0.1,,,not_covered_devolved,youth-justice-agency-of-northern-ireland
+PAIM-B-0086,Advanced Research and Invention Agency,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,advanced-research-and-invention-agency
+PAIM-B-0087,"Advisory, Conciliation and Arbitration Service",UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,acas
+PAIM-B-0088,Agri-Food and Biosciences Institute (Northern Ireland),Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,agri-food-and-biosciences-institute
+PAIM-B-0089,Agriculture and Horticulture Development Board,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,agriculture-and-horticulture-development-board
+PAIM-B-0090,Armed Forces Covenant Fund Trust,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,armed-forces-covenant-fund-trust
+PAIM-B-0091,Arts Council England,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,arts-council-england
+PAIM-B-0092,AWE Nuclear Security Technologies,UK,central,Executive non-departmental public body,no,,,functional filter,commercial trading or infrastructure corporation,conditional,awe-nuclear-security-technologies
+PAIM-B-0093,Board of Trustees of the Royal Botanic Gardens Kew,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,board-of-trustees-of-the-royal-botanic-gardens-kew
+PAIM-B-0094,British Council,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,british-council
+PAIM-B-0095,British Film Institute,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,british-film-institute
+PAIM-B-0096,British Hallmarking Council,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,british-hallmarking-council
+PAIM-B-0097,British Library,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,british-library
+PAIM-B-0098,British Museum,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,british-museum
+PAIM-B-0099,British Transport Police Authority,UK,central,Executive non-departmental public body,no,,,functional filter,"police or fire service, or a body that oversees or serves one",conditional,british-transport-police-authority
+PAIM-B-0100,Building Safety Regulator,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,building-safety-regulator
+PAIM-B-0101,Cafcass,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,children-and-family-court-advisory-and-support-service
+PAIM-B-0102,Care Quality Commission,UK,central,Executive non-departmental public body,no,,,functional filter,health service body or health regulator,conditional,care-quality-commission
+PAIM-B-0103,Civil Nuclear Police Authority,UK,central,Executive non-departmental public body,no,,,functional filter,"police or fire service, or a body that oversees or serves one",conditional,civil-nuclear-police-authority
+PAIM-B-0104,Civil Service Commission,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,civil-service-commission
+PAIM-B-0105,Committee on Climate Change,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,committee-on-climate-change
+PAIM-B-0106,Commonwealth Scholarship Commission in the UK,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,commonwealth-scholarship-commission-in-the-uk
+PAIM-B-0107,Competition Service,UK,central,Executive non-departmental public body,no,,,functional filter,"court, tribunal or parole administration (administers appeals against competition rulings (its GOV.UK page), as the Valuation Tribunal Service does for valuations)",conditional,competition-service
+PAIM-B-0108,Construction Industry Training Board,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,construction-industry-training-board
+PAIM-B-0109,Consumer Council for Water,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,consumer-council-for-water
+PAIM-B-0110,Corporate Officers of the House of Commons,UK,central,Executive non-departmental public body,no,,,listing,"a parliamentary body, outside the executive the Monitor covers",not_assessed,corporate-officers-of-the-house-of-commons
+PAIM-B-0111,Corporate Officers of the House of Lords,UK,central,Executive non-departmental public body,no,,,listing,"a parliamentary body, outside the executive the Monitor covers",not_assessed,corporate-officers-of-the-house-of-lords
+PAIM-B-0112,Criminal Cases Review Commission,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,criminal-cases-review-commission
+PAIM-B-0113,Disclosure and Barring Service,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,disclosure-and-barring-service
+PAIM-B-0114,East West Railway Company Limited,UK,central,Executive non-departmental public body,no,,,functional filter,"commercial trading or infrastructure corporation (builds rail infrastructure, as HS2 does)",conditional,east-west-railway-company
+PAIM-B-0115,Ebbsfleet Development Corporation,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,ebbsfleet-development-corporation
+PAIM-B-0116,Engineering Construction Industry Training Board,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,engineering-construction-industry-training-board
+PAIM-B-0117,Environment Agency,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,environment-agency
+PAIM-B-0118,Equality and Human Rights Commission,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,equality-and-human-rights-commission
+PAIM-B-0119,Euston Delivery Company,UK,central,Executive non-departmental public body,no,,,functional filter,"commercial trading or infrastructure corporation (builds rail infrastructure, as HS2 does)",conditional,euston-delivery-company
+PAIM-B-0120,Financial Reporting Council,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,financial-reporting-council
+PAIM-B-0121,Gambling Commission,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,gambling-commission
+PAIM-B-0122,Great Britain-China Centre,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,great-britain-china-centre
+PAIM-B-0123,Great British Energy – Nuclear,UK,central,Executive non-departmental public body,no,,,functional filter,commercial trading or infrastructure corporation (a nuclear development company),conditional,great-british-energy-nuclear
+PAIM-B-0124,Greater Cambridge Development Corporation,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,greater-cambridge-development-corporation
+PAIM-B-0125,Health and Safety Executive,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,health-and-safety-executive
+PAIM-B-0126,Health Research Authority,UK,central,Executive non-departmental public body,no,,,functional filter,health service body or health regulator,conditional,health-research-authority
+PAIM-B-0127,Health Services Safety Investigations Body,UK,central,Executive non-departmental public body,no,,,functional filter,health service body or health regulator (health safety investigations in England; stands beside the Care Quality Commission),conditional,health-services-safety-investigations-body
+PAIM-B-0128,High Speed Two (HS2) Limited,UK,central,Executive non-departmental public body,no,,,functional filter,commercial trading or infrastructure corporation,conditional,high-speed-two-limited
+PAIM-B-0129,Historic England,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,historic-england
+PAIM-B-0130,Homes England,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,homes-england
+PAIM-B-0131,Horniman Public Museum and Public Park Trust,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,horniman-museum
+PAIM-B-0132,Horserace Betting Levy Board,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,horserace-betting-levy-board
+PAIM-B-0133,Housing Ombudsman,UK,central,Executive non-departmental public body,no,,,functional filter,"legislative commission, audit office, ombudsman or advisory body",conditional,housing-ombudsman
+PAIM-B-0134,HSC Business Services Organisation (Northern Ireland),Northern Ireland,devolved,ALB - Non-Departmental Public Body,no,,,functional filter,health service body or health regulator (shared services of Northern Ireland's health service; its counterparts in the other nations are health bodies and out),not_covered_devolved,hsc-business-services-organisation-northern-ireland
+PAIM-B-0135,Human Fertilisation and Embryology Authority,UK,central,Executive non-departmental public body,no,,,functional filter,health service body or health regulator,conditional,human-fertilisation-and-embryology-authority
+PAIM-B-0136,Human Tissue Authority,UK,central,Executive non-departmental public body,no,,,functional filter,health service body or health regulator,conditional,human-tissue-authority
+PAIM-B-0137,Immigration Advice Authority,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,immigration-advice-authority
+PAIM-B-0138,Imperial War Museum,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,imperial-war-museum
+PAIM-B-0139,Independent Football Regulator,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,independent-football-regulator
+PAIM-B-0140,Independent Monitoring Authority for the Citizens’ Rights Agreements,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,independent-monitoring-authority-for-the-citizens-rights-agreements
+PAIM-B-0141,Independent Office for Police Conduct,UK,central,Executive non-departmental public body,no,,,functional filter,"police or fire service, or a body that oversees or serves one",conditional,independent-office-for-police-conduct
+PAIM-B-0142,Independent Parliamentary Standards Authority ,UK,central,Executive non-departmental public body,no,,,listing,"a parliamentary body, outside the executive the Monitor covers",not_assessed,independent-parliamentary-standards-authority
+PAIM-B-0143,Information Commission ,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,information-commission
+PAIM-B-0144,Joint Nature Conservation Committee,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,joint-nature-conservation-committee
+PAIM-B-0145,Judicial Appointments Commission,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,judicial-appointments-commission
+PAIM-B-0146,Leasehold Advisory Service,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,leasehold-advisory-service
+PAIM-B-0147,Legal Services Board,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,legal-services-board
+PAIM-B-0148,Livestock and Meat Commission for Northern Ireland,Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,livestock-and-meat-commission-for-northern-ireland
+PAIM-B-0149,Local Audit Office,UK,central,Executive non-departmental public body,no,,,functional filter,"legislative commission, audit office, ombudsman or advisory body (oversees the audit of public bodies in England (its GOV.UK page))",conditional,local-audit-office
+PAIM-B-0150,Marine Management Organisation,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,marine-management-organisation
+PAIM-B-0151,Marshall Aid Commemoration Commission,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,marshall-aid-commemoration-commission
+PAIM-B-0152,Mining Remediation Authority,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,mining-remediation-authority
+PAIM-B-0153,Money and Pensions Service,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,single-financial-guidance-body
+PAIM-B-0154,Museum of the Home,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,geffrye-museum
+PAIM-B-0155,National Army Museum,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,national-army-museum
+PAIM-B-0156,National Gallery,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,national-gallery
+PAIM-B-0157,National Heritage Memorial Fund,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,national-heritage-memorial-fund
+PAIM-B-0158,National Highways,UK,central,Executive non-departmental public body,no,,,functional filter,commercial trading or infrastructure corporation,conditional,national-highways
+PAIM-B-0159,National Institute for Health and Care Excellence,UK,central,Executive non-departmental public body,no,,,functional filter,health service body or health regulator,conditional,national-institute-for-clinical-excellence
+PAIM-B-0160,National Museums Liverpool,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,national-museums-liverpool
+PAIM-B-0161,National Portrait Gallery,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,national-portrait-gallery
+PAIM-B-0162,National Wealth Fund,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,national-wealth-fund
+PAIM-B-0163,Natural England,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,natural-england
+PAIM-B-0164,Natural History Museum,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,natural-history-museum
+PAIM-B-0165,Network Rail,UK,central,Executive non-departmental public body,no,,,functional filter,commercial trading or infrastructure corporation,conditional,network-rail
+PAIM-B-0166,NHS England,UK,central,Executive non-departmental public body,no,,,functional filter,health service body or health regulator,conditional,nhs-england
+PAIM-B-0167,North Sea Transition Authority,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,north-sea-transition-authority
+PAIM-B-0168,"Northern Ireland Council for the Curriculum, Examinations and Assessment",Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,northern-ireland-council-for-the-curriculum-examinations-and-assessment
+PAIM-B-0169,Northern Ireland Housing Executive,Northern Ireland,devolved,ALB - Non-Departmental Public Body / Public Corporation,no,,,functional filter,commercial trading or infrastructure corporation,not_covered_devolved,northern-ireland-housing-executive
+PAIM-B-0170,Northern Ireland Human Rights Commission,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,northern-ireland-human-rights-commission
+PAIM-B-0171,Northern Ireland Policing Board,Northern Ireland,devolved,ALB - Non-Departmental Public Body,no,,,functional filter,"police or fire service, or a body that oversees or serves one",not_covered_devolved,northern-ireland-policing-board
+PAIM-B-0172,Northern Lighthouse Board,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,northern-lighthouse-board
+PAIM-B-0173,Nuclear Decommissioning Authority,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,nuclear-decommissioning-authority
+PAIM-B-0174,Oak National Academy,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,oak-national-academy
+PAIM-B-0175,Office for Budget Responsibility,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,office-for-budget-responsibility
+PAIM-B-0176,Office for Environmental Protection,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,office-for-environmental-protection
+PAIM-B-0177,Office for Students,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,office-for-students
+PAIM-B-0178,Office of the Children's Commissioner,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,office-of-the-children-s-commissioner
+PAIM-B-0179,Parades Commission for Northern Ireland,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,parades-commission-for-northern-ireland
+PAIM-B-0180,Parole Board,UK,central,Executive non-departmental public body,no,,,functional filter,"court, tribunal or parole administration",conditional,parole-board
+PAIM-B-0181,Police Service of Northern Ireland,Northern Ireland,devolved,ALB - Non-Departmental Public Body,no,,,functional filter,"police or fire service, or a body that oversees or serves one",not_covered_devolved,police-service-of-northern-ireland
+PAIM-B-0182,Reclaim Fund Ltd,UK,central,Executive non-departmental public body,no,,,functional filter,commercial trading or infrastructure corporation,conditional,reclaim-fund-ltd
+PAIM-B-0183,Regulator of Social Housing,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,regulator-of-social-housing
+PAIM-B-0184,Royal Air Force Museum,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,royal-air-force-museum
+PAIM-B-0185,Royal Armouries Museum,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,royal-armouries-museum
+PAIM-B-0186,Royal Museums Greenwich,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,royal-museums-greenwich
+PAIM-B-0187,Royal Navy Museums,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,royal-naval-museum
+PAIM-B-0188,Salix Finance Ltd,UK,central,Executive non-departmental public body,no,,,functional filter,commercial trading or infrastructure corporation,conditional,salix-finance-ltd
+PAIM-B-0189,Science Advisory Committees,UK,central,Executive non-departmental public body,no,,,functional filter,"legislative commission, audit office, ombudsman or advisory body",conditional,science-advisory-committees
+PAIM-B-0190,Science Museum Group,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,science-museum-group
+PAIM-B-0191,Seafish,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,seafish
+PAIM-B-0192,Security Industry Authority,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,security-industry-authority
+PAIM-B-0193,Single Source Regulations Office,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,single-source-regulations-office
+PAIM-B-0194,Sir John Soane's Museum,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,sir-john-soane-s-museum
+PAIM-B-0195,Small Business Commissioner,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,small-business-commissioner
+PAIM-B-0196,Social Work England,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,social-work-england
+PAIM-B-0197,Sport England,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,sport-england
+PAIM-B-0198,Sports Grounds Safety Authority,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,sports-grounds-safety-authority
+PAIM-B-0199,Student Loans Company,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,student-loans-company
+PAIM-B-0200,Tate,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,tate
+PAIM-B-0201,The Independent Commission for Reconciliation and Information Recovery,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,the-independent-commission-for-reconciliation-and-information-recovery
+PAIM-B-0202,The National Lottery Community Fund,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,the-national-lottery-community-fund
+PAIM-B-0203,The Pensions Regulator,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,the-pensions-regulator
+PAIM-B-0204,Trade Remedies Authority,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,trade-remedies-authority
+PAIM-B-0205,Transport Focus,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,transport-focus
+PAIM-B-0206,Trinity House,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,trinity-house
+PAIM-B-0207,UK Anti-Doping,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,uk-anti-doping
+PAIM-B-0208,UK Atomic Energy Authority,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,uk-atomic-energy-authority
+PAIM-B-0209,UK Infrastructure Bank,UK,central,Executive non-departmental public body,no,,,functional filter,"predecessor of a body already counted, PAIM-B-0162",conditional,uk-infrastructure-bank
+PAIM-B-0210,UK Research and Innovation,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,uk-research-and-innovation
+PAIM-B-0211,UK Sport,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,uk-sport
+PAIM-B-0212,Valuation Tribunal Service,UK,central,Executive non-departmental public body,no,,,functional filter,"court, tribunal or parole administration",conditional,valuation-tribunal-service-for-england-valuation-tribunal-service
+PAIM-B-0213,Victoria and Albert Museum,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,victoria-and-albert-museum
+PAIM-B-0214,VisitBritain,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,visitbritain
+PAIM-B-0215,VisitEngland,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,visitengland
+PAIM-B-0216,Wallace Collection,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,wallace-collection
+PAIM-B-0217,Westminster Foundation for Democracy,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,westminster-foundation-for-democracy
+PAIM-B-0218,Youth Justice Board for England and Wales,UK,central,Executive non-departmental public body,yes,exec_ndpb_clean,1.0,,,conditional,youth-justice-board-for-england-and-wales
+PAIM-B-0219,Academy for Social Justice,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,academy-for-social-justice
+PAIM-B-0220,Administration of Radioactive Substances Advisory Committee,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,administration-of-radioactive-substances-advisory-committee
+PAIM-B-0221,Advisory Committee for Social Science,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,advisory-committee-for-social-science
+PAIM-B-0222,Advisory Committee on Animal Feedingstuffs,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,advisory-committee-on-animal-feedingstuffs
+PAIM-B-0223,Advisory Committee on Novel Foods and Processes,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,advisory-committee-on-novel-foods-and-processes
+PAIM-B-0224,Advisory Committee on the Microbiological Safety of Food,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,advisory-committee-on-the-microbiological-safety-of-food
+PAIM-B-0225,Advisory Group on Military and Emergency Response Medicine,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,advisory-group-on-military-medicine
+PAIM-B-0226,Air Accidents Investigation Branch,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,air-accidents-investigation-branch
+PAIM-B-0227,Armed Forces Commissioner,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,armed-forces-commissioner
+PAIM-B-0228,Arts Council of Northern Ireland,Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,arts-council-of-northern-ireland
+PAIM-B-0229,Arts Council of Wales,Wales,devolved,Executive body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,arts-council-of-wales
+PAIM-B-0230,Bank of England,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,bank-of-england
+PAIM-B-0231,BBC World Service,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,bbc-world-service
+PAIM-B-0232,British Business Bank,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,british-business-bank
+PAIM-B-0233,British Technology Investments Ltd,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,british-technology-investments-ltd
+PAIM-B-0234,British Wool,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,british-wool
+PAIM-B-0235,Broads Authority,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,broads-authority
+PAIM-B-0236,Cambridge Growth Company,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,cambridge-growth-company
+PAIM-B-0237,Careers Wales,Wales,devolved,Welsh Government owned company,no,,,listing,a government-owned company,not_assessed,careers-wales
+PAIM-B-0238,Central Advisory Committee on Compensation,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,central-advisory-committee-on-compensation
+PAIM-B-0239,Certification Officer,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,certification-officer
+PAIM-B-0240,Chevening Scholarship Programme ,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,chevening-foundation
+PAIM-B-0241,Child Safeguarding Practice Review Panel,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,child-safeguarding-practice-review-panel
+PAIM-B-0242,Churches Conservation Trust,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,churches-conservation-trust
+PAIM-B-0243,College of Policing,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,college-of-policing
+PAIM-B-0244,Commission for Countering Extremism,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,commission-for-countering-extremism
+PAIM-B-0245,Commissioner for Public Appointments,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,commissioner-for-public-appointments
+PAIM-B-0246,Committee on Fuel Poverty,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,committee-on-fuel-poverty
+PAIM-B-0247,Committee on Radioactive Waste Management,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,committee-on-radioactive-waste-management
+PAIM-B-0248,"Committee on Toxicity of Chemicals in Food, Consumer Products and the Environment",UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,committee-on-toxicity-of-chemicals-in-food-consumer-products-and-the-environment
+PAIM-B-0249,Company Names Tribunal,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,company-names-tribunal
+PAIM-B-0250,Council for Science and Technology,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,council-for-science-and-technology
+PAIM-B-0251,Covent Garden Market Authority,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,covent-garden-market-authority
+PAIM-B-0252,Dartmoor National Park Authority,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,dartmoor-national-park-authority
+PAIM-B-0253,Defence and Security Media Advisory Committee,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,defence-and-security-media-advisory-committee
+PAIM-B-0254,Defence Nuclear Safety Expert Committee,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,defence-nuclear-safety-committee
+PAIM-B-0255,Department for Communities (Northern Ireland),Northern Ireland,devolved,Executive department,yes,core_executive,0.1,,,not_covered_devolved,department-for-communities-northern-ireland
+PAIM-B-0256,Department for Infrastructure (Northern Ireland),Northern Ireland,devolved,Executive department,yes,core_executive,0.1,,,not_covered_devolved,department-for-infrastructure-northern-ireland
+PAIM-B-0257,Department for the Economy (Northern Ireland),Northern Ireland,devolved,Executive department,yes,core_executive,0.1,,,not_covered_devolved,department-for-the-economy-northern-ireland
+PAIM-B-0258,"Department of Agriculture, Environment and Rural Affairs (Northern Ireland)",Northern Ireland,devolved,Executive department,yes,core_executive,0.1,,,not_covered_devolved,department-of-agriculture-environment-and-rural-affairs-northern-ireland
+PAIM-B-0259,Department of Education (Northern Ireland),Northern Ireland,devolved,Executive department,yes,core_executive,0.1,,,not_covered_devolved,department-of-education
+PAIM-B-0260,Department of Finance (Northern Ireland),Northern Ireland,devolved,Executive department,yes,core_executive,0.1,,,not_covered_devolved,department-of-finance-northern-ireland
+PAIM-B-0261,Department of Health (Northern Ireland),Northern Ireland,devolved,Executive department,yes,core_executive,0.1,,,not_covered_devolved,department-of-health-northern-ireland
+PAIM-B-0262,Department of Justice (Northern Ireland),Northern Ireland,devolved,Executive department,yes,core_executive,0.1,,,not_covered_devolved,department-of-justice-northern-ireland
+PAIM-B-0263,Disabled Persons Transport Advisory Committee,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,disabled-persons-transport-advisory-committee
+PAIM-B-0264,Drinking Water Inspectorate,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,the-drinking-water-inspectorate
+PAIM-B-0265,Electricity Settlements Company,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,electricity-settlements-company
+PAIM-B-0266,English Institute of Sport,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,english-institute-of-sport
+PAIM-B-0267,Estyn,Wales,devolved,Independent statutory office holder,no,,,listing,a commissioner or ombudsman (statutory office holder),not_assessed,estyn
+PAIM-B-0268,Evaluation Task Force,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,evaluation-task-force
+PAIM-B-0269,Exmoor National Park Authority,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,exmoor-national-park-authority
+PAIM-B-0270,Export Guarantees Advisory Council,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,export-guarantees-advisory-council
+PAIM-B-0271,Financial Conduct Authority,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,financial-conduct-authority
+PAIM-B-0272,Fire Service College,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,fire-service-college
+PAIM-B-0273,Flood Forecasting Centre,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,flood-forecasting-centre
+PAIM-B-0274,Flood Re,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,flood-re
+PAIM-B-0275,Forensic Science Regulator,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,forensic-science-regulator
+PAIM-B-0276,Government Communications Headquarters,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,government-communications-headquarters
+PAIM-B-0277,Government Debt Management Function,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,government-debt-management-function
+PAIM-B-0278,Government Estates Management,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,government-estates-management
+PAIM-B-0279,Government Office for Science,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,government-office-for-science
+PAIM-B-0280,Government People Function,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,government-people-function
+PAIM-B-0281,Great British Energy,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,great-british-energy
+PAIM-B-0282,Groceries Code Adjudicator,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,groceries-code-adjudicator
+PAIM-B-0283,Higher Education Statistics Agency,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,higher-education-statistical-agency
+PAIM-B-0284,HM Crown Prosecution Service Inspectorate,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,hm-crown-prosecution-service-inspectorate
+PAIM-B-0285,HM Government Communications Centre,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,hm-government-communications-centre
+PAIM-B-0286,HM Inspectorate of Constabulary and Fire & Rescue Services,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,hm-inspectorate-of-constabulary-and-fire-rescue-services
+PAIM-B-0287,HM Inspectorate of Prisons,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,hm-inspectorate-of-prisons
+PAIM-B-0288,HM Inspectorate of Probation,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,hm-inspectorate-of-probation
+PAIM-B-0289,Independent Adviser on Ministerial Standards,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,independent-adviser-on-ministers-interests
+PAIM-B-0290,Independent Case Examiner,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,independent-case-examiner
+PAIM-B-0291,Independent Complaints Reviewer,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,independent-complaints-reviewer
+PAIM-B-0292,Independent Family Returns Panel,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,independent-family-returns-panel
+PAIM-B-0293,Independent Medical Expert Group,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,independent-medical-expert-group
+PAIM-B-0294,Independent Monitoring Boards,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,independent-monitoring-boards-of-prisons-immigration-removal-centres-and-short-term-holding-rooms
+PAIM-B-0295,Independent Review Mechanism,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,independent-review-mechanism
+PAIM-B-0296,Independent Reviewer of Terrorism Legislation,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,independent-reviewer-of-terrorism-legislation
+PAIM-B-0297,Independent Water Commission,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,independent-water-commission
+PAIM-B-0298,Industrial Development Advisory Board,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,industrial-development-advisory-board
+PAIM-B-0299,Industrial Strategy Advisory Council,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,industrial-strategy-advisory-council
+PAIM-B-0300,Infected Blood Compensation Authority,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,infected-blood-compensation-authority
+PAIM-B-0301,Infected Blood Memorial Committee,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,the-infected-blood-memorial-committee
+PAIM-B-0302,Intertrade UK,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,intertrade-uk
+PAIM-B-0303,Invest Northern Ireland,Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,invest-northern-ireland
+PAIM-B-0304,Investigatory Powers Commissioner's Office,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,investigatory-powers-commissioners-office
+PAIM-B-0305,Iraq Inquiry,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,iraq-inquiry
+PAIM-B-0306,Joint Maritime Security Centre,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,joint-maritime-security-centre
+PAIM-B-0307,Judicial Appointments and Conduct Ombudsman,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,judicial-appointments-and-conduct-ombudsman
+PAIM-B-0308,Judicial Office,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,judicial-office
+PAIM-B-0309,Labour Relations Agency (Northern Ireland),Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,labour-relations-agency
+PAIM-B-0310,Lake District National Park Authority,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,lake-district-national-park-authority
+PAIM-B-0311,Land Registration Rule Committee,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,land-registration-rule-committee
+PAIM-B-0312,LGBT Veterans Independent Review,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,lgbt-veterans-independent-review
+PAIM-B-0313,Life Sciences Organisation,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,life-sciences-organisation
+PAIM-B-0314,Local Government and Social Care Ombudsman,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,local-government-ombudsman
+PAIM-B-0315,Low Carbon Contracts Company,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,low-carbon-contracts-company
+PAIM-B-0316,Marine Accident Investigation Branch,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,marine-accident-investigation-branch
+PAIM-B-0317,Military Engineering Experimental Establishment,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,military-engineering-experimental-establishment
+PAIM-B-0318,National Counter Terrorism Security Office,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,national-counter-terrorism-security-office
+PAIM-B-0319,National Crime Agency Remuneration Review Body ,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,national-crime-agency-remuneration-review-body
+PAIM-B-0320,National Data Guardian,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,national-data-guardian
+PAIM-B-0321,National Forest Company,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,national-forest-company
+PAIM-B-0322,National Housing Bank,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,national-housing-bank
+PAIM-B-0323,National Infrastructure and Service Transformation Authority,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,national-infrastructure-and-service-transformation-authority
+PAIM-B-0324,National Lottery Heritage Fund,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,national-lottery-heritage-fund
+PAIM-B-0325,Natural Resources Wales,Wales,devolved,Executive body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,natural-resources-wales
+PAIM-B-0326,New Forest National Park Authority,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,new-forest-national-park-authority
+PAIM-B-0327,NHS Wales Informatics Service,Wales,devolved,Other,no,,,listing,"on no list of its nation's bodies, so of no counted type",not_assessed,nhs-wales-informatics-service
+PAIM-B-0328,North York Moors National Park Authority,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,north-york-moors-national-park
+PAIM-B-0329,Northern Ireland Cancer Registry,Northern Ireland,devolved,Other,no,,,listing,"on no list of its nation's bodies, so of no counted type",not_assessed,northern-ireland-cancer-registry
+PAIM-B-0330,Northumberland National Park Authority,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,northumberland-national-park-authority
+PAIM-B-0331,Nuclear Research Advisory Committee,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,nuclear-research-advisory-committee
+PAIM-B-0332,Nuclear Restoration Services,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,nuclear-restoration-services
+PAIM-B-0333,Nuclear Waste Services,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,nuclear-waste-services
+PAIM-B-0334,Ofcom,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,ofcom
+PAIM-B-0335,Office for Equality and Opportunity,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,office-for-equality-and-opportunity
+PAIM-B-0336,Office for National Statistics,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,office-for-national-statistics
+PAIM-B-0337,Office of the Chief Electoral Officer for Northern Ireland,Northern Ireland,devolved,Other,no,,,listing,"on no list of its nation's bodies, so of no counted type",not_assessed,office-of-the-chief-electoral-officer-for-northern-ireland
+PAIM-B-0338,Office of the Independent Prevent Commissioner,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,office-of-the-independent-prevent-commissioner
+PAIM-B-0339,Office of the Police Ombudsman for Northern Ireland,Northern Ireland,devolved,ALB - Non-Departmental Public Body,no,,,functional filter,"police or fire service, or a body that oversees or serves one",not_covered_devolved,office-of-the-police-ombudsman-for-northern-ireland
+PAIM-B-0340,Office of the Registrar of Consultant Lobbyists,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,office-of-the-registrar-of-consultant-lobbyists
+PAIM-B-0341,Office of the Regulator of Community Interest Companies,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,office-of-the-regulator-of-community-interest-companies
+PAIM-B-0342,Office of the Schools Adjudicator,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,office-of-the-schools-adjudicator
+PAIM-B-0343,Official Solicitor and Public Trustee,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,official-solicitor-and-public-trustee
+PAIM-B-0344,Open Innovation Team,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,open-innovation-team
+PAIM-B-0345,PackUK,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,packuk
+PAIM-B-0346,Parliamentary Contributory Pension Fund,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,parliamentary-contributory-pension-fund
+PAIM-B-0347,Payment Systems Regulator,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,payment-systems-regulator
+PAIM-B-0348,Peak District National Park Authority,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,peak-district-national-park
+PAIM-B-0349,Policy Lab,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,policy-lab
+PAIM-B-0350,Porton Biopharma Limited,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,porton-biopharma-limited
+PAIM-B-0351,Prisons and Probation Ombudsman,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,prisons-and-probation-ombudsman
+PAIM-B-0352,Privy Council Office,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,privy-council-office
+PAIM-B-0353,Probation Board for Northern Ireland,Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,probation-board-for-northern-ireland
+PAIM-B-0354,Professional Standards Authority for Health and Social Care,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,professional-standards-authority-for-health-and-social-care
+PAIM-B-0355,Public Health Agency (Northern Ireland),Northern Ireland,devolved,ALB - Non-Departmental Public Body,no,,,functional filter,health service body or health regulator,not_covered_devolved,public-health-agency-northern-ireland
+PAIM-B-0356,Public Health Wales,Wales,devolved,NHS,no,,,listing,a health body,not_assessed,public-health-wales
+PAIM-B-0357,Public Prosecution Service for Northern Ireland,Northern Ireland,devolved,Core Government - Non-Ministerial Government Department,yes,core_executive,0.1,,,not_covered_devolved,public-prosecution-service-for-northern-ireland
+PAIM-B-0358,Public Service Ombudsman,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,public-service-ombudsman
+PAIM-B-0359,Public Services Ombudsman for Wales,Wales,devolved,Independent statutory office holder,no,,,listing,a commissioner or ombudsman (statutory office holder),not_assessed,public-services-ombudsman-for-wales
+PAIM-B-0360,Pubs Code Adjudicator,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,pubs-code-adjudicator
+PAIM-B-0361,Rail Accident Investigation Branch,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,rail-accident-investigation-branch
+PAIM-B-0362,Rail Safety and Standards Board,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,rail-safety-and-standards-board
+PAIM-B-0363,Remploy Pension Scheme Trustees Ltd ,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,remploy-pension-scheme-trustees-ltd
+PAIM-B-0364,Reserve Forces' and Cadets' Associations (RFCA),UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,reserve-forces-and-cadets-associations
+PAIM-B-0365,Royal Mint,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,royal-mint
+PAIM-B-0366,S4C,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,s4c
+PAIM-B-0367,Science Council,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,science-council
+PAIM-B-0368,Scientific Advisory Group for Emergencies,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,scientific-advisory-group-for-emergencies
+PAIM-B-0369,Secret Intelligence Service,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,secret-intelligence-service
+PAIM-B-0370,Sellafield Ltd,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,sellafield-ltd
+PAIM-B-0371,Service Prosecuting Authority,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,service-prosecuting-authority
+PAIM-B-0372,South Downs National Park Authority,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,south-downs-national-park-authority
+PAIM-B-0373,Sport Northern Ireland (Sports Council for Northern Ireland),Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,sports-council-for-northern-ireland
+PAIM-B-0374,Sports Council for Wales,Wales,devolved,Executive body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,sports-council-for-wales
+PAIM-B-0375,The Adjudicator’s Office,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,the-adjudicator-s-office
+PAIM-B-0376,The Crown Estate,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,the-crown-estate
+PAIM-B-0377,The Executive Office (Northern Ireland),Northern Ireland,devolved,Executive department,yes,core_executive,0.1,,,not_covered_devolved,the-executive-office-northern-ireland
+PAIM-B-0378,The Legal Ombudsman,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,the-legal-ombudsman
+PAIM-B-0379,The National Shipbuilding Office,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,the-national-shipbuilding-office
+PAIM-B-0380,The Security Service,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,the-security-service-mi5
+PAIM-B-0381,Trade and Agriculture Commission,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,trade-and-agriculture-commission
+PAIM-B-0382,UK Asset Resolution Limited,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,uk-asset-resolution-limited
+PAIM-B-0383,UK Commission on Covid Commemoration,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,uk-commission-on-covid-commemoration
+PAIM-B-0384,UK Government Investments,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,uk-government-investments
+PAIM-B-0385,UK Holocaust Memorial Foundation,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,uk-holocaust-memorial-foundation
+PAIM-B-0386,UK Shared Business Services Ltd,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,uk-shared-business-services-ltd
+PAIM-B-0387,Victims' Commissioner,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,victims-commissioner
+PAIM-B-0388,Wales Audit Office,Wales,devolved,Independent statutory office holder,no,,,listing,a commissioner or ombudsman (statutory office holder),not_assessed,wales-audit-office
+PAIM-B-0389,Welsh Language Commissioner,Wales,devolved,Independent statutory office holder,no,,,listing,a commissioner or ombudsman (statutory office holder),not_assessed,welsh-language-commissioner
+PAIM-B-0390,Yorkshire Dales National Park Authority,UK,central,Other,no,,,listing,GOV.UK format is not one of the four counted,not_assessed,yorkshire-dales-national-park-authority
+PAIM-B-0391,Aberdeen City Council,Scotland,local,Scottish unitary authority,yes,principal_council,1.0,,,recommended,aberdeen
+PAIM-B-0392,Aberdeenshire Council,Scotland,local,Scottish unitary authority,yes,principal_council,1.0,,,recommended,aberdeenshire
+PAIM-B-0393,Adur District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,adur
+PAIM-B-0394,Amber Valley Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,amber-valley
+PAIM-B-0395,Angus Council,Scotland,local,Scottish unitary authority,yes,principal_council,1.0,,,recommended,angus
+PAIM-B-0396,Antrim and Newtownabbey Borough Council,Northern Ireland,local,NI district,yes,principal_council,1.0,,,recommended,antrim-newtownabbey
+PAIM-B-0397,Ards and North Down Borough Council,Northern Ireland,local,NI district,yes,principal_council,1.0,,,recommended,ards-and-north-down
+PAIM-B-0398,Argyll and Bute Council,Scotland,local,Scottish unitary authority,yes,principal_council,1.0,,,recommended,argyll-and-bute
+PAIM-B-0399,"Armagh City, Banbridge and Craigavon Borough Council",Northern Ireland,local,NI district,yes,principal_council,1.0,,,recommended,armagh-banbridge-craigavon
+PAIM-B-0400,Arun District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,arun
+PAIM-B-0401,Ashfield District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,ashfield
+PAIM-B-0402,Ashford Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,ashford
+PAIM-B-0403,Babergh District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,babergh
+PAIM-B-0404,Barnsley Metropolitan Borough Council,England,local,Metropolitan district,yes,principal_council,1.0,,,recommended,barnsley
+PAIM-B-0405,Basildon Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,basildon
+PAIM-B-0406,Basingstoke and Deane Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,basingstoke-and-deane
+PAIM-B-0407,Bassetlaw District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,bassetlaw
+PAIM-B-0408,Bath and North East Somerset Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,bath-and-north-east-somerset
+PAIM-B-0409,Bedford Borough Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,bedford
+PAIM-B-0410,Belfast City Council,Northern Ireland,local,NI district,yes,principal_council,1.0,,,recommended,belfast
+PAIM-B-0411,Birmingham City Council,England,local,Metropolitan district,yes,principal_council,1.0,,,recommended,birmingham
+PAIM-B-0412,Blaby District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,blaby
+PAIM-B-0413,Blackburn with Darwen Borough Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,blackburn-with-darwen
+PAIM-B-0414,Blackpool Borough Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,blackpool
+PAIM-B-0415,Blaenau Gwent County Borough Council,Wales,local,Welsh unitary authority,yes,principal_council,1.0,,,recommended,blaenau-gwent
+PAIM-B-0416,Bolsover District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,bolsover
+PAIM-B-0417,Bolton Metropolitan Borough Council,England,local,Metropolitan district,yes,principal_council,1.0,,,recommended,bolton
+PAIM-B-0418,Borough Council of Kings Lynn and West Norfolk,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,kings-lynn-and-west-norfolk
+PAIM-B-0419,Boston Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,boston
+PAIM-B-0420,"Bournemouth, Christchurch and Poole Council",England,local,Unitary authority,yes,principal_council,1.0,,,recommended,
+PAIM-B-0421,Bracknell Forest Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,bracknell-forest
+PAIM-B-0422,Braintree District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,braintree
+PAIM-B-0423,Breckland District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,breckland
+PAIM-B-0424,Brentwood Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,brentwood
+PAIM-B-0425,Bridgend County Borough Council,Wales,local,Welsh unitary authority,yes,principal_council,1.0,,,recommended,bridgend
+PAIM-B-0426,Brighton and Hove City Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,brighton-and-hove
+PAIM-B-0427,Bristol City Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,bristol
+PAIM-B-0428,Broadland District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,broadland
+PAIM-B-0429,Bromsgrove District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,bromsgrove
+PAIM-B-0430,Broxbourne Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,broxbourne
+PAIM-B-0431,Broxtowe Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,broxtowe
+PAIM-B-0432,Buckinghamshire Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,
+PAIM-B-0433,Burnley Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,burnley
+PAIM-B-0434,Bury Metropolitan Borough Council,England,local,Metropolitan district,yes,principal_council,1.0,,,recommended,bury
+PAIM-B-0435,Caerphilly County Borough Council,Wales,local,Welsh unitary authority,yes,principal_council,1.0,,,recommended,caerphilly
+PAIM-B-0436,Calderdale Metropolitan Borough Council,England,local,Metropolitan district,yes,principal_council,1.0,,,recommended,calderdale
+PAIM-B-0437,Cambridge City Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,cambridge
+PAIM-B-0438,Cambridgeshire County Council,England,local,County,yes,principal_council,1.0,,,recommended,cambridgeshire
+PAIM-B-0439,Cannock Chase District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,cannock-chase
+PAIM-B-0440,Canterbury City Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,canterbury
+PAIM-B-0441,Carmarthenshire County Council,Wales,local,Welsh unitary authority,yes,principal_council,1.0,,,recommended,carmarthenshire
+PAIM-B-0442,Castle Point Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,castle-point
+PAIM-B-0443,Causeway Coast and Glens Borough Council,Northern Ireland,local,NI district,yes,principal_council,1.0,,,recommended,causeway-coast-and-glens
+PAIM-B-0444,Central Bedfordshire Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,central-bedfordshire
+PAIM-B-0445,Ceredigion County Council,Wales,local,Welsh unitary authority,yes,principal_council,1.0,,,recommended,ceredigion
+PAIM-B-0446,Charnwood Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,charnwood
+PAIM-B-0447,Chelmsford City Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,chelmsford
+PAIM-B-0448,Cheltenham Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,cheltenham
+PAIM-B-0449,Cherwell District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,cherwell
+PAIM-B-0450,Cheshire East Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,cheshire-east
+PAIM-B-0451,Cheshire West and Chester Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,cheshire-west-and-chester
+PAIM-B-0452,Chesterfield Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,chesterfield
+PAIM-B-0453,Chichester District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,chichester
+PAIM-B-0454,Chorley Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,chorley
+PAIM-B-0455,City and County of Swansea Council,Wales,local,Welsh unitary authority,yes,principal_council,1.0,,,recommended,swansea
+PAIM-B-0456,City of Bradford Metropolitan District Council,England,local,Metropolitan district,yes,principal_council,1.0,,,recommended,bradford
+PAIM-B-0457,City of Cardiff Council,Wales,local,Welsh unitary authority,yes,principal_council,1.0,,,recommended,cardiff
+PAIM-B-0458,City of Doncaster Council,England,local,Metropolitan district,yes,principal_council,1.0,,,recommended,doncaster
+PAIM-B-0459,City of Edinburgh Council,Scotland,local,Scottish unitary authority,yes,principal_council,1.0,,,recommended,edinburgh
+PAIM-B-0460,City of Lincoln Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,lincoln
+PAIM-B-0461,City of London Corporation,England,local,City corporation,yes,principal_council,1.0,,,recommended,city-of-london
+PAIM-B-0462,City of Westminster,England,local,London borough,yes,principal_council,1.0,,,recommended,westminster
+PAIM-B-0463,City of Wolverhampton Council,England,local,Metropolitan district,yes,principal_council,1.0,,,recommended,wolverhampton
+PAIM-B-0464,City of York Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,york
+PAIM-B-0465,Clackmannanshire Council,Scotland,local,Scottish unitary authority,yes,principal_council,1.0,,,recommended,clackmannanshire
+PAIM-B-0466,Colchester Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,colchester
+PAIM-B-0467,Comhairle nan Eilean Siar,Scotland,local,Scottish unitary authority,yes,principal_council,1.0,,,recommended,eilean-siar
+PAIM-B-0468,Conwy County Borough Council,Wales,local,Welsh unitary authority,yes,principal_council,1.0,,,recommended,conwy
+PAIM-B-0469,Cornwall Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,cornwall
+PAIM-B-0470,Cotswold District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,cotswold
+PAIM-B-0471,Council of the Isles of Scilly,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,isles-of-scilly
+PAIM-B-0472,Coventry City Council,England,local,Metropolitan district,yes,principal_council,1.0,,,recommended,coventry
+PAIM-B-0473,Crawley Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,crawley
+PAIM-B-0474,Cumberland Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,
+PAIM-B-0475,Dacorum Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,dacorum
+PAIM-B-0476,Darlington Borough Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,darlington
+PAIM-B-0477,Dartford Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,dartford
+PAIM-B-0478,Denbighshire County Council,Wales,local,Welsh unitary authority,yes,principal_council,1.0,,,recommended,denbighshire
+PAIM-B-0479,Derby City Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,derby
+PAIM-B-0480,Derbyshire County Council,England,local,County,yes,principal_council,1.0,,,recommended,derbyshire
+PAIM-B-0481,Derbyshire Dales District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,derbyshire-dales
+PAIM-B-0482,Derry City and Strabane District Council,Northern Ireland,local,NI district,yes,principal_council,1.0,,,recommended,derry-strabane
+PAIM-B-0483,Devon County Council,England,local,County,yes,principal_council,1.0,,,recommended,devon
+PAIM-B-0484,Dorset Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,
+PAIM-B-0485,Dover District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,dover
+PAIM-B-0486,Dudley Metropolitan Borough Council,England,local,Metropolitan district,yes,principal_council,1.0,,,recommended,dudley
+PAIM-B-0487,Dumfries and Galloway Council,Scotland,local,Scottish unitary authority,yes,principal_council,1.0,,,recommended,dumfries-and-galloway
+PAIM-B-0488,Dundee City Council,Scotland,local,Scottish unitary authority,yes,principal_council,1.0,,,recommended,dundee
+PAIM-B-0489,Durham County Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,county-durham
+PAIM-B-0490,East Ayrshire Council,Scotland,local,Scottish unitary authority,yes,principal_council,1.0,,,recommended,east-ayrshire
+PAIM-B-0491,East Cambridgeshire District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,east-cambridgeshire
+PAIM-B-0492,East Devon District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,east-devon
+PAIM-B-0493,East Dunbartonshire Council,Scotland,local,Scottish unitary authority,yes,principal_council,1.0,,,recommended,east-dunbartonshire
+PAIM-B-0494,East Hampshire District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,east-hampshire
+PAIM-B-0495,East Hertfordshire District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,east-hertfordshire
+PAIM-B-0496,East Lindsey District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,east-lindsey
+PAIM-B-0497,East Lothian Council,Scotland,local,Scottish unitary authority,yes,principal_council,1.0,,,recommended,east-lothian
+PAIM-B-0498,East Renfrewshire Council,Scotland,local,Scottish unitary authority,yes,principal_council,1.0,,,recommended,east-renfrewshire
+PAIM-B-0499,East Riding of Yorkshire Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,east-riding-of-yorkshire
+PAIM-B-0500,East Staffordshire Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,east-staffordshire
+PAIM-B-0501,East Suffolk Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,
+PAIM-B-0502,East Sussex County Council,England,local,County,yes,principal_council,1.0,,,recommended,east-sussex
+PAIM-B-0503,Eastbourne Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,eastbourne
+PAIM-B-0504,Eastleigh Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,eastleigh
+PAIM-B-0505,Elmbridge Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,elmbridge
+PAIM-B-0506,Epping Forest District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,epping-forest
+PAIM-B-0507,Epsom and Ewell Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,epsom-and-ewell
+PAIM-B-0508,Erewash Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,erewash
+PAIM-B-0509,Essex County Council,England,local,County,yes,principal_council,1.0,,,recommended,essex
+PAIM-B-0510,Exeter City Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,exeter
+PAIM-B-0511,Falkirk Council,Scotland,local,Scottish unitary authority,yes,principal_council,1.0,,,recommended,falkirk
+PAIM-B-0512,Fareham Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,fareham
+PAIM-B-0513,Fenland District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,fenland
+PAIM-B-0514,Fermanagh and Omagh District Council,Northern Ireland,local,NI district,yes,principal_council,1.0,,,recommended,fermanagh-omagh
+PAIM-B-0515,Fife Council,Scotland,local,Scottish unitary authority,yes,principal_council,1.0,,,recommended,fife
+PAIM-B-0516,Flintshire County Council,Wales,local,Welsh unitary authority,yes,principal_council,1.0,,,recommended,flintshire
+PAIM-B-0517,Folkestone and Hythe District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,shepway
+PAIM-B-0518,Forest of Dean District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,forest-of-dean
+PAIM-B-0519,Fylde Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,fylde
+PAIM-B-0520,Gateshead Metropolitan Borough Council,England,local,Metropolitan district,yes,principal_council,1.0,,,recommended,gateshead
+PAIM-B-0521,Gedling Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,gedling
+PAIM-B-0522,Glasgow City Council,Scotland,local,Scottish unitary authority,yes,principal_council,1.0,,,recommended,glasgow
+PAIM-B-0523,Gloucester City Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,gloucester
+PAIM-B-0524,Gloucestershire County Council,England,local,County,yes,principal_council,1.0,,,recommended,gloucestershire
+PAIM-B-0525,Gosport Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,gosport
+PAIM-B-0526,Gravesham Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,gravesham
+PAIM-B-0527,Great Yarmouth Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,great-yarmouth
+PAIM-B-0528,Guildford Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,guildford
+PAIM-B-0529,Gwynedd Council,Wales,local,Welsh unitary authority,yes,principal_council,1.0,,,recommended,gwynedd
+PAIM-B-0530,Halton Borough Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,halton
+PAIM-B-0531,Hampshire County Council,England,local,County,yes,principal_council,1.0,,,recommended,hampshire
+PAIM-B-0532,Harborough District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,harborough
+PAIM-B-0533,Harlow District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,harlow
+PAIM-B-0534,Hart District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,hart
+PAIM-B-0535,Hartlepool Borough Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,hartlepool
+PAIM-B-0536,Hastings Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,hastings
+PAIM-B-0537,Havant Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,havant
+PAIM-B-0538,Herefordshire Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,herefordshire
+PAIM-B-0539,Hertfordshire County Council,England,local,County,yes,principal_council,1.0,,,recommended,hertfordshire
+PAIM-B-0540,Hertsmere Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,hertsmere
+PAIM-B-0541,High Peak Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,high-peak
+PAIM-B-0542,Hinckley and Bosworth Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,hinckley-and-bosworth
+PAIM-B-0543,Horsham District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,horsham
+PAIM-B-0544,Hull City Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,kingston-upon-hull
+PAIM-B-0545,Huntingdonshire District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,huntingdonshire
+PAIM-B-0546,Hyndburn Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,hyndburn
+PAIM-B-0547,Inverclyde Council,Scotland,local,Scottish unitary authority,yes,principal_council,1.0,,,recommended,inverclyde
+PAIM-B-0548,Ipswich Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,ipswich
+PAIM-B-0549,Isle of Anglesey County Council,Wales,local,Welsh unitary authority,yes,principal_council,1.0,,,recommended,isle-of-anglesey
+PAIM-B-0550,Isle of Wight Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,isle-of-wight
+PAIM-B-0551,Kent County Council,England,local,County,yes,principal_council,1.0,,,recommended,kent
+PAIM-B-0552,Kirklees Council,England,local,Metropolitan district,yes,principal_council,1.0,,,recommended,kirklees
+PAIM-B-0553,Knowsley Metropolitan Borough Council,England,local,Metropolitan district,yes,principal_council,1.0,,,recommended,knowsley
+PAIM-B-0554,Lancashire County Council,England,local,County,yes,principal_council,1.0,,,recommended,lancashire
+PAIM-B-0555,Lancaster City Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,lancaster
+PAIM-B-0556,Leeds City Council,England,local,Metropolitan district,yes,principal_council,1.0,,,recommended,leeds
+PAIM-B-0557,Leicester City Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,leicester
+PAIM-B-0558,Leicestershire County Council,England,local,County,yes,principal_council,1.0,,,recommended,leicestershire
+PAIM-B-0559,Lewes District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,lewes
+PAIM-B-0560,Lichfield District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,lichfield
+PAIM-B-0561,Lincolnshire County Council,England,local,County,yes,principal_council,1.0,,,recommended,lincolnshire
+PAIM-B-0562,Lisburn and Castlereagh City Council,Northern Ireland,local,NI district,yes,principal_council,1.0,,,recommended,lisburn-castlereagh
+PAIM-B-0563,Liverpool City Council,England,local,Metropolitan district,yes,principal_council,1.0,,,recommended,liverpool
+PAIM-B-0564,London Borough of Barking and Dagenham,England,local,London borough,yes,principal_council,1.0,,,recommended,barking-and-dagenham
+PAIM-B-0565,London Borough of Barnet,England,local,London borough,yes,principal_council,1.0,,,recommended,barnet
+PAIM-B-0566,London Borough of Bexley,England,local,London borough,yes,principal_council,1.0,,,recommended,bexley
+PAIM-B-0567,London Borough of Brent,England,local,London borough,yes,principal_council,1.0,,,recommended,brent
+PAIM-B-0568,London Borough of Bromley,England,local,London borough,yes,principal_council,1.0,,,recommended,bromley
+PAIM-B-0569,London Borough of Camden,England,local,London borough,yes,principal_council,1.0,,,recommended,camden
+PAIM-B-0570,London Borough of Croydon,England,local,London borough,yes,principal_council,1.0,,,recommended,croydon
+PAIM-B-0571,London Borough of Ealing,England,local,London borough,yes,principal_council,1.0,,,recommended,ealing
+PAIM-B-0572,London Borough of Enfield,England,local,London borough,yes,principal_council,1.0,,,recommended,enfield
+PAIM-B-0573,London Borough of Hackney,England,local,London borough,yes,principal_council,1.0,,,recommended,hackney
+PAIM-B-0574,London Borough of Hammersmith & Fulham,England,local,London borough,yes,principal_council,1.0,,,recommended,hammersmith-and-fulham
+PAIM-B-0575,London Borough of Haringey,England,local,London borough,yes,principal_council,1.0,,,recommended,haringey
+PAIM-B-0576,London Borough of Harrow,England,local,London borough,yes,principal_council,1.0,,,recommended,harrow
+PAIM-B-0577,London Borough of Havering,England,local,London borough,yes,principal_council,1.0,,,recommended,havering
+PAIM-B-0578,London Borough of Hillingdon,England,local,London borough,yes,principal_council,1.0,,,recommended,hillingdon
+PAIM-B-0579,London Borough of Hounslow,England,local,London borough,yes,principal_council,1.0,,,recommended,hounslow
+PAIM-B-0580,London Borough of Islington,England,local,London borough,yes,principal_council,1.0,,,recommended,islington
+PAIM-B-0581,London Borough of Lambeth,England,local,London borough,yes,principal_council,1.0,,,recommended,lambeth
+PAIM-B-0582,London Borough of Lewisham,England,local,London borough,yes,principal_council,1.0,,,recommended,lewisham
+PAIM-B-0583,London Borough of Merton,England,local,London borough,yes,principal_council,1.0,,,recommended,merton
+PAIM-B-0584,London Borough of Newham,England,local,London borough,yes,principal_council,1.0,,,recommended,newham
+PAIM-B-0585,London Borough of Redbridge,England,local,London borough,yes,principal_council,1.0,,,recommended,redbridge
+PAIM-B-0586,London Borough of Richmond upon Thames,England,local,London borough,yes,principal_council,1.0,,,recommended,richmond-upon-thames
+PAIM-B-0587,London Borough of Southwark,England,local,London borough,yes,principal_council,1.0,,,recommended,southwark
+PAIM-B-0588,London Borough of Sutton,England,local,London borough,yes,principal_council,1.0,,,recommended,sutton
+PAIM-B-0589,London Borough of Tower Hamlets,England,local,London borough,yes,principal_council,1.0,,,recommended,tower-hamlets
+PAIM-B-0590,London Borough of Waltham Forest,England,local,London borough,yes,principal_council,1.0,,,recommended,waltham-forest
+PAIM-B-0591,London Borough of Wandsworth,England,local,London borough,yes,principal_council,1.0,,,recommended,wandsworth
+PAIM-B-0592,Luton Borough Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,luton
+PAIM-B-0593,Maidstone Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,maidstone
+PAIM-B-0594,Maldon District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,maldon
+PAIM-B-0595,Malvern Hills District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,malvern-hills
+PAIM-B-0596,Manchester City Council,England,local,Metropolitan district,yes,principal_council,1.0,,,recommended,manchester
+PAIM-B-0597,Mansfield District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,mansfield
+PAIM-B-0598,Medway Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,medway
+PAIM-B-0599,Melton Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,melton
+PAIM-B-0600,Merthyr Tydfil County Borough Council,Wales,local,Welsh unitary authority,yes,principal_council,1.0,,,recommended,merthyr-tydfil
+PAIM-B-0601,Mid and East Antrim Borough Council,Northern Ireland,local,NI district,yes,principal_council,1.0,,,recommended,mid-and-east-antrim
+PAIM-B-0602,Mid Devon District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,mid-devon
+PAIM-B-0603,Mid Suffolk District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,mid-suffolk
+PAIM-B-0604,Mid Sussex District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,mid-sussex
+PAIM-B-0605,Mid Ulster District Council,Northern Ireland,local,NI district,yes,principal_council,1.0,,,recommended,mid-ulster
+PAIM-B-0606,Middlesbrough Borough Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,middlesbrough
+PAIM-B-0607,Midlothian Council,Scotland,local,Scottish unitary authority,yes,principal_council,1.0,,,recommended,midlothian
+PAIM-B-0608,Milton Keynes Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,milton-keynes
+PAIM-B-0609,Mole Valley District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,mole-valley
+PAIM-B-0610,Monmouthshire County Council,Wales,local,Welsh unitary authority,yes,principal_council,1.0,,,recommended,monmouthshire
+PAIM-B-0611,Neath Port Talbot County Borough Council,Wales,local,Welsh unitary authority,yes,principal_council,1.0,,,recommended,neath-port-talbot
+PAIM-B-0612,New Forest District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,new-forest
+PAIM-B-0613,Newark and Sherwood District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,newark-and-sherwood
+PAIM-B-0614,Newcastle City Council,England,local,Metropolitan district,yes,principal_council,1.0,,,recommended,newcastle-upon-tyne
+PAIM-B-0615,Newcastle-under-Lyme Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,newcastle-under-lyme
+PAIM-B-0616,Newport City Council,Wales,local,Welsh unitary authority,yes,principal_council,1.0,,,recommended,newport
+PAIM-B-0617,"Newry, Mourne and Down District Council",Northern Ireland,local,NI district,yes,principal_council,1.0,,,recommended,newry-mourne-down
+PAIM-B-0618,Norfolk County Council,England,local,County,yes,principal_council,1.0,,,recommended,norfolk
+PAIM-B-0619,North Ayrshire Council,Scotland,local,Scottish unitary authority,yes,principal_council,1.0,,,recommended,north-ayrshire
+PAIM-B-0620,North Devon District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,north-devon
+PAIM-B-0621,North East Derbyshire District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,north-east-derbyshire
+PAIM-B-0622,North East Lincolnshire Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,north-east-lincolnshire
+PAIM-B-0623,North Hertfordshire District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,north-hertfordshire
+PAIM-B-0624,North Kesteven District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,north-kesteven
+PAIM-B-0625,North Lanarkshire Council,Scotland,local,Scottish unitary authority,yes,principal_council,1.0,,,recommended,north-lanarkshire
+PAIM-B-0626,North Lincolnshire Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,north-lincolnshire
+PAIM-B-0627,North Norfolk District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,north-norfolk
+PAIM-B-0628,North Northamptonshire Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,
+PAIM-B-0629,North Somerset  Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,north-somerset
+PAIM-B-0630,North Tyneside Council,England,local,Metropolitan district,yes,principal_council,1.0,,,recommended,north-tyneside
+PAIM-B-0631,North Warwickshire Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,north-warwickshire
+PAIM-B-0632,North West Leicestershire District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,north-west-leicestershire
+PAIM-B-0633,North Yorkshire Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,
+PAIM-B-0634,Northumberland County Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,northumberland
+PAIM-B-0635,Norwich City Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,norwich
+PAIM-B-0636,Nottingham City Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,nottingham
+PAIM-B-0637,Nottinghamshire County Council,England,local,County,yes,principal_council,1.0,,,recommended,nottinghamshire
+PAIM-B-0638,Nuneaton and Bedworth Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,nuneaton-and-bedworth
+PAIM-B-0639,Oadby and Wigston Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,oadby-and-wigston
+PAIM-B-0640,Oldham Metropolitan Borough Council,England,local,Metropolitan district,yes,principal_council,1.0,,,recommended,oldham
+PAIM-B-0641,Orkney Islands Council,Scotland,local,Scottish unitary authority,yes,principal_council,1.0,,,recommended,orkney-islands
+PAIM-B-0642,Oxford City Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,oxford
+PAIM-B-0643,Oxfordshire County Council,England,local,County,yes,principal_council,1.0,,,recommended,oxfordshire
+PAIM-B-0644,Pembrokeshire County Council,Wales,local,Welsh unitary authority,yes,principal_council,1.0,,,recommended,pembrokeshire
+PAIM-B-0645,Pendle Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,pendle
+PAIM-B-0646,Perth and Kinross Council,Scotland,local,Scottish unitary authority,yes,principal_council,1.0,,,recommended,perth-and-kinross
+PAIM-B-0647,Peterborough City Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,peterborough
+PAIM-B-0648,Plymouth City Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,plymouth
+PAIM-B-0649,Portsmouth City Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,portsmouth
+PAIM-B-0650,Powys County Council,Wales,local,Welsh unitary authority,yes,principal_council,1.0,,,recommended,powys
+PAIM-B-0651,Preston City Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,preston
+PAIM-B-0652,Reading Borough Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,reading
+PAIM-B-0653,Redcar and Cleveland Borough Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,redcar-and-cleveland
+PAIM-B-0654,Redditch Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,redditch
+PAIM-B-0655,Reigate and Banstead Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,reigate-and-banstead
+PAIM-B-0656,Renfrewshire Council,Scotland,local,Scottish unitary authority,yes,principal_council,1.0,,,recommended,renfrewshire
+PAIM-B-0657,Rhondda Cynon Taf County Borough Council,Wales,local,Welsh unitary authority,yes,principal_council,1.0,,,recommended,rhondda-cynon-taff
+PAIM-B-0658,Ribble Valley Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,ribble-valley
+PAIM-B-0659,Rochdale Metropolitan Borough Council,England,local,Metropolitan district,yes,principal_council,1.0,,,recommended,rochdale
+PAIM-B-0660,Rochford District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,rochford
+PAIM-B-0661,Rossendale Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,rossendale
+PAIM-B-0662,Rother District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,rother
+PAIM-B-0663,Rotherham Metropolitan Borough Council,England,local,Metropolitan district,yes,principal_council,1.0,,,recommended,rotherham
+PAIM-B-0664,Royal Borough of Greenwich,England,local,London borough,yes,principal_council,1.0,,,recommended,greenwich
+PAIM-B-0665,Royal Borough of Kensington and Chelsea,England,local,London borough,yes,principal_council,1.0,,,recommended,kensington-and-chelsea
+PAIM-B-0666,Royal Borough of Kingston upon Thames,England,local,London borough,yes,principal_council,1.0,,,recommended,kingston-upon-thames
+PAIM-B-0667,Royal Borough of Windsor and Maidenhead,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,windsor-and-maidenhead
+PAIM-B-0668,Rugby Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,rugby
+PAIM-B-0669,Runnymede Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,runnymede
+PAIM-B-0670,Rushcliffe Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,rushcliffe
+PAIM-B-0671,Rushmoor Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,rushmoor
+PAIM-B-0672,Rutland County Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,rutland
+PAIM-B-0673,Salford City Council,England,local,Metropolitan district,yes,principal_council,1.0,,,recommended,salford
+PAIM-B-0674,Sandwell Metropolitan Borough Council,England,local,Metropolitan district,yes,principal_council,1.0,,,recommended,sandwell
+PAIM-B-0675,Scottish Borders Council,Scotland,local,Scottish unitary authority,yes,principal_council,1.0,,,recommended,scottish-borders
+PAIM-B-0676,Sefton Metropolitan Borough Council,England,local,Metropolitan district,yes,principal_council,1.0,,,recommended,sefton
+PAIM-B-0677,Sevenoaks District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,sevenoaks
+PAIM-B-0678,Sheffield City Council,England,local,Metropolitan district,yes,principal_council,1.0,,,recommended,sheffield
+PAIM-B-0679,Shetland Islands Council,Scotland,local,Scottish unitary authority,yes,principal_council,1.0,,,recommended,shetland-islands
+PAIM-B-0680,Shropshire Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,shropshire
+PAIM-B-0681,Slough Borough Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,slough
+PAIM-B-0682,Solihull Metropolitan Borough Council,England,local,Metropolitan district,yes,principal_council,1.0,,,recommended,solihull
+PAIM-B-0683,Somerset Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,
+PAIM-B-0684,South Ayrshire Council,Scotland,local,Scottish unitary authority,yes,principal_council,1.0,,,recommended,south-ayrshire
+PAIM-B-0685,South Cambridgeshire District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,south-cambridgeshire
+PAIM-B-0686,South Derbyshire District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,south-derbyshire
+PAIM-B-0687,South Gloucestershire Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,south-gloucestershire
+PAIM-B-0688,South Hams District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,south-hams
+PAIM-B-0689,South Holland District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,south-holland
+PAIM-B-0690,South Kesteven District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,south-kesteven
+PAIM-B-0691,South Lanarkshire Council,Scotland,local,Scottish unitary authority,yes,principal_council,1.0,,,recommended,south-lanarkshire
+PAIM-B-0692,South Norfolk District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,south-norfolk
+PAIM-B-0693,South Oxfordshire District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,south-oxfordshire
+PAIM-B-0694,South Ribble Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,south-ribble
+PAIM-B-0695,South Staffordshire Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,south-staffordshire
+PAIM-B-0696,South Tyneside Council,England,local,Metropolitan district,yes,principal_council,1.0,,,recommended,south-tyneside
+PAIM-B-0697,Southampton City Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,southampton
+PAIM-B-0698,Southend-on-Sea Borough Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,southend-on-sea
+PAIM-B-0699,Spelthorne Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,spelthorne
+PAIM-B-0700,St Albans City and District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,st-albans
+PAIM-B-0701,St Helens Council,England,local,Metropolitan district,yes,principal_council,1.0,,,recommended,st.-helens
+PAIM-B-0702,Stafford Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,stafford
+PAIM-B-0703,Staffordshire County Council,England,local,County,yes,principal_council,1.0,,,recommended,staffordshire
+PAIM-B-0704,Staffordshire Moorlands District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,staffordshire-moorlands
+PAIM-B-0705,Stevenage Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,stevenage
+PAIM-B-0706,Stirling Council,Scotland,local,Scottish unitary authority,yes,principal_council,1.0,,,recommended,stirling
+PAIM-B-0707,Stockport Metropolitan Borough Council,England,local,Metropolitan district,yes,principal_council,1.0,,,recommended,stockport
+PAIM-B-0708,Stockton-on-Tees Borough Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,stockton-on-tees
+PAIM-B-0709,Stoke-on-Trent City Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,stoke-on-trent
+PAIM-B-0710,Stratford-on-Avon District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,stratford-on-avon
+PAIM-B-0711,Stroud District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,stroud
+PAIM-B-0712,Suffolk County Council,England,local,County,yes,principal_council,1.0,,,recommended,suffolk
+PAIM-B-0713,Sunderland City Council,England,local,Metropolitan district,yes,principal_council,1.0,,,recommended,sunderland
+PAIM-B-0714,Surrey County Council,England,local,County,yes,principal_council,1.0,,,recommended,surrey
+PAIM-B-0715,Surrey Heath Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,surrey-heath
+PAIM-B-0716,Swale Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,swale
+PAIM-B-0717,Swindon Borough Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,swindon
+PAIM-B-0718,Tameside Metropolitan Borough Council,England,local,Metropolitan district,yes,principal_council,1.0,,,recommended,tameside
+PAIM-B-0719,Tamworth Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,tamworth
+PAIM-B-0720,Tandridge District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,tandridge
+PAIM-B-0721,Teignbridge District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,teignbridge
+PAIM-B-0722,Telford & Wrekin Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,telford-and-wrekin
+PAIM-B-0723,Tendring District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,tendring
+PAIM-B-0724,Test Valley Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,test-valley
+PAIM-B-0725,Tewkesbury Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,tewkesbury
+PAIM-B-0726,Thanet District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,thanet
+PAIM-B-0727,The Highland Council,Scotland,local,Scottish unitary authority,yes,principal_council,1.0,,,recommended,highland
+PAIM-B-0728,The Moray Council,Scotland,local,Scottish unitary authority,yes,principal_council,1.0,,,recommended,moray
+PAIM-B-0729,Three Rivers District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,three-rivers
+PAIM-B-0730,Thurrock Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,thurrock
+PAIM-B-0731,Tonbridge and Malling Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,tonbridge-and-malling
+PAIM-B-0732,Torbay Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,torbay
+PAIM-B-0733,Torfaen County Borough Council,Wales,local,Welsh unitary authority,yes,principal_council,1.0,,,recommended,torfaen
+PAIM-B-0734,Torridge District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,torridge
+PAIM-B-0735,Trafford Metropolitan Borough Council,England,local,Metropolitan district,yes,principal_council,1.0,,,recommended,trafford
+PAIM-B-0736,Tunbridge Wells Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,tunbridge-wells
+PAIM-B-0737,Uttlesford District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,uttlesford
+PAIM-B-0738,Vale of Glamorgan Council,Wales,local,Welsh unitary authority,yes,principal_council,1.0,,,recommended,vale-of-glamorgan
+PAIM-B-0739,Vale of White Horse District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,vale-of-white-horse
+PAIM-B-0740,Wakefield Metropolitan District Council,England,local,Metropolitan district,yes,principal_council,1.0,,,recommended,wakefield
+PAIM-B-0741,Walsall Metropolitan Borough Council,England,local,Metropolitan district,yes,principal_council,1.0,,,recommended,walsall
+PAIM-B-0742,Warrington Borough Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,warrington
+PAIM-B-0743,Warwick District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,warwick
+PAIM-B-0744,Warwickshire County Council,England,local,County,yes,principal_council,1.0,,,recommended,warwickshire
+PAIM-B-0745,Watford Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,watford
+PAIM-B-0746,Waverley Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,waverley
+PAIM-B-0747,Wealden District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,wealden
+PAIM-B-0748,Welwyn Hatfield Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,welwyn-hatfield
+PAIM-B-0749,West Berkshire Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,west-berkshire
+PAIM-B-0750,West Devon Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,west-devon
+PAIM-B-0751,West Dunbartonshire Council,Scotland,local,Scottish unitary authority,yes,principal_council,1.0,,,recommended,west-dunbartonshire
+PAIM-B-0752,West Lancashire Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,west-lancashire
+PAIM-B-0753,West Lindsey District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,west-lindsey
+PAIM-B-0754,West Lothian Council,Scotland,local,Scottish unitary authority,yes,principal_council,1.0,,,recommended,west-lothian
+PAIM-B-0755,West Northamptonshire Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,
+PAIM-B-0756,West Oxfordshire District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,west-oxfordshire
+PAIM-B-0757,West Suffolk Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,
+PAIM-B-0758,West Sussex County Council,England,local,County,yes,principal_council,1.0,,,recommended,west-sussex
+PAIM-B-0759,Westmorland and Furness Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,
+PAIM-B-0760,Wigan Metropolitan Borough Council,England,local,Metropolitan district,yes,principal_council,1.0,,,recommended,wigan
+PAIM-B-0761,Wiltshire Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,wiltshire
+PAIM-B-0762,Winchester City Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,winchester
+PAIM-B-0763,Wirral Borough Council,England,local,Metropolitan district,yes,principal_council,1.0,,,recommended,wirral
+PAIM-B-0764,Woking Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,woking
+PAIM-B-0765,Wokingham Borough Council,England,local,Unitary authority,yes,principal_council,1.0,,,recommended,wokingham
+PAIM-B-0766,Worcester City Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,worcester
+PAIM-B-0767,Worcestershire County Council,England,local,County,yes,principal_council,1.0,,,recommended,worcestershire
+PAIM-B-0768,Worthing Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,worthing
+PAIM-B-0769,Wrexham County Borough Council,Wales,local,Welsh unitary authority,yes,principal_council,1.0,,,recommended,wrexham
+PAIM-B-0770,Wychavon District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,wychavon
+PAIM-B-0771,Wyre Borough Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,wyre
+PAIM-B-0772,Wyre Forest District Council,England,local,Non-metropolitan district,yes,principal_council,1.0,,,recommended,wyre-forest
+PAIM-B-0773,Accountant in Bankruptcy,Scotland,devolved,Executive agencies,yes,core_executive,0.1,,,not_covered_devolved,
+PAIM-B-0774,Accounts Commission for Scotland,Scotland,devolved,Executive non-departmental public bodies,no,,,functional filter,"legislative commission, audit office, ombudsman or advisory body (public audit of Scotland's councils)",not_covered_devolved,
+PAIM-B-0775,Architecture and Design Scotland,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0776,Audit Scotland,Scotland,devolved,Other significant national bodies,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-0777,Boundaries Scotland,Scotland,devolved,Advisory non-departmental public bodies,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0778,Bòrd na Gàidhlig,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0779,Cairngorms National Park Authority,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0780,Caledonian Maritime Assets Ltd,Scotland,devolved,Public corporations,no,,,listing,a public corporation,not_assessed,
+PAIM-B-0781,Care Inspectorate,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0782,Children's Hearings Scotland,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0783,Community Justice Scotland,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0784,Consumer Scotland,Scotland,devolved,Non-ministerial offices,yes,core_executive,0.1,,,not_covered_devolved,
+PAIM-B-0785,Convener of School Closure Review Panels,Scotland,devolved,Other significant national bodies,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-0786,Court of Lord Lyon,Scotland,devolved,Other significant national bodies,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-0787,Creative Scotland,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0788,Crofting Commission,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0789,Crown Estate Scotland,Scotland,devolved,Public corporations,no,,,listing,a public corporation,not_assessed,
+PAIM-B-0790,David MacBrayne Ltd,Scotland,devolved,Executive non-departmental public bodies,no,,,functional filter,commercial trading or infrastructure corporation,not_covered_devolved,
+PAIM-B-0791,Disclosure Scotland,Scotland,devolved,Executive agencies,yes,core_executive,0.1,,,not_covered_devolved,
+PAIM-B-0792,Drinking Water Quality Regulator,Scotland,devolved,Other significant national bodies,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-0793,Education Scotland,Scotland,devolved,Executive agencies,yes,core_executive,0.1,,,not_covered_devolved,
+PAIM-B-0794,Environmental Standards Scotland,Scotland,devolved,Non-ministerial offices,yes,core_executive,0.1,,,not_covered_devolved,
+PAIM-B-0795,Ethical Standards Commissioner,Scotland,devolved,Commissioners and Ombudsmen,no,,,listing,a commissioner or ombudsman,not_assessed,
+PAIM-B-0796,Ferguson Marine (Port Glasgow) Holdings Ltd,Scotland,devolved,Executive non-departmental public bodies,no,,,functional filter,commercial trading or infrastructure corporation,not_covered_devolved,
+PAIM-B-0797,Food Standards Scotland,Scotland,devolved,Non-ministerial offices,yes,core_executive,0.1,,,not_covered_devolved,
+PAIM-B-0798,Forestry and Land Scotland,Scotland,devolved,Executive agencies,yes,core_executive,0.1,,,not_covered_devolved,
+PAIM-B-0799,Glasgow Prestwick Airport,Scotland,devolved,Public corporations,no,,,listing,a public corporation,not_assessed,
+PAIM-B-0800,Healthcare Improvement Scotland,Scotland,devolved,Health bodies,no,,,listing,a health body,not_assessed,
+PAIM-B-0801,Highlands and Islands Airports Ltd,Scotland,devolved,Executive non-departmental public bodies,no,,,functional filter,commercial trading or infrastructure corporation,not_covered_devolved,
+PAIM-B-0802,Highlands and Islands Enterprise,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0803,Historic Environment Scotland,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0804,HM Chief Inspector of Education in Scotland,Scotland,devolved,Other significant national bodies,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-0805,HM Chief Inspector of Prisons in Scotland,Scotland,devolved,Other significant national bodies,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-0806,HM Chief Inspector of Prosecution in Scotland,Scotland,devolved,Other significant national bodies,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-0807,HM Fire Service Inspectorate in Scotland,Scotland,devolved,Other significant national bodies,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-0808,HM Inspector of Constabulary in Scotland,Scotland,devolved,Other significant national bodies,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-0809,Independent Living Fund Scotland,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0810,Judicial Appointments Board for Scotland,Scotland,devolved,Advisory non-departmental public bodies,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0811,Justices of the Peace Advisory Committee (x6),Scotland,devolved,Other significant national bodies,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-0812,King's Printer for Scotland,Scotland,devolved,Other significant national bodies,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-0813,Loch Lomond and The Trossachs National Park Authority,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0814,Mental Welfare Commission for Scotland,Scotland,devolved,Health bodies,no,,,listing,a health body,not_assessed,
+PAIM-B-0815,Mobility and Access Committee for Scotland,Scotland,devolved,Advisory non-departmental public bodies,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0816,National Galleries of Scotland,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0817,National Library of Scotland,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0818,National Museums Scotland,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0819,National Records of Scotland,Scotland,devolved,Non-ministerial offices,yes,core_executive,0.1,,,not_covered_devolved,
+PAIM-B-0820,National Smart Ticketing Advisory Board (NSTAB),Scotland,devolved,Advisory non-departmental public bodies,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0821,National Social Work Agency,Scotland,devolved,Executive agencies,yes,core_executive,0.1,,,not_covered_devolved,
+PAIM-B-0822,National Waiting Times Centre Board,Scotland,devolved,Health bodies,no,,,listing,a health body,not_assessed,
+PAIM-B-0823,NatureScot,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0824,NHS 24,Scotland,devolved,Health bodies,no,,,listing,a health body,not_assessed,
+PAIM-B-0825,NHS Ayrshire & Arran,Scotland,devolved,Health bodies,no,,,listing,a health body,not_assessed,
+PAIM-B-0826,NHS Borders,Scotland,devolved,Health bodies,no,,,listing,a health body,not_assessed,
+PAIM-B-0827,NHS Dumfries & Galloway,Scotland,devolved,Health bodies,no,,,listing,a health body,not_assessed,
+PAIM-B-0828,NHS Fife,Scotland,devolved,Health bodies,no,,,listing,a health body,not_assessed,
+PAIM-B-0829,NHS Forth Valley,Scotland,devolved,Health bodies,no,,,listing,a health body,not_assessed,
+PAIM-B-0830,NHS Grampian,Scotland,devolved,Health bodies,no,,,listing,a health body,not_assessed,
+PAIM-B-0831,NHS Greater Glasgow and Clyde,Scotland,devolved,Health bodies,no,,,listing,a health body,not_assessed,
+PAIM-B-0832,NHS Highland,Scotland,devolved,Health bodies,no,,,listing,a health body,not_assessed,
+PAIM-B-0833,NHS Lanarkshire,Scotland,devolved,Health bodies,no,,,listing,a health body,not_assessed,
+PAIM-B-0834,NHS Lothian,Scotland,devolved,Health bodies,no,,,listing,a health body,not_assessed,
+PAIM-B-0835,NHS Orkney,Scotland,devolved,Health bodies,no,,,listing,a health body,not_assessed,
+PAIM-B-0836,NHS Shetland,Scotland,devolved,Health bodies,no,,,listing,a health body,not_assessed,
+PAIM-B-0837,NHS Tayside,Scotland,devolved,Health bodies,no,,,listing,a health body,not_assessed,
+PAIM-B-0838,NHS Western Isles,Scotland,devolved,Health bodies,no,,,listing,a health body,not_assessed,
+PAIM-B-0839,Office of the Scottish Charity Regulator,Scotland,devolved,Non-ministerial offices,yes,core_executive,0.1,,,not_covered_devolved,
+PAIM-B-0840,Parole Board for Scotland,Scotland,devolved,Tribunals,no,,,listing,a tribunal,not_assessed,
+PAIM-B-0841,Patient Safety Commissioner,Scotland,devolved,Commissioners and Ombudsmen,no,,,listing,a commissioner or ombudsman,not_assessed,
+PAIM-B-0842,Police Investigations & Review Commissioner,Scotland,devolved,Executive non-departmental public bodies,no,,,functional filter,"police or fire service, or a body that oversees or serves one",not_covered_devolved,
+PAIM-B-0843,Police Negotiating Board for Scotland,Scotland,devolved,Other significant national bodies,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-0844,Poverty and Inequality Commission,Scotland,devolved,Advisory non-departmental public bodies,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0845,Public Health Scotland,Scotland,devolved,Health bodies,no,,,listing,a health body,not_assessed,
+PAIM-B-0846,Public Services Delivery Scotland,Scotland,devolved,Health bodies,no,,,listing,a health body,not_assessed,
+PAIM-B-0847,Qualifications Scotland,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0848,Quality Meat Scotland,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0849,Redress Scotland,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0850,Registers of Scotland,Scotland,devolved,Non-ministerial offices,yes,core_executive,0.1,,,not_covered_devolved,
+PAIM-B-0851,Revenue Scotland,Scotland,devolved,Non-ministerial offices,yes,core_executive,0.1,,,not_covered_devolved,
+PAIM-B-0852,Risk Management Authority,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0853,Royal Botanic Garden Edinburgh,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0854,Scotland's Commissioner For Children and Young People,Scotland,devolved,Commissioners and Ombudsmen,no,,,listing,a commissioner or ombudsman,not_assessed,
+PAIM-B-0855,Scottish Advisory Committee on Distinction Awards,Scotland,devolved,Advisory non-departmental public bodies,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0856,Scottish Agricultural Wages Board,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0857,Scottish Ambulance Service Board,Scotland,devolved,Health bodies,no,,,listing,a health body,not_assessed,
+PAIM-B-0858,Scottish Biometrics Commissioner,Scotland,devolved,Commissioners and Ombudsmen,no,,,listing,a commissioner or ombudsman,not_assessed,
+PAIM-B-0859,Scottish Canals,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0860,Scottish Children's Reporter Administration,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0861,Scottish Commission on Social Security,Scotland,devolved,Advisory non-departmental public bodies,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0862,Scottish Courts and Tribunals Service,Scotland,devolved,Non-ministerial offices,no,,,functional filter,"court, tribunal or parole administration",not_covered_devolved,
+PAIM-B-0863,Scottish Criminal Cases Review Commission,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0864,Scottish Enterprise,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0865,Scottish Environment Protection Agency (SEPA),Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0866,Scottish Fire and Rescue Service,Scotland,devolved,Other significant national bodies,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-0867,Scottish Fiscal Commission,Scotland,devolved,Non-ministerial offices,yes,core_executive,0.1,,,not_covered_devolved,
+PAIM-B-0868,Scottish Food Commission,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0869,Scottish Forestry,Scotland,devolved,Executive agencies,yes,core_executive,0.1,,,not_covered_devolved,
+PAIM-B-0870,Scottish Fuel Poverty Advisory Panel,Scotland,devolved,Advisory non-departmental public bodies,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0871,Scottish Funding Council,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0872,Scottish Futures Trust,Scotland,devolved,Executive non-departmental public bodies,no,,,functional filter,commercial trading or infrastructure corporation (Scotland's counterpart of the Strategic Investment Board),not_covered_devolved,
+PAIM-B-0873,Scottish Housing Regulator,Scotland,devolved,Non-ministerial offices,yes,core_executive,0.1,,,not_covered_devolved,
+PAIM-B-0874,Scottish Human Rights Commission,Scotland,devolved,Commissioners and Ombudsmen,no,,,listing,a commissioner or ombudsman,not_assessed,
+PAIM-B-0875,Scottish Information Commissioner,Scotland,devolved,Commissioners and Ombudsmen,no,,,listing,a commissioner or ombudsman,not_assessed,
+PAIM-B-0876,Scottish Land Commission,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0877,Scottish Law Commission,Scotland,devolved,Advisory non-departmental public bodies,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0878,Scottish Legal Aid Board,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0879,Scottish Legal Complaints Commission,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0880,Scottish National Investment Bank,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0881,Scottish Police Authority,Scotland,devolved,Other significant national bodies,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-0882,Scottish Prison Service,Scotland,devolved,Executive agencies,yes,core_executive,0.1,,,not_covered_devolved,
+PAIM-B-0883,Scottish Public Pensions Agency,Scotland,devolved,Executive agencies,yes,core_executive,0.1,,,not_covered_devolved,
+PAIM-B-0884,Scottish Public Services Ombudsman,Scotland,devolved,Commissioners and Ombudsmen,no,,,listing,a commissioner or ombudsman,not_assessed,
+PAIM-B-0885,Scottish Pubs Code Adjudicator,Scotland,devolved,Other significant national bodies,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-0886,Scottish Rail Holdings Ltd,Scotland,devolved,Executive non-departmental public bodies,no,,,functional filter,commercial trading or infrastructure corporation,not_covered_devolved,
+PAIM-B-0887,Scottish Road Works Commissioner,Scotland,devolved,Other significant national bodies,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-0888,Scottish Social Services Council,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0889,Scottish Water,Scotland,devolved,Public corporations,no,,,listing,a public corporation,not_assessed,
+PAIM-B-0890,Skills Development Scotland,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0891,Social Security Scotland,Scotland,devolved,Executive agencies,yes,core_executive,0.1,,,not_covered_devolved,
+PAIM-B-0892,South of Scotland Enterprise,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0893,sportscotland,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0894,Standards Commission for Scotland,Scotland,devolved,Commissioners and Ombudsmen,no,,,listing,a commissioner or ombudsman,not_assessed,
+PAIM-B-0895,State Hospital Board for Scotland,Scotland,devolved,Health bodies,no,,,listing,a health body,not_assessed,
+PAIM-B-0896,Student Awards Agency Scotland,Scotland,devolved,Executive agencies,yes,core_executive,0.1,,,not_covered_devolved,
+PAIM-B-0897,Transport Scotland,Scotland,devolved,Executive agencies,yes,core_executive,0.1,,,not_covered_devolved,
+PAIM-B-0898,VisitScotland,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0899,Water Industry Commission for Scotland,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0900,Zero Waste Scotland,Scotland,devolved,Executive non-departmental public bodies,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0901,Active Travel Board,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0902,Adjudication Panel for Wales,Wales,devolved,Tribunal,no,,,listing,a tribunal,not_assessed,
+PAIM-B-0903,Adnodd Cyfyngedig,Wales,devolved,Welsh Government owned company,no,,,listing,a government-owned company,not_assessed,
+PAIM-B-0904,Advisory Panel to the Future Generations Commissioner,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0905,Advisory Panel to the Welsh Language Commissioner,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0906,Agricultural Advisory Panel for Wales,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0907,Agricultural Land Tribunal for Wales,Wales,devolved,Tribunal,no,,,listing,a tribunal,not_assessed,
+PAIM-B-0908,AI Commission for Health and Social Care,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0909,All Wales Medicines Strategy Group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0910,Aneurin Bevan University Health Board,Wales,devolved,NHS,no,,,listing,a health body,not_assessed,
+PAIM-B-0911,Anti-racist Wales Action Plan External Accountability Group,Wales,devolved,,no,,,listing,no type stated on GOV.WALES: not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-0912,Anti-Slavery Wales Forum,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0913,Bannau Brycheiniog National Park Authority,Wales,devolved,Local government,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-0914,Betsi Cadwaladr University Health Board,Wales,devolved,NHS,no,,,listing,a health body,not_assessed,
+PAIM-B-0915,Bovine TB Eradication Programme Board,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0916,Bovine TB Technical Advisory Group for Wales,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0917,British-Irish Council,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0918,British Sign Language (BSL) Stakeholder Group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0919,Budget Improvement and Impact Advisory Group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0920,Building Regulations Advisory Committee for Wales,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0921,Cadw,Wales,devolved,Welsh Government,yes,core_executive,0.1,,,not_covered_devolved,
+PAIM-B-0922,Cafcass Cymru,Wales,devolved,Welsh Government,yes,core_executive,0.1,,,not_covered_devolved,
+PAIM-B-0923,Cardiff and Vale University Health Board,Wales,devolved,NHS,no,,,listing,a health body,not_assessed,
+PAIM-B-0924,Cardiff International Airport,Wales,devolved,Public corporation,no,,,listing,a public corporation,not_assessed,
+PAIM-B-0925,Care Inspectorate Wales,Wales,devolved,Inspectorate,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-0926,Children (Abolition of Defence of Reasonable Punishment) (Wales) Act 2020 Implementation Groups,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0927,Children's Commissioner for Wales,Wales,devolved,Independent statutory office holder,no,,,listing,a commissioner or ombudsman (statutory office holder),not_assessed,
+PAIM-B-0928,Clean Air Advisory Panel,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0929,Climate and Nature Board,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0931,Commission for Welsh-speaking Communities,Wales,devolved,Other,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-0932,Crab and Lobster Advisory Group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0933,Curriculum Review Expert Panel,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0934,Cwm Taf Morgannwg University Health Board,Wales,devolved,NHS,no,,,listing,a health body,not_assessed,
+PAIM-B-0935,Cwmni Egino,Wales,devolved,Welsh Government owned company,no,,,listing,a government-owned company,not_assessed,
+PAIM-B-0936,Democracy and Boundary Commission Cymru (DBCC),Wales,devolved,Executive body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0937,Democratic Health Task and Finish group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0938,Design Commission for Wales,Wales,devolved,Welsh Government owned company,no,,,listing,a government-owned company,not_assessed,
+PAIM-B-0939,Development Bank of Wales,Wales,devolved,Welsh Government owned company,no,,,listing,a government-owned company,not_assessed,
+PAIM-B-0940,Digital Health and Care Wales,Wales,devolved,NHS,no,,,listing,a health body,not_assessed,
+PAIM-B-0941,Digital Infrastructure Barrier Busting Taskforce Wales,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0942,Disability Equality Forum,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0943,Distribution Sub-group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0944,Disused Tips Authority for Wales,Wales,devolved,Executive body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0945,Dysgu,Wales,devolved,Welsh Government owned company,no,,,listing,a government-owned company,not_assessed,
+PAIM-B-0946,Economic Ministerial Advisory Board,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0947,Education Tribunal for Wales,Wales,devolved,Tribunal,no,,,listing,a tribunal,not_assessed,
+PAIM-B-0948,Education Workforce Council,Wales,devolved,Independent regulator,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-0949,Ending Homelessness National Advisory Board,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0950,Eryri National Park Authority,Wales,devolved,Local government,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-0951,Expert Advisory Panel on New National Development Agency for Wales,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0952,Expert Group on Cohesion,Wales,devolved,,no,,,listing,no type stated on GOV.WALES: not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-0953,Expert Group on the Needs of the Armed Forces Community in Wales,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0954,External Advisory Board for the Disabled People’s Rights Plan,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0955,Fair Work Commission,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0956,Faith Communities Forum,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0957,Finance Sub-group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0958,Firefighters’ Pension Scheme Advisory Board,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0959,Flood and Coastal Erosion Committee,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0960,Food and Drink Wales Industry Board,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0961,Fuel Poverty Advisory Panel,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0962,Future Generations Commissioner for Wales,Wales,devolved,Independent statutory office holder,no,,,listing,a commissioner or ombudsman (statutory office holder),not_assessed,
+PAIM-B-0963,Gender Equality Forum,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0964,Global Centre of Rail Excellence,Wales,devolved,Welsh Government owned company,no,,,listing,a government-owned company,not_assessed,
+PAIM-B-0965,Greyhound Racing Ban Implementation Group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0966,Group on the Future of the Crown Estate in Wales,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0967,Hate and Community Tensions Board Cymru,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0968,Health and Care Research Wales,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0969,Health Education and Improvement Wales,Wales,devolved,NHS,no,,,listing,a health body,not_assessed,
+PAIM-B-0970,Healthcare Inspectorate Wales,Wales,devolved,Inspectorate,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-0971,Higher Education Funding Council Wales,Wales,devolved,Executive body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0972,Hinkley Point C stakeholder reference group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0973,Homelessness Action Group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0974,Housing Information Group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0975,Human Rights Advisory Group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0976,Human Rights Legislative Options Working Group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0977,Hywel Dda University Health Board,Wales,devolved,NHS,no,,,listing,a health body,not_assessed,
+PAIM-B-0978,Improving Outcomes for Children Advisory Group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0979,Independent Advisory Group on Future Electricity Grid for Wales,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0980,Independent Appeals Panel (rural grants and payments),Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0981,Industry Wales (Sector Development Wales Partnership Limited),Wales,devolved,Welsh Government owned company,no,,,listing,a government-owned company,not_assessed,
+PAIM-B-0982,Initial Teacher Education for Post Compulsory Education and Training Expert Advisory Group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0983,Innovating Democracy Advisory Group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0984,Innovation Advisory Council for Wales,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0985,"Inter Ministerial Group for Environment, Food and Rural Affairs",Wales,devolved,Other,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-0986,Inter-Ministerial Group on Paying for Social Care,Wales,devolved,Other,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-0987,Interim Environmental Protection Assessor for Wales,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0988,Learning Disability Ministerial Advisory Group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0989,Legislation and Regulation Sub-group (Roundtable Wales and Brexit),Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0990,LGBTQ+ Action Plan Advisory Group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0991,Life Sciences Hub Wales,Wales,devolved,Welsh Government owned company,no,,,listing,a government-owned company,not_assessed,
+PAIM-B-0992,Literacy Expert Panel,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0993,Llais,Wales,devolved,Executive body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-0994,Marine Conservation Zone Task and Finish Group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0995,Marine Planning Decision Makers Group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0996,Marine Planning Stakeholder Reference Group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0997,Marine Protected Area Management Steering Group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-0998,Meat Promotion Wales,Wales,devolved,Welsh Government owned company,no,,,listing,a government-owned company,not_assessed,
+PAIM-B-0999,Medr (Commission for Tertiary Education and Research),Wales,devolved,Executive body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1000,Mental Health Review Tribunal for Wales,Wales,devolved,Tribunal,no,,,listing,a tribunal,not_assessed,
+PAIM-B-1001,Ministerial Advisory Forum on Ageing,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1002,Ministerial Advisory Group for Unpaid Carers,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1003,Ministerial Advisory Group for Welsh Fisheries,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1004,Ministerial Headteacher Advisory Group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1005,Ministerial Schools Expert Advisory Group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1006,National Advice Network,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1007,National Body for Youth Work Delivery Board,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1008,National Commission for Wales,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1009,National Independent Safeguarding Board,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1010,National Infrastructure Commission for Wales,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1011,National Institute for Learning Welsh,Wales,devolved,Executive body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1012,National Joint Professional Advisory Committee,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1013,National Library of Wales,Wales,devolved,Executive body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1014,National Museum Wales,Wales,devolved,Executive body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1015,National Procurement Service,Wales,devolved,Non-ministerial department,yes,core_executive,0.1,,,not_covered_devolved,
+PAIM-B-1016,Network to Promote Linguistic Diversity,Wales,devolved,Other,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-1017,Neurodivergence Ministerial Advisory Group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1018,NHS Wales Joint Commissioning Committee,Wales,devolved,NHS,no,,,listing,a health body,not_assessed,
+PAIM-B-1019,NHS Wales Performance and Improvement,Wales,devolved,NHS,no,,,listing,a health body,not_assessed,
+PAIM-B-1020,NHS Wales Shared Services Partnership,Wales,devolved,NHS,no,,,listing,a health body,not_assessed,
+PAIM-B-1021,Numeracy Expert Panel,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1022,Older People's Commissioner for Wales,Wales,devolved,Independent statutory office holder,no,,,listing,a commissioner or ombudsman (statutory office holder),not_assessed,
+PAIM-B-1023,Partnership Council for Wales,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1024,Pembrokeshire Coast National Park Authority,Wales,devolved,Local government,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-1025,Period Dignity Roundtable,Wales,devolved,,no,,,listing,no type stated on GOV.WALES: not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-1026,Planning and Environment Decisions Wales,Wales,devolved,Welsh Government,yes,core_executive,0.1,,,not_covered_devolved,
+PAIM-B-1027,Policing Partnership Board for Wales,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1028,Powys Teaching Health Board,Wales,devolved,NHS,no,,,listing,a health body,not_assessed,
+PAIM-B-1029,Prison Health and Social Care National Oversight Group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1030,Programme Board for the Implementation of the Welsh Language and Education Act,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1031,Public Sector Future Workforce Forum,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1032,Qualifications Wales,Wales,devolved,Executive body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1033,Removing profit from the care of children looked after,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1034,Residential Leasehold Reform Task and Finish Group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1035,Residential Property Tribunal Wales,Wales,devolved,Tribunal,no,,,listing,a tribunal,not_assessed,
+PAIM-B-1036,Retail Forum,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1037,Review of higher education in Wales,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1038,Royal Commission on the Ancient and Historical Monuments of Wales,Wales,devolved,Executive body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1039,School governing bodies in Wales reference group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1040,Shadow Broadcasting and Communications Authority Working Group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1041,Single Unified Safeguarding Review Ministerial Board,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1042,Social Care Fair Work Forum,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1043,Social Care Wales,Wales,devolved,Executive body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1044,Social Partnership Council,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1045,Strategic AI Advisory Group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1046,Strategic Forum for Regional Investment in Wales,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1047,Streamlining Welsh Benefits Steering Group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1048,Swansea Bay University Health Board,Wales,devolved,NHS,no,,,listing,a health body,not_assessed,
+PAIM-B-1049,Tax Engagement Group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1050,Tech Valleys Strategic Advisory Group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1051,Technical Advisory Cell,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1052,Tertiary Education Ministerial Advisory Group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1053,Third Sector Meetings with Welsh Ministers,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1054,Third Sector Partnership Council,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1055,Third Sector Statistics User Panel,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1056,Town Centre Taskforce,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1057,Trade Policy Advisory Group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1058,Transport for Wales,Wales,devolved,Welsh Government owned company,no,,,listing,a government-owned company,not_assessed,
+PAIM-B-1059,Trydan Gwyrdd Cymru,Wales,devolved,Welsh Government owned company,no,,,listing,a government-owned company,not_assessed,
+PAIM-B-1060,UK Agriculture Market Monitoring Group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1061,Valuation Tribunal for Wales,Wales,devolved,Tribunal,no,,,listing,a tribunal,not_assessed,
+PAIM-B-1062,Velindre NHS Trust,Wales,devolved,NHS,no,,,listing,a health body,not_assessed,
+PAIM-B-1063,"Violence against women, domestic abuse and sexual violence National Partnership Board",Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1064,Wales Animal Health and Welfare Framework Group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1065,Wales Antimicrobial Resistance Animal Health Group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1066,Wales Better River Quality Taskforce,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1067,Wales Coasts and Seas Partnership (CaSP Cymru),Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1068,Wales Information Governance Board,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1069,Wales Invasive Non-Native Species Group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1070,Wales King Scallop Advisory Group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1071,Wales Race Forum,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1072,Wales Revalidation Oversight Group,Wales,devolved,Other,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-1073,Wales Screening Committee,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1074,Wales Sea Bass Advisory Group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1075,Wales Tree Health Steering Group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1076,Wales Whelk Advisory Group (WWAG),Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1077,Wales Wildlife and Rural Crime Group,Wales,devolved,Other,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-1078,Wales Youth Justice Advisory Panel,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1079,Well-being of Future Generations National Stakeholder Forum,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1080,Welsh Allied Health Professions (AHP) Committee,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1081,Welsh Ambulance Services NHS Trust,Wales,devolved,NHS,no,,,listing,a health body,not_assessed,
+PAIM-B-1082,Welsh Dental Committee,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1083,Welsh Economic Statistics User Group,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1084,Welsh Government Biodiversity Targets Advisory Panel,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1085,Welsh Health Science Committee,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1086,Welsh Industrial Development Advisory Board,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1087,Welsh Language Partnership Council,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1088,Welsh Language Tribunal,Wales,devolved,Tribunal,no,,,listing,a tribunal,not_assessed,
+PAIM-B-1089,Welsh Medical Committee,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1090,Welsh Naming and Approvals Committee,Wales,devolved,Other,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-1091,Welsh Nursing and Midwifery Committee,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1092,Welsh Optometric Committee,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1093,Welsh Pharmaceutical Committee,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1094,Welsh Revenue Authority,Wales,devolved,Non-ministerial department,yes,core_executive,0.1,,,not_covered_devolved,
+PAIM-B-1095,Welsh Statistical Liaison Committee,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1096,Welsh Tribunals,Wales,devolved,Tribunal,no,,,listing,a tribunal,not_assessed,
+PAIM-B-1097,Workplace Rights and Responsibilities Forum,Wales,devolved,,no,,,listing,no type stated on GOV.WALES: not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-1098,Youth Work Strategy Implementation Board,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1099,Ystadau Cymru,Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1100,Agricultural Wages Board,Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1101,Armagh Observatory and Planetarium,Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1102,Assembly Commission (NIAC),Northern Ireland,devolved,Core Government - Non-Ministerial Government Department,no,,,functional filter,"legislative commission, audit office, ombudsman or advisory body",not_covered_devolved,
+PAIM-B-1103,Belfast Harbour Commissioners,Northern Ireland,devolved,ALB - Public Corporation,no,,,listing,a public corporation,not_assessed,
+PAIM-B-1104,Belfast Health and Social Care Trust,Northern Ireland,devolved,ALB - Non-Departmental Public Body,no,,,functional filter,health service body or health regulator,not_covered_devolved,
+PAIM-B-1105,Belfast Metropolitan College,Northern Ireland,devolved,ALB - Non-Departmental Public Body,no,,,functional filter,"school, college or university",not_covered_devolved,
+PAIM-B-1106,Biometrics Commissioner,Northern Ireland,devolved,Independent Public Body - Statutory Office Holder / Commissioner,no,,,listing,a commissioner or statutory office holder,not_assessed,
+PAIM-B-1107,Care Tribunal,Northern Ireland,devolved,Independent Public Body - Tribunal and Judicial Body,no,,,listing,a tribunal,not_assessed,
+PAIM-B-1108,Charity Commission for NI,Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1109,The Children’s Court Guidance Agency for NI (formerly NI Guardian Ad Litem Agency),Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1110,Civil Service Appeals Board,Northern Ireland,devolved,ALB - Advisory and Expert Body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1111,Coleraine Harbour Commissioners,Northern Ireland,devolved,ALB - Public Corporation,no,,,listing,a public corporation,not_assessed,
+PAIM-B-1112,Comhairle Na Gaelscolaíochta,Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1113,Commission for Victims & Survivors Northern Ireland (CVSNI),Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1114,Commissioner for Hearings under Prison Rule 109B,Northern Ireland,devolved,Independent Public Body - Statutory Office Holder / Commissioner,no,,,listing,a commissioner or statutory office holder,not_assessed,
+PAIM-B-1115,Commissioner for Older People NI,Northern Ireland,devolved,Independent Public Body - Statutory Office Holder / Commissioner,no,,,listing,a commissioner or statutory office holder,not_assessed,
+PAIM-B-1116,Commissioner for Public Appointments for NI (CPANI),Northern Ireland,devolved,Independent Public Body - Statutory Office Holder / Commissioner,no,,,listing,a commissioner or statutory office holder,not_assessed,
+PAIM-B-1117,Commissioner for Survivors of Institutional Childhood Abuse (COSICA),Northern Ireland,devolved,Independent Public Body - Statutory Office Holder / Commissioner,no,,,listing,a commissioner or statutory office holder,not_assessed,
+PAIM-B-1118,Commissioner for Ulster Scots and the Ulster British tradition,Northern Ireland,devolved,Independent Public Body - Statutory Office Holder / Commissioner,no,,,listing,a commissioner or statutory office holder,not_assessed,
+PAIM-B-1119,Construction Industry Training Board Northern Ireland (CITB NI),Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1120,Consumer Council for Northern Ireland,Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1121,Council for Catholic Maintained Schools,Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1122,Council for Nature Conservation and the Countryside (CNCC),Northern Ireland,devolved,ALB - Advisory and Expert Body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1123,Criminal Injuries Compensation Appeals Panel NI,Northern Ireland,devolved,Independent Public Body - Tribunal and Judicial Body,no,,,listing,a tribunal,not_assessed,
+PAIM-B-1124,Criminal Justice Inspection NI (CJI),Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1125,The Discretionary Support Commissioner,Northern Ireland,devolved,Independent Public Body - Statutory Office Holder / Commissioner,no,,,listing,a commissioner or statutory office holder,not_assessed,
+PAIM-B-1126,Drainage Council for NI (advisory NDPB),Northern Ireland,devolved,ALB - Non-Departmental Public Body,no,,,functional filter,"legislative commission, audit office, ombudsman or advisory body",not_covered_devolved,
+PAIM-B-1127,Driver and Vehicle Agency,Northern Ireland,devolved,Core Government - Executive Agency,yes,core_executive,0.1,,,not_covered_devolved,
+PAIM-B-1128,Education Authority (EA),Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1129,Equality Commission for NI (ECNI),Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1130,Exceptional Circumstances Body,Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1131,Food Safety Promotion Board (Known as Safefood),Northern Ireland,devolved,ALB - North/South Body,no,,,listing,a North/South body,not_assessed,
+PAIM-B-1132,Forensic Science NI,Northern Ireland,devolved,Core Government - Executive Agency,yes,core_executive,0.1,,,not_covered_devolved,
+PAIM-B-1133,Forest Service,Northern Ireland,devolved,Core Government - Executive Agency,yes,core_executive,0.1,,,not_covered_devolved,
+PAIM-B-1134,Foyle Port (operated by Londonderry Port and Harbour Commissioners),Northern Ireland,devolved,ALB - Public Corporation,no,,,listing,a public corporation,not_assessed,
+PAIM-B-1135,General Teaching Council for NI (GTCNI),Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1136,Grant-maintained Integrated Schools,Northern Ireland,devolved,ALB - Non-Departmental Public Body,no,,,functional filter,"school, college or university",not_covered_devolved,
+PAIM-B-1137,Health and Safety Executive for Northern Ireland (HSENI),Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1138,Historic Buildings Council,Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1139,Historic Monuments Council,Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1140,Historical Institutional Abuse Redress Board (HIARB),Northern Ireland,devolved,Independent Public Body - Tribunal and Judicial Body,no,,,listing,a tribunal,not_assessed,
+PAIM-B-1141,Independent Assessor of PSNI Recruitment Vetting,Northern Ireland,devolved,Independent Public Body - Statutory Office Holder / Commissioner,no,,,listing,a commissioner or statutory office holder,not_assessed,
+PAIM-B-1142,Independent Monitoring Board,Northern Ireland,devolved,Other Independent Public Body,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-1143,Industrial Court NI,Northern Ireland,devolved,Independent Public Body - Tribunal and Judicial Body,no,,,listing,a tribunal,not_assessed,
+PAIM-B-1144,The Institute of Public Health in Ireland,Northern Ireland,devolved,Outside Public Sector - Other Autonomous Organisation,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-1145,InterTradeIreland,Northern Ireland,devolved,ALB - North/South Body,no,,,listing,a North/South body,not_assessed,
+PAIM-B-1146,Irish Language Commissioner,Northern Ireland,devolved,Independent Public Body - Statutory Office Holder / Commissioner,no,,,listing,a commissioner or statutory office holder,not_assessed,
+PAIM-B-1147,Just Transition Commission,Northern Ireland,devolved,ALB - Advisory and Expert Body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1148,The Lands Tribunal,Northern Ireland,devolved,Independent Public Body - Tribunal and Judicial Body,no,,,listing,a tribunal,not_assessed,
+PAIM-B-1149,Legal Services Oversight Commissioner,Northern Ireland,devolved,Independent Public Body - Statutory Office Holder / Commissioner,no,,,listing,a commissioner or statutory office holder,not_assessed,
+PAIM-B-1150,Local Government Staff Commission for NI,Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1151,"Loughs Agency of the Foyle, Carlingford and Irish Lights Commission (FCILC)",Northern Ireland,devolved,ALB - North/South Body,no,,,listing,a North/South body,not_assessed,
+PAIM-B-1152,Maze/Long Kesh Development Corporation (MLKDC),Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1153,Middletown Centre for Autism (MCA),Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1154,Ministerial Advisory Group for Architecture and Build Heritage,Northern Ireland,devolved,ALB - Advisory and Expert Body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1155,National Museums and Galleries of NI,Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1157,North South Language Body - Foras na Gaelige,Northern Ireland,devolved,ALB - North/South Body,no,,,listing,a North/South body,not_assessed,
+PAIM-B-1158,North South Language Body - Ulster Scots Agency,Northern Ireland,devolved,ALB - North/South Body,no,,,listing,a North/South body,not_assessed,
+PAIM-B-1159,North West Regional College,Northern Ireland,devolved,ALB - Non-Departmental Public Body,no,,,functional filter,"school, college or university",not_covered_devolved,
+PAIM-B-1160,Northern Health and Social Care Trust,Northern Ireland,devolved,ALB - Non-Departmental Public Body,no,,,functional filter,health service body or health regulator,not_covered_devolved,
+PAIM-B-1161,NI Ambulance Service,Northern Ireland,devolved,ALB - Non-Departmental Public Body,no,,,functional filter,health service body or health regulator,not_covered_devolved,
+PAIM-B-1162,NI Audit Office (NIAO),Northern Ireland,devolved,Core Government - Non-Ministerial Government Department,no,,,functional filter,"legislative commission, audit office, ombudsman or advisory body",not_covered_devolved,
+PAIM-B-1163,NI Blood Transfusion Service,Northern Ireland,devolved,ALB - Non-Departmental Public Body,no,,,functional filter,health service body or health regulator,not_covered_devolved,
+PAIM-B-1164,NI Buildings Regulations Advisory Committee,Northern Ireland,devolved,ALB - Advisory and Expert Body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1165,NI Central Investment Fund for Charities Advisory Committee,Northern Ireland,devolved,ALB - Advisory and Expert Body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1166,Northern Ireland Certification Officer for Trade Unions and Employers' Associations,Northern Ireland,devolved,Independent Public Body - Statutory Office Holder / Commissioner,no,,,listing,a commissioner or statutory office holder,not_assessed,
+PAIM-B-1167,NI Charity Tribunal,Northern Ireland,devolved,Independent Public Body - Tribunal and Judicial Body,no,,,listing,a tribunal,not_assessed,
+PAIM-B-1168,NI Civil Service Pension Board (NICSPB) (public sector working group),Northern Ireland,devolved,Other Public Body,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-1169,NI Climate Commissioner,Northern Ireland,devolved,Independent Public Body - Statutory Office Holder / Commissioner,no,,,listing,a commissioner or statutory office holder,not_assessed,
+PAIM-B-1170,NI Commissioner for Children and Young People,Northern Ireland,devolved,Independent Public Body - Statutory Office Holder / Commissioner,no,,,listing,a commissioner or statutory office holder,not_assessed,
+PAIM-B-1171,NI Community Relations Council (NICRC),Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1172,NI Council for Integrated Education,Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1173,NI Environment Agency,Northern Ireland,devolved,Core Government - Executive Agency,yes,core_executive,0.1,,,not_covered_devolved,
+PAIM-B-1174,NI Fire and Rescue Service,Northern Ireland,devolved,ALB - Non-Departmental Public Body,no,,,functional filter,"police or fire service, or a body that oversees or serves one",not_covered_devolved,
+PAIM-B-1175,NI Fiscal Council,Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1176,NI Fishery Harbour Authority (NIFHA),Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1177,NI Health and Safety Appeals Tribunal,Northern Ireland,devolved,Independent Public Body - Tribunal and Judicial Body,no,,,listing,a tribunal,not_assessed,
+PAIM-B-1178,NI Judicial Appointments Commission (NIJAC),Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1179,NI Library Authority (Libraries NI),Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1180,NI Local Officers’ Superannuation Committee,Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1181,NI Medical and Dental Training Agency,Northern Ireland,devolved,ALB - Non-Departmental Public Body,no,,,functional filter,health service body or health regulator (training and standards of Northern Ireland's health professions; the counterparts in Scotland and Wales are health bodies and out),not_covered_devolved,
+PAIM-B-1182,NI Museums Council,Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1183,NI Police Fund,Northern Ireland,devolved,ALB - Non-Departmental Public Body,no,,,functional filter,"police or fire service, or a body that oversees or serves one (a welfare or memorial body for police officers in Northern Ireland; no other nation lists one)",not_covered_devolved,
+PAIM-B-1184,NI Practice and Education Council for Nursing and Midwifery,Northern Ireland,devolved,ALB - Non-Departmental Public Body,no,,,functional filter,health service body or health regulator (training and standards of Northern Ireland's health professions; the counterparts in Scotland and Wales are health bodies and out),not_covered_devolved,
+PAIM-B-1185,NI Public Services Ombudsman (NIPSO),Northern Ireland,devolved,Core Government - Non-Ministerial Government Department,no,,,functional filter,"legislative commission, audit office, ombudsman or advisory body",not_covered_devolved,
+PAIM-B-1186,Northern Ireland Screen (NI Screen),Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1187,NI Social Care Council,Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1188,NI Traffic Penalty Tribunal,Northern Ireland,devolved,Independent Public Body - Tribunal and Judicial Body,no,,,listing,a tribunal,not_assessed,
+PAIM-B-1189,NI Transport Holding Company (trading as Translink),Northern Ireland,devolved,ALB - Public Corporation,no,,,listing,a public corporation,not_assessed,
+PAIM-B-1190,NI Valuation Tribunal,Northern Ireland,devolved,Independent Public Body - Tribunal and Judicial Body,no,,,listing,a tribunal,not_assessed,
+PAIM-B-1191,NI Water,Northern Ireland,devolved,ALB - Non-Departmental Public Body,no,,,functional filter,commercial trading or infrastructure corporation,not_covered_devolved,
+PAIM-B-1192,Northern Regional College,Northern Ireland,devolved,ALB - Non-Departmental Public Body,no,,,functional filter,"school, college or university",not_covered_devolved,
+PAIM-B-1193,Office of Identity and Cultural Expression (OICE),Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1194,Office of Social Security Commissioners and Child Support Commissioners,Northern Ireland,devolved,Independent Public Body - Tribunal and Judicial Body,no,,,listing,a tribunal,not_assessed,
+PAIM-B-1195,Office of the Attorney General for Northern Ireland (OAGNI),Northern Ireland,devolved,Independent Public Body - Statutory Office Holder / Commissioner,no,,,listing,a commissioner or statutory office holder,not_assessed,
+PAIM-B-1196,Office of the Industrial Tribunals and Fair Employment Tribunal (OITFET),Northern Ireland,devolved,Independent Public Body - Tribunal and Judicial Body,no,,,listing,a tribunal,not_assessed,
+PAIM-B-1197,The Open University,Northern Ireland,devolved,Outside Public Sector - Autonomous Educational Institution,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-1198,Other Maintained Schools,Northern Ireland,devolved,Other Public Body - Grant-aided Educational Institution,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-1199,The Parole Commissioners for NI,Northern Ireland,devolved,Independent Public Body - Statutory Office Holder / Commissioner,no,,,listing,a commissioner or statutory office holder,not_assessed,
+PAIM-B-1200,Patient and Client Council (PCC),Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1201,Pension Appeals Commissioners,Northern Ireland,devolved,Independent Public Body - Tribunal and Judicial Body,no,,,listing,a tribunal,not_assessed,
+PAIM-B-1202,Pension Appeals Tribunals,Northern Ireland,devolved,Independent Public Body - Tribunal and Judicial Body,no,,,listing,a tribunal,not_assessed,
+PAIM-B-1203,Planning Appeals Commission,Northern Ireland,devolved,Independent Public Body - Tribunal and Judicial Body,no,,,listing,a tribunal,not_assessed,
+PAIM-B-1204,Police Rehabilitation & Retraining Trust (PRRT),Northern Ireland,devolved,ALB - Non-Departmental Public Body,no,,,functional filter,"police or fire service, or a body that oversees or serves one (a welfare or memorial body for police officers in Northern Ireland; no other nation lists one)",not_covered_devolved,
+PAIM-B-1205,Prisoner Ombudsman for NI,Northern Ireland,devolved,Independent Public Body - Statutory Office Holder / Commissioner,no,,,listing,a commissioner or statutory office holder,not_assessed,
+PAIM-B-1206,PSNI Police Pension,Northern Ireland,devolved,Other Public Body,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-1207,Queen's University Belfast,Northern Ireland,devolved,Outside Public Sector - Autonomous Educational Institution,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-1208,Regulation and Quality Improvement Authority (RQIA),Northern Ireland,devolved,ALB - Non-Departmental Public Body,no,,,functional filter,health service body or health regulator (Northern Ireland's counterpart of the Care Quality Commission),not_covered_devolved,
+PAIM-B-1209,Rent Assessment Panel,Northern Ireland,devolved,Independent Public Body - Tribunal and Judicial Body,no,,,listing,a tribunal,not_assessed,
+PAIM-B-1210,Review Tribunal,Northern Ireland,devolved,Independent Public Body - Tribunal and Judicial Body,no,,,listing,a tribunal,not_assessed,
+PAIM-B-1211,RUC George Cross Foundation,Northern Ireland,devolved,ALB - Non-Departmental Public Body,no,,,functional filter,"police or fire service, or a body that oversees or serves one (a welfare or memorial body for police officers in Northern Ireland; no other nation lists one)",not_covered_devolved,
+PAIM-B-1212,South Eastern Health and Social Care Trust,Northern Ireland,devolved,ALB - Non-Departmental Public Body,no,,,functional filter,health service body or health regulator,not_covered_devolved,
+PAIM-B-1213,South Eastern Regional College,Northern Ireland,devolved,ALB - Non-Departmental Public Body,no,,,functional filter,"school, college or university",not_covered_devolved,
+PAIM-B-1214,South West College,Northern Ireland,devolved,ALB - Non-Departmental Public Body,no,,,functional filter,"school, college or university",not_covered_devolved,
+PAIM-B-1215,Southern Health and Social Care Trust,Northern Ireland,devolved,ALB - Non-Departmental Public Body,no,,,functional filter,health service body or health regulator,not_covered_devolved,
+PAIM-B-1216,Southern Regional College,Northern Ireland,devolved,ALB - Non-Departmental Public Body,no,,,functional filter,"school, college or university",not_covered_devolved,
+PAIM-B-1217,Special Educational Needs and Disability Tribunal,Northern Ireland,devolved,Independent Public Body - Tribunal and Judicial Body,no,,,listing,a tribunal,not_assessed,
+PAIM-B-1218,Special EU Programmes Body (SEUPB),Northern Ireland,devolved,ALB - North/South Body,no,,,listing,a North/South body,not_assessed,
+PAIM-B-1219,St. Mary's University College,Northern Ireland,devolved,Outside Public Sector - Autonomous Educational Institution,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-1220,State Pathologist’s Department,Northern Ireland,devolved,Other Public Body,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-1221,Statistics Advisory Committee,Northern Ireland,devolved,ALB - Advisory and Expert Body,no,,,listing,an advisory body,not_assessed,
+PAIM-B-1222,Stranmillis University College,Northern Ireland,devolved,ALB - Non-Departmental Public Body,no,,,functional filter,"school, college or university",not_covered_devolved,
+PAIM-B-1223,Strategic Investment Board Limited (SIB),Northern Ireland,devolved,ALB - Non-Departmental Public Body,no,,,functional filter,commercial trading or infrastructure corporation,not_covered_devolved,
+PAIM-B-1224,Tourism Ireland,Northern Ireland,devolved,ALB - North/South Body,no,,,listing,a North/South body,not_assessed,
+PAIM-B-1225,Tourism NI,Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1226,The Tribunal established under Schedule 11 to the Health and Personal Services (Northern Ireland) Order 1972,Northern Ireland,devolved,Independent Public Body - Tribunal and Judicial Body,no,,,listing,a tribunal,not_assessed,
+PAIM-B-1227,Truth Recovery Redress Service (TRRS),Northern Ireland,devolved,Independent Public Body - Statutory Office Holder / Commissioner,no,,,listing,a commissioner or statutory office holder,not_assessed,
+PAIM-B-1228,Ulster Supported Employment and Learning,Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1229,Ulster University,Northern Ireland,devolved,Outside Public Sector - Autonomous Educational Institution,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-1230,Utility Regulator (NIAUR),Northern Ireland,devolved,Core Government - Non-Ministerial Government Department,yes,core_executive,0.1,,,not_covered_devolved,
+PAIM-B-1231,Vaughan’s Charitable Trust,Northern Ireland,devolved,Outside Public Sector - Other Autonomous Organisation,no,,,listing,not a type equivalent to the four formats counted,not_assessed,
+PAIM-B-1232,Victims and Survivors Service (VSS),Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1233,Victims’ Payment Board (VPB),Northern Ireland,devolved,Independent Public Body - Tribunal and Judicial Body,no,,,listing,a tribunal,not_assessed,
+PAIM-B-1234,Voluntary Grammar Schools,Northern Ireland,devolved,ALB - Non-Departmental Public Body,no,,,functional filter,"school, college or university",not_covered_devolved,
+PAIM-B-1235,Warrenpoint Harbour Authority,Northern Ireland,devolved,ALB - Public Corporation,no,,,listing,a public corporation,not_assessed,
+PAIM-B-1236,Water Appeals Commission,Northern Ireland,devolved,Independent Public Body - Tribunal and Judicial Body,no,,,listing,a tribunal,not_assessed,
+PAIM-B-1237,Waterways Ireland,Northern Ireland,devolved,ALB - North/South Body,no,,,listing,a North/South body,not_assessed,
+PAIM-B-1238,Western Health and Social Care Trust,Northern Ireland,devolved,ALB - Non-Departmental Public Body,no,,,functional filter,health service body or health regulator,not_covered_devolved,
+PAIM-B-1239,Youth Council for Northern Ireland,Northern Ireland,devolved,ALB - Non-Departmental Public Body,yes,exec_ndpb_clean,1.0,,,not_covered_devolved,
+PAIM-B-1240,The Scottish Government,Scotland,devolved,Devolved government,yes,core_executive,0.1,,,not_covered_devolved,the-scottish-government
+PAIM-B-1241,Welsh Government,Wales,devolved,Devolved government,yes,core_executive,0.1,,,not_covered_devolved,welsh-government
+PAIM-B-1242,Auditor General for Wales,Wales,devolved,Independent statutory office holder,no,,,listing,a commissioner or ombudsman (statutory office holder),not_assessed,
+PAIM-B-1243,Independent Adviser on Ministerial Standards (Wales),Wales,devolved,Advisory body,no,,,listing,an advisory body,not_assessed,

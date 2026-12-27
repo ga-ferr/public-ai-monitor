@@ -1,0 +1,95 @@
+coding,records,level,field,units,same,exact_match_percent,alpha,alpha_low,alpha_high,gwet_ac1
+evidence,held_out_126,records,has_evidence,126,122,96.8,0.877,0.742,0.973,0.957
+evidence,held_out_126,records,evaluation,126,123,97.6,0.788,0.477,1.000,0.973
+evidence,held_out_126,records,rule_c,126,119,94.4,0.871,0.765,0.955,0.939
+evidence,held_out_126,records,level,126,124,98.4,0.793,0.320,1.000,0.983
+evidence,held_out_126,records,items,126,113,89.7,0.811,0.711,0.901,0.874
+evidence,held_out_126,all items,kind,146,132,90.4,0.704,0.542,0.839,0.893
+evidence,held_out_126,all items,design,145,133,91.7,0.737,0.576,0.861,0.910
+evidence,held_out_126,all items,outcome,146,132,90.4,0.705,0.542,0.839,0.896
+evidence,held_out_126,all items,effect,146,132,90.4,0.622,0.407,0.791,0.895
+evidence,held_out_126,all items,direction_of_effect,146,132,90.4,0.620,0.407,0.790,0.895
+evidence,held_out_126,all items,measurement,146,118,80.8,0.616,0.511,0.721,0.770
+evidence,held_out_126,all items,control_variables,146,133,91.1,-0.043,-0.067,-0.020,0.903
+evidence,held_out_126,all items,replication,146,133,91.1,0.095,-0.061,0.376,0.906
+evidence,held_out_126,all items,cost_reported,146,133,91.1,-0.043,-0.067,-0.020,0.903
+evidence,held_out_126,all items,setting,124,97,78.2,0.657,0.546,0.766,0.741
+evidence,held_out_126,all items,figure,124,114,91.9,0.834,0.743,0.920,0.894
+evidence,held_out_126,all items,tester,146,126,86.3,0.790,0.706,0.869,0.836
+evidence,held_out_126,all items,publication,146,133,91.1,0.572,0.298,0.768,0.904
+evidence,held_out_126,all items,evidence_date,146,132,90.4,0.592,0.365,0.766,0.902
+evidence,held_out_126,paired items,kind,133,132,99.2,0.971,0.902,1.000,0.991
+evidence,held_out_126,paired items,design,133,133,100.0,1.000,1.000,1.000,1.000
+evidence,held_out_126,paired items,outcome,133,132,99.2,0.971,0.902,1.000,0.992
+evidence,held_out_126,paired items,effect,133,132,99.2,0.960,0.844,1.000,0.992
+evidence,held_out_126,paired items,direction_of_effect,133,132,99.2,0.959,0.846,1.000,0.992
+evidence,held_out_126,paired items,measurement,133,118,88.7,0.744,0.627,0.851,0.856
+evidence,held_out_126,paired items,control_variables,133,133,100.0,,,,
+evidence,held_out_126,paired items,replication,133,133,100.0,1.000,1.000,1.000,1.000
+evidence,held_out_126,paired items,cost_reported,133,133,100.0,,,,
+evidence,held_out_126,paired items,setting,114,97,85.1,0.748,0.630,0.852,0.815
+evidence,held_out_126,paired items,figure,114,114,100.0,1.000,1.000,1.000,1.000
+evidence,held_out_126,paired items,tester,133,126,94.7,0.914,0.847,0.975,0.934
+evidence,held_out_126,paired items,publication,133,133,100.0,1.000,1.000,1.000,1.000
+evidence,held_out_126,paired items,evidence_date,133,132,99.2,0.954,0.829,1.000,0.992
+evidence,apart_36,records,has_evidence,36,34,94.4,0.723,-0.014,1.000,0.931
+evidence,apart_36,records,evaluation,36,30,83.3,0.644,0.355,0.881,0.691
+evidence,apart_36,records,rule_c,36,29,80.6,0.690,0.473,0.869,0.755
+evidence,apart_36,records,level,36,31,86.1,0.698,0.416,0.929,0.746
+evidence,apart_36,records,items,36,26,72.2,0.585,0.363,0.788,0.667
+evidence,apart_36,all items,kind,58,47,81.0,0.667,0.502,0.818,0.766
+evidence,apart_36,all items,design,58,47,81.0,0.690,0.531,0.836,0.777
+evidence,apart_36,all items,outcome,58,47,81.0,0.689,0.521,0.835,0.777
+evidence,apart_36,all items,effect,58,45,77.6,0.656,0.522,0.780,0.714
+evidence,apart_36,all items,direction_of_effect,58,45,77.6,0.641,0.503,0.770,0.735
+evidence,apart_36,all items,measurement,58,39,67.2,0.476,0.285,0.650,0.587
+evidence,apart_36,all items,control_variables,58,47,81.0,-0.095,-0.156,-0.042,0.771
+evidence,apart_36,all items,replication,58,47,81.0,-0.095,-0.156,-0.042,0.771
+evidence,apart_36,all items,cost_reported,58,47,81.0,-0.095,-0.156,-0.042,0.771
+evidence,apart_36,all items,setting,36,28,77.8,0.703,0.505,0.886,0.727
+evidence,apart_36,all items,figure,36,31,86.1,0.728,0.475,0.895,0.814
+evidence,apart_36,all items,tester,58,45,77.6,0.635,0.488,0.772,0.736
+evidence,apart_36,all items,publication,58,47,81.0,0.189,-0.125,0.509,0.785
+evidence,apart_36,all items,evidence_date,58,47,81.0,0.382,0.004,0.662,0.798
+evidence,apart_36,paired items,kind,47,47,100.0,1.000,1.000,1.000,1.000
+evidence,apart_36,paired items,design,47,47,100.0,1.000,1.000,1.000,1.000
+evidence,apart_36,paired items,outcome,47,47,100.0,1.000,1.000,1.000,1.000
+evidence,apart_36,paired items,effect,47,45,95.7,0.925,0.827,1.000,0.941
+evidence,apart_36,paired items,direction_of_effect,47,45,95.7,0.922,0.812,1.000,0.948
+evidence,apart_36,paired items,measurement,47,39,83.0,0.679,0.415,0.884,0.769
+evidence,apart_36,paired items,control_variables,47,47,100.0,,,,
+evidence,apart_36,paired items,replication,47,47,100.0,,,,
+evidence,apart_36,paired items,cost_reported,47,47,100.0,,,,
+evidence,apart_36,paired items,setting,32,28,87.5,0.827,0.649,0.957,0.836
+evidence,apart_36,paired items,figure,32,31,96.9,0.933,0.755,1.000,0.942
+evidence,apart_36,paired items,tester,47,45,95.7,0.918,0.785,1.000,0.943
+evidence,apart_36,paired items,publication,47,47,100.0,1.000,1.000,1.000,1.000
+evidence,apart_36,paired items,evidence_date,47,47,100.0,1.000,1.000,1.000,1.000
+core_facts,held_out_108,records,tools,108,107,99.1,0.000,-0.014,0.000,0.991
+core_facts,held_out_108,derived,result,108,106,98.1,0.956,0.891,1.000,0.977
+core_facts,held_out_108,derived,clause,108,106,98.1,0.958,0.886,1.000,0.980
+core_facts,held_out_108,derived,counted_t1,108,105,97.2,0.942,0.865,1.000,0.947
+core_facts,held_out_108,derived,upper_t1,108,107,99.1,0.664,-0.009,1.000,0.990
+core_facts,held_out_108,derived,thin_kind,108,107,99.1,0.854,0.000,1.000,0.990
+core_facts,held_out_108,derived,product,108,106,98.1,-0.002,-0.015,0.000,0.981
+core_facts,held_out_108,derived,stage_mark,108,107,99.1,0.919,0.659,1.000,0.990
+core_facts,held_out_108,facts,technique_family,108,105,97.2,0.960,0.909,1.000,0.966
+core_facts,held_out_108,facts,body_ai_claim,108,107,99.1,0.981,0.936,1.000,0.982
+core_facts,held_out_108,facts,computes_output,108,108,100.0,,,,
+core_facts,held_out_108,facts,party,108,102,94.4,0.888,0.793,0.963,0.890
+core_facts,held_out_108,facts,public,108,103,95.4,0.903,0.813,0.980,0.911
+core_facts,held_out_108,facts,internal,108,107,99.1,0.971,0.903,1.000,0.986
+core_facts,held_out_108,facts,aggregate,108,108,100.0,1.000,1.000,1.000,1.000
+core_facts,held_out_108,facts,stage,108,108,100.0,1.000,1.000,1.000,1.000
+core_facts,held_out_108,facts,stage_updated,108,108,100.0,1.000,1.000,1.000,1.000
+core_facts,held_out_108,facts,stage_in_text,108,99,91.7,0.758,0.599,0.885,0.906
+core_facts,held_out_108,facts,term_end,108,107,99.1,0.905,0.652,1.000,0.990
+core_facts,held_out_108,facts,general_assistant,108,108,100.0,1.000,1.000,1.000,1.000
+core_facts,held_out_108,facts,embedded,85,82,96.5,0.769,0.465,1.000,0.962
+core_facts,held_out_108,facts,own_setup,108,99,91.7,0.790,0.668,0.903,0.904
+core_facts,held_out_108,technique,techniques,108,91,84.3,0.799,0.706,0.886,0.834
+core_facts,held_out_108,technique,components,108,69,63.9,0.508,0.390,0.618,0.589
+core_facts,held_out_108,components,technique,212,207,97.6,0.960,0.920,0.992,0.973
+core_facts,held_out_108,components,fitted,68,65,95.6,0.803,0.491,1.000,0.950
+core_facts,held_out_108,components,scores_case,8,7,87.5,0.746,-0.182,1.000,0.838
+core_facts,held_out_108,components,shapes_output,177,151,85.3,0.586,0.425,0.727,0.833

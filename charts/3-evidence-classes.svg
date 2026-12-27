@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 526" width="820" height="526" role="img" aria-label="Evidence reported in the records" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="17" fill="#191919" text-anchor="start" font-weight="600">Evidence reported in the records</text>
+<rect x="24.0" y="59.0" width="10" height="10" rx="2" fill="#257de0"/>
+<text x="39.0" y="68.0" font-size="12" fill="#666666" text-anchor="start">Evaluation that names its study or activity</text>
+<rect x="331.9" y="59.0" width="10" height="10" rx="2" fill="#f47230"/>
+<text x="346.9" y="68.0" font-size="12" fill="#666666" text-anchor="start">Evaluation that names none</text>
+<rect x="532.7" y="59.0" width="10" height="10" rx="2" fill="#b5b5b5"/>
+<text x="547.7" y="68.0" font-size="12" fill="#666666" text-anchor="start">No evaluation</text>
+<text x="24.0" y="104.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Class of evidence: 11 evaluations, 5 of which name the study or activity</text>
+<text x="260.0" y="138.0" font-size="12" fill="#191919" text-anchor="end">C1 Comparative, report named</text>
+<path d="M270.0 125.0h2.1q2.1 0 2.1 2.1v13.8q0 2.1 -2.1 2.1h-2.1z" fill="#257de0"><title>C1 Comparative, report named, names its study: 1 records</title></path>
+<text x="281.2" y="138.0" font-size="12" fill="#191919" text-anchor="start">1, of which 1 named</text>
+<text x="260.0" y="164.0" font-size="12" fill="#191919" text-anchor="end">C2a Comparative, no report named</text>
+<rect x="270.0" y="151.0" width="10.5" height="18.0" fill="#257de0"><title>C2a Comparative, no report named, names its study: 3 records</title></rect>
+<path d="M282.5 151.0h20.9q4.0 0 4.0 4.0v10.0q0 4.0 -4.0 4.0h-20.9z" fill="#f47230"><title>C2a Comparative, no report named, names none: 6 records</title></path>
+<text x="288.5" y="164.0" font-size="12" fill="#ffffff" text-anchor="start">6</text>
+<text x="314.4" y="164.0" font-size="12" fill="#191919" text-anchor="start">9, of which 3 named</text>
+<text x="260.0" y="190.0" font-size="12" fill="#191919" text-anchor="end">C2b User feedback alone</text>
+<path d="M270.0 177.0h2.1q2.1 0 2.1 2.1v13.8q0 2.1 -2.1 2.1h-2.1z" fill="#257de0"><title>C2b User feedback alone, names its study: 1 records</title></path>
+<text x="281.2" y="190.0" font-size="12" fill="#191919" text-anchor="start">1, of which 1 named</text>
+<text x="260.0" y="216.0" font-size="12" fill="#191919" text-anchor="end">C3a Performance in live use, figure</text>
+<path d="M270.0 203.0h25.1q4.0 0 4.0 4.0v10.0q0 4.0 -4.0 4.0h-25.1z" fill="#b5b5b5"><title>C3a Performance in live use, figure, no evaluation: 7 records</title></path>
+<text x="306.1" y="216.0" font-size="12" fill="#191919" text-anchor="start">7</text>
+<text x="260.0" y="242.0" font-size="12" fill="#191919" text-anchor="end">C3b Prepared or described test</text>
+<path d="M270.0 229.0h486.0q4.0 0 4.0 4.0v10.0q0 4.0 -4.0 4.0h-486.0z" fill="#b5b5b5"><title>C3b Prepared or described test, no evaluation: 118 records</title></path>
+<text x="767.0" y="242.0" font-size="12" fill="#191919" text-anchor="start">118</text>
+<text x="260.0" y="268.0" font-size="12" fill="#191919" text-anchor="end">C4 No completed test reported</text>
+<path d="M270.0 255.0h104.0q4.0 0 4.0 4.0v10.0q0 4.0 -4.0 4.0h-104.0z" fill="#b5b5b5"><title>C4 No completed test reported, no evaluation: 26 records</title></path>
+<text x="385.0" y="268.0" font-size="12" fill="#191919" text-anchor="start">26</text>
+<line x1="270.0" y1="118.0" x2="270.0" y2="278.0" stroke="#c2c2c2" stroke-width="1.0"/>
+<text x="24.0" y="308.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Direction of effect, over the 14 outcomes of those evaluations</text>
+<text x="260.0" y="342.0" font-size="12" fill="#191919" text-anchor="end">Favourable</text>
+<path d="M270.0 329.0h118.5q4.0 0 4.0 4.0v10.0q0 4.0 -4.0 4.0h-118.5z" fill="#257de0"><title>Favourable: 10 outcomes</title></path>
+<text x="399.5" y="342.0" font-size="12" fill="#191919" text-anchor="start">10</text>
+<text x="260.0" y="368.0" font-size="12" fill="#191919" text-anchor="end">Mixed</text>
+<path d="M270.0 355.0h20.5q4.0 0 4.0 4.0v10.0q0 4.0 -4.0 4.0h-20.5z" fill="#257de0"><title>Mixed: 2 outcomes</title></path>
+<text x="301.5" y="368.0" font-size="12" fill="#191919" text-anchor="start">2</text>
+<text x="260.0" y="394.0" font-size="12" fill="#191919" text-anchor="end">No change</text>
+<text x="277.0" y="394.0" font-size="12" fill="#191919" text-anchor="start">0</text>
+<text x="260.0" y="420.0" font-size="12" fill="#191919" text-anchor="end">Unfavourable</text>
+<path d="M270.0 407.0h8.2q4.0 0 4.0 4.0v10.0q0 4.0 -4.0 4.0h-8.2z" fill="#257de0"><title>Unfavourable: 1 outcomes</title></path>
+<text x="289.2" y="420.0" font-size="12" fill="#191919" text-anchor="start">1</text>
+<text x="260.0" y="446.0" font-size="12" fill="#191919" text-anchor="end">Not reported</text>
+<path d="M270.0 433.0h8.2q4.0 0 4.0 4.0v10.0q0 4.0 -4.0 4.0h-8.2z" fill="#257de0"><title>Not reported: 1 outcomes</title></path>
+<text x="289.2" y="446.0" font-size="12" fill="#191919" text-anchor="start">1</text>
+<line x1="270.0" y1="322.0" x2="270.0" y2="456.0" stroke="#c2c2c2" stroke-width="1.0"/>
+<text x="24.0" y="480.0" font-size="12" fill="#191919" text-anchor="start">All 10 evaluations with a level are at Level 1 of the Maryland scale. No conclusion is supported below Level 3.</text>
+<text x="24.0" y="508.0" font-size="11" fill="#666666" text-anchor="start">UK ATRS, snapshot of 13 December 2026. Exploratory: no coded value has been validated by people.</text>
+</svg>

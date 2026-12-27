@@ -1,0 +1,78 @@
+Public AI Monitor, v0.1-alpha
+Copyright (c) 2026 Gabriele Ferretti
+
+This repository is released under two licences.
+
+  1. MIT License
+     The Python code under production/.
+
+  2. Creative Commons Attribution 4.0 International (CC BY 4.0)
+     Everything else: the data tables and numbers.json, the charts, the
+     website under docs/, the Working Paper and the documentation.
+
+Section 3 covers material quoted from other publishers.
+
+
+-------------------------------------------------------------------------------
+1. MIT License (code under production/)
+-------------------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2026 Gabriele Ferretti
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+-------------------------------------------------------------------------------
+2. Creative Commons Attribution 4.0 International (data, charts, website,
+   Working Paper and documentation)
+-------------------------------------------------------------------------------
+
+This material is licensed under the Creative Commons Attribution 4.0
+International License (SPDX identifier: CC-BY-4.0).
+
+Summary:  https://creativecommons.org/licenses/by/4.0/
+Terms:    https://creativecommons.org/licenses/by/4.0/legalcode
+
+The legal code at the second address is the licence, and it prevails over this
+summary. In short, the material may be shared and adapted for any purpose,
+including commercially, provided that appropriate credit is given, a link to
+the licence is included, and any changes are indicated. The licence offers the
+material as is, without warranties.
+
+Suggested attribution:
+
+  Ferretti, G. (2026). The Public AI Monitor (v0.1-alpha): Methodology and
+  Exploratory Audit of the UK Algorithmic Transparency Recording Standard.
+  https://github.com/ga-ferr/public-ai-monitor. Licensed under CC BY 4.0.
+
+
+-------------------------------------------------------------------------------
+3. Material quoted from other publishers
+-------------------------------------------------------------------------------
+
+The tables, website and Working Paper quote short passages from public records
+and other works. Those passages remain the copyright of their publishers, and
+the licences above do not extend to them. Content on GOV.UK is available under
+the Open Government Licence v3.0, except where otherwise stated:
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+
+Names of organisations, suppliers and products belong to their owners and are
+used only to identify them.

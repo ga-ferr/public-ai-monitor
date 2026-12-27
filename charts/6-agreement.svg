@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 590" width="820" height="590" role="img" aria-label="Agreement between two model families, coding blind and apart" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="280.0" y1="82.0" x2="280.0" y2="524.0" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="377.5" y1="82.0" x2="377.5" y2="524.0" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="475.0" y1="82.0" x2="475.0" y2="524.0" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="572.5" y1="82.0" x2="572.5" y2="524.0" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="670.0" y1="82.0" x2="670.0" y2="524.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="24.0" y="34.0" font-size="17" fill="#191919" text-anchor="start" font-weight="600">Agreement between two model families, coding blind and apart</text>
+<text x="24.0" y="78.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Evidence, 126 held-out records</text>
+<text x="260.0" y="110.0" font-size="12" fill="#191919" text-anchor="end">Any evidence reported</text>
+<line x1="544.2" y1="106.0" x2="656.8" y2="106.0" stroke="#257de0" stroke-width="2"/>
+<circle cx="610.0" cy="106.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Any evidence reported: alpha 0.88 (0.74 to 0.97); the same value on 122 of 126</title></circle>
+<text x="796.0" y="110.0" font-size="12" fill="#191919" text-anchor="end">0.88 (0.74 to 0.97)</text>
+<text x="260.0" y="134.0" font-size="12" fill="#191919" text-anchor="end">Class of evidence (rule C)</text>
+<line x1="555.4" y1="130.0" x2="648.1" y2="130.0" stroke="#257de0" stroke-width="2"/>
+<circle cx="607.1" cy="130.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Class of evidence (rule C): alpha 0.87 (0.77 to 0.96); the same value on 119 of 126</title></circle>
+<text x="796.0" y="134.0" font-size="12" fill="#191919" text-anchor="end">0.87 (0.77 to 0.96)</text>
+<text x="260.0" y="158.0" font-size="12" fill="#191919" text-anchor="end">An evaluation is reported</text>
+<line x1="415.0" y1="154.0" x2="670.0" y2="154.0" stroke="#257de0" stroke-width="2"/>
+<circle cx="566.7" cy="154.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>An evaluation is reported: alpha 0.79 (0.48 to 1.00); the same value on 123 of 126</title></circle>
+<text x="796.0" y="158.0" font-size="12" fill="#191919" text-anchor="end">0.79 (0.48 to 1.00)</text>
+<text x="260.0" y="182.0" font-size="12" fill="#191919" text-anchor="end">Level (rule A)</text>
+<line x1="338.5" y1="178.0" x2="670.0" y2="178.0" stroke="#257de0" stroke-width="2"/>
+<circle cx="569.1" cy="178.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Level (rule A): alpha 0.79 (0.32 to 1.00); the same value on 124 of 126</title></circle>
+<text x="796.0" y="182.0" font-size="12" fill="#191919" text-anchor="end">0.79 (0.32 to 1.00)</text>
+<text x="260.0" y="206.0" font-size="12" fill="#191919" text-anchor="end">Test gives a figure</text>
+<line x1="544.7" y1="202.0" x2="631.0" y2="202.0" stroke="#257de0" stroke-width="2"/>
+<circle cx="589.1" cy="202.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Test gives a figure: alpha 0.83 (0.74 to 0.92); the same value on 114 of 124</title></circle>
+<text x="796.0" y="206.0" font-size="12" fill="#191919" text-anchor="end">0.83 (0.74 to 0.92)</text>
+<text x="260.0" y="230.0" font-size="12" fill="#191919" text-anchor="end">Who tested</text>
+<line x1="526.7" y1="226.0" x2="606.1" y2="226.0" stroke="#257de0" stroke-width="2"/>
+<circle cx="567.6" cy="226.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Who tested: alpha 0.79 (0.71 to 0.87); the same value on 126 of 146</title></circle>
+<text x="796.0" y="230.0" font-size="12" fill="#191919" text-anchor="end">0.79 (0.71 to 0.87)</text>
+<text x="260.0" y="254.0" font-size="12" fill="#191919" text-anchor="end">Cases that the test used</text>
+<line x1="448.7" y1="250.0" x2="555.9" y2="250.0" stroke="#257de0" stroke-width="2"/>
+<circle cx="502.8" cy="250.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Cases that the test used: alpha 0.66 (0.55 to 0.77); the same value on 97 of 124</title></circle>
+<text x="796.0" y="254.0" font-size="12" fill="#191919" text-anchor="end">0.66 (0.55 to 0.77)</text>
+<text x="260.0" y="278.0" font-size="12" fill="#191919" text-anchor="end">How the result was measured</text>
+<line x1="431.6" y1="274.0" x2="534.0" y2="274.0" stroke="#257de0" stroke-width="2"/>
+<circle cx="482.8" cy="274.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>How the result was measured: alpha 0.62 (0.51 to 0.72); the same value on 118 of 146</title></circle>
+<text x="796.0" y="278.0" font-size="12" fill="#191919" text-anchor="end">0.62 (0.51 to 0.72)</text>
+<text x="24.0" y="308.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Core facts, 108 held-out records</text>
+<text x="260.0" y="340.0" font-size="12" fill="#191919" text-anchor="end">In, out or thin</text>
+<line x1="616.9" y1="336.0" x2="670.0" y2="336.0" stroke="#257de0" stroke-width="2"/>
+<circle cx="648.5" cy="336.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>In, out or thin: alpha 0.96 (0.89 to 1.00); the same value on 106 of 108</title></circle>
+<text x="796.0" y="340.0" font-size="12" fill="#191919" text-anchor="end">0.96 (0.89 to 1.00)</text>
+<text x="260.0" y="364.0" font-size="12" fill="#191919" text-anchor="end">Counts on the census date</text>
+<line x1="604.2" y1="360.0" x2="670.0" y2="360.0" stroke="#257de0" stroke-width="2"/>
+<circle cx="641.7" cy="360.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Counts on the census date: alpha 0.94 (0.87 to 1.00); the same value on 105 of 108</title></circle>
+<text x="796.0" y="364.0" font-size="12" fill="#191919" text-anchor="end">0.94 (0.87 to 1.00)</text>
+<text x="260.0" y="388.0" font-size="12" fill="#191919" text-anchor="end">Technique family</text>
+<line x1="625.6" y1="384.0" x2="670.0" y2="384.0" stroke="#257de0" stroke-width="2"/>
+<circle cx="650.5" cy="384.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Technique family: alpha 0.96 (0.91 to 1.00); the same value on 105 of 108</title></circle>
+<text x="796.0" y="388.0" font-size="12" fill="#191919" text-anchor="end">0.96 (0.91 to 1.00)</text>
+<text x="260.0" y="412.0" font-size="12" fill="#191919" text-anchor="end">Used in a known party's case</text>
+<line x1="569.1" y1="408.0" x2="652.0" y2="408.0" stroke="#257de0" stroke-width="2"/>
+<circle cx="615.4" cy="408.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Used in a known party's case: alpha 0.89 (0.79 to 0.96); the same value on 102 of 108</title></circle>
+<text x="796.0" y="412.0" font-size="12" fill="#191919" text-anchor="end">0.89 (0.79 to 0.96)</text>
+<text x="260.0" y="436.0" font-size="12" fill="#191919" text-anchor="end">Used by or released to the public</text>
+<line x1="578.8" y1="432.0" x2="660.2" y2="432.0" stroke="#257de0" stroke-width="2"/>
+<circle cx="622.7" cy="432.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Used by or released to the public: alpha 0.90 (0.81 to 0.98); the same value on 103 of 108</title></circle>
+<text x="796.0" y="436.0" font-size="12" fill="#191919" text-anchor="end">0.90 (0.81 to 0.98)</text>
+<text x="260.0" y="460.0" font-size="12" fill="#191919" text-anchor="end">Used by staff</text>
+<line x1="622.7" y1="456.0" x2="670.0" y2="456.0" stroke="#257de0" stroke-width="2"/>
+<circle cx="655.9" cy="456.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Used by staff: alpha 0.97 (0.90 to 1.00); the same value on 107 of 108</title></circle>
+<text x="796.0" y="460.0" font-size="12" fill="#191919" text-anchor="end">0.97 (0.90 to 1.00)</text>
+<text x="260.0" y="484.0" font-size="12" fill="#191919" text-anchor="end">The body's own set-up</text>
+<line x1="508.1" y1="480.0" x2="622.7" y2="480.0" stroke="#257de0" stroke-width="2"/>
+<circle cx="567.6" cy="480.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>The body's own set-up: alpha 0.79 (0.67 to 0.90); the same value on 99 of 108</title></circle>
+<text x="796.0" y="484.0" font-size="12" fill="#191919" text-anchor="end">0.79 (0.67 to 0.90)</text>
+<text x="260.0" y="508.0" font-size="12" fill="#191919" text-anchor="end">AI inside another product</text>
+<line x1="409.2" y1="504.0" x2="670.0" y2="504.0" stroke="#257de0" stroke-width="2"/>
+<circle cx="557.4" cy="504.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>AI inside another product: alpha 0.77 (0.47 to 1.00); the same value on 82 of 85</title></circle>
+<text x="796.0" y="508.0" font-size="12" fill="#191919" text-anchor="end">0.77 (0.47 to 1.00)</text>
+<text x="280.0" y="538.0" font-size="11" fill="#666666" text-anchor="middle">0.2</text>
+<text x="377.5" y="538.0" font-size="11" fill="#666666" text-anchor="middle">0.4</text>
+<text x="475.0" y="538.0" font-size="11" fill="#666666" text-anchor="middle">0.6</text>
+<text x="572.5" y="538.0" font-size="11" fill="#666666" text-anchor="middle">0.8</text>
+<text x="670.0" y="538.0" font-size="11" fill="#666666" text-anchor="middle">1.0</text>
+<text x="24.0" y="572.0" font-size="11" fill="#666666" text-anchor="start">Anthropic Claude and Google Gemini 4 Neon. Krippendorff's alpha, 95% bootstrap interval. Not human validation.</text>
+</svg>

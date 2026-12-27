@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 570" width="820" height="570" role="img" aria-label="What five registers ask about a tool" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="17" fill="#191919" text-anchor="start" font-weight="600">What five registers ask about a tool</text>
+<rect x="24.0" y="59.0" width="10" height="10" rx="2" fill="#257de0"/>
+<text x="39.0" y="68.0" font-size="12" fill="#666666" text-anchor="start">A field asks for it</text>
+<rect x="180.7" y="59.0" width="10" height="10" rx="2" fill="#9dc8f7"/>
+<text x="195.7" y="68.0" font-size="12" fill="#666666" text-anchor="start">Asked beside something else</text>
+<rect x="387.8" y="59.0" width="10" height="10" rx="2" fill="#e7e7e7"/>
+<text x="402.8" y="68.0" font-size="12" fill="#666666" text-anchor="start">Not asked</text>
+<text x="497.0" y="96.0" font-size="11" fill="#666666" text-anchor="middle">UK ATRS</text>
+<text x="563.0" y="96.0" font-size="11" fill="#666666" text-anchor="middle">US federal</text>
+<text x="629.0" y="96.0" font-size="11" fill="#666666" text-anchor="middle">Dutch</text>
+<text x="695.0" y="96.0" font-size="11" fill="#666666" text-anchor="middle">Eurocities</text>
+<text x="761.0" y="96.0" font-size="11" fill="#666666" text-anchor="middle">EU cases</text>
+<text x="24.0" y="120.0" font-size="12" fill="#666666" text-anchor="start" font-weight="600">Asked by all five</text>
+<text x="24.0" y="142.0" font-size="12" fill="#191919" text-anchor="start">Name</text>
+<rect x="470.0" y="128.0" width="54.0" height="18.0" fill="#257de0"><title>UK ATRS, Name: asked</title></rect>
+<rect x="536.0" y="128.0" width="54.0" height="18.0" fill="#257de0"><title>US federal, Name: asked</title></rect>
+<rect x="602.0" y="128.0" width="54.0" height="18.0" fill="#257de0"><title>Dutch, Name: asked</title></rect>
+<rect x="668.0" y="128.0" width="54.0" height="18.0" fill="#257de0"><title>Eurocities, Name: asked</title></rect>
+<rect x="734.0" y="128.0" width="54.0" height="18.0" fill="#257de0"><title>EU cases, Name: asked</title></rect>
+<text x="24.0" y="166.0" font-size="12" fill="#191919" text-anchor="start">Responsible body</text>
+<rect x="470.0" y="152.0" width="54.0" height="18.0" fill="#257de0"><title>UK ATRS, Responsible body: asked</title></rect>
+<rect x="536.0" y="152.0" width="54.0" height="18.0" fill="#257de0"><title>US federal, Responsible body: asked</title></rect>
+<rect x="602.0" y="152.0" width="54.0" height="18.0" fill="#257de0"><title>Dutch, Responsible body: asked</title></rect>
+<rect x="668.0" y="152.0" width="54.0" height="18.0" fill="#257de0"><title>Eurocities, Responsible body: asked</title></rect>
+<rect x="734.0" y="152.0" width="54.0" height="18.0" fill="#257de0"><title>EU cases, Responsible body: asked</title></rect>
+<text x="24.0" y="190.0" font-size="12" fill="#191919" text-anchor="start">Purpose, problem or kind of application</text>
+<rect x="470.0" y="176.0" width="54.0" height="18.0" fill="#9dc8f7"><title>UK ATRS, Purpose, problem or kind of application: asked beside something else</title></rect>
+<rect x="536.0" y="176.0" width="54.0" height="18.0" fill="#257de0"><title>US federal, Purpose, problem or kind of application: asked</title></rect>
+<rect x="602.0" y="176.0" width="54.0" height="18.0" fill="#257de0"><title>Dutch, Purpose, problem or kind of application: asked</title></rect>
+<rect x="668.0" y="176.0" width="54.0" height="18.0" fill="#257de0"><title>Eurocities, Purpose, problem or kind of application: asked</title></rect>
+<rect x="734.0" y="176.0" width="54.0" height="18.0" fill="#257de0"><title>EU cases, Purpose, problem or kind of application: asked</title></rect>
+<text x="24.0" y="214.0" font-size="12" fill="#191919" text-anchor="start">Expected benefit</text>
+<rect x="470.0" y="200.0" width="54.0" height="18.0" fill="#257de0"><title>UK ATRS, Expected benefit: asked</title></rect>
+<rect x="536.0" y="200.0" width="54.0" height="18.0" fill="#257de0"><title>US federal, Expected benefit: asked</title></rect>
+<rect x="602.0" y="200.0" width="54.0" height="18.0" fill="#9dc8f7"><title>Dutch, Expected benefit: asked beside something else</title></rect>
+<rect x="668.0" y="200.0" width="54.0" height="18.0" fill="#9dc8f7"><title>Eurocities, Expected benefit: asked beside something else</title></rect>
+<rect x="734.0" y="200.0" width="54.0" height="18.0" fill="#257de0"><title>EU cases, Expected benefit: asked</title></rect>
+<text x="24.0" y="238.0" font-size="12" fill="#191919" text-anchor="start">Stage</text>
+<rect x="470.0" y="224.0" width="54.0" height="18.0" fill="#257de0"><title>UK ATRS, Stage: asked</title></rect>
+<rect x="536.0" y="224.0" width="54.0" height="18.0" fill="#257de0"><title>US federal, Stage: asked</title></rect>
+<rect x="602.0" y="224.0" width="54.0" height="18.0" fill="#257de0"><title>Dutch, Stage: asked</title></rect>
+<rect x="668.0" y="224.0" width="54.0" height="18.0" fill="#257de0"><title>Eurocities, Stage: asked</title></rect>
+<rect x="734.0" y="224.0" width="54.0" height="18.0" fill="#257de0"><title>EU cases, Stage: asked</title></rect>
+<text x="24.0" y="264.0" font-size="12" fill="#666666" text-anchor="start" font-weight="600">Evidence</text>
+<text x="24.0" y="286.0" font-size="12" fill="#191919" text-anchor="start">Technical performance</text>
+<rect x="470.0" y="272.0" width="54.0" height="18.0" fill="#257de0"><title>UK ATRS, Technical performance: asked</title></rect>
+<rect x="536.0" y="272.0" width="54.0" height="18.0" fill="#e7e7e7"><title>US federal, Technical performance: not asked</title></rect>
+<rect x="602.0" y="272.0" width="54.0" height="18.0" fill="#e7e7e7"><title>Dutch, Technical performance: not asked</title></rect>
+<rect x="668.0" y="272.0" width="54.0" height="18.0" fill="#257de0"><title>Eurocities, Technical performance: asked</title></rect>
+<rect x="734.0" y="272.0" width="54.0" height="18.0" fill="#e7e7e7"><title>EU cases, Technical performance: not asked</title></rect>
+<text x="24.0" y="310.0" font-size="12" fill="#191919" text-anchor="start">Whether the tool was tested</text>
+<rect x="470.0" y="296.0" width="54.0" height="18.0" fill="#9dc8f7"><title>UK ATRS, Whether the tool was tested: asked beside something else</title></rect>
+<rect x="536.0" y="296.0" width="54.0" height="18.0" fill="#257de0"><title>US federal, Whether the tool was tested: asked</title></rect>
+<rect x="602.0" y="296.0" width="54.0" height="18.0" fill="#e7e7e7"><title>Dutch, Whether the tool was tested: not asked</title></rect>
+<rect x="668.0" y="296.0" width="54.0" height="18.0" fill="#e7e7e7"><title>Eurocities, Whether the tool was tested: not asked</title></rect>
+<rect x="734.0" y="296.0" width="54.0" height="18.0" fill="#e7e7e7"><title>EU cases, Whether the tool was tested: not asked</title></rect>
+<text x="24.0" y="334.0" font-size="12" fill="#191919" text-anchor="start">Whether someone independent reviewed it</text>
+<rect x="470.0" y="320.0" width="54.0" height="18.0" fill="#e7e7e7"><title>UK ATRS, Whether someone independent reviewed it: not asked</title></rect>
+<rect x="536.0" y="320.0" width="54.0" height="18.0" fill="#257de0"><title>US federal, Whether someone independent reviewed it: asked</title></rect>
+<rect x="602.0" y="320.0" width="54.0" height="18.0" fill="#e7e7e7"><title>Dutch, Whether someone independent reviewed it: not asked</title></rect>
+<rect x="668.0" y="320.0" width="54.0" height="18.0" fill="#e7e7e7"><title>Eurocities, Whether someone independent reviewed it: not asked</title></rect>
+<rect x="734.0" y="320.0" width="54.0" height="18.0" fill="#e7e7e7"><title>EU cases, Whether someone independent reviewed it: not asked</title></rect>
+<text x="24.0" y="358.0" font-size="12" fill="#191919" text-anchor="start">Monitoring in use</text>
+<rect x="470.0" y="344.0" width="54.0" height="18.0" fill="#e7e7e7"><title>UK ATRS, Monitoring in use: not asked</title></rect>
+<rect x="536.0" y="344.0" width="54.0" height="18.0" fill="#257de0"><title>US federal, Monitoring in use: asked</title></rect>
+<rect x="602.0" y="344.0" width="54.0" height="18.0" fill="#e7e7e7"><title>Dutch, Monitoring in use: not asked</title></rect>
+<rect x="668.0" y="344.0" width="54.0" height="18.0" fill="#257de0"><title>Eurocities, Monitoring in use: asked</title></rect>
+<rect x="734.0" y="344.0" width="54.0" height="18.0" fill="#e7e7e7"><title>EU cases, Monitoring in use: not asked</title></rect>
+<text x="24.0" y="384.0" font-size="12" fill="#666666" text-anchor="start" font-weight="600">Asked by none</text>
+<text x="24.0" y="406.0" font-size="12" fill="#191919" text-anchor="start">A measured effect of the tool in use, its size, or a comparison</text>
+<text x="24.0" y="420.0" font-size="12" fill="#191919" text-anchor="start">with another way of doing the task</text>
+<rect x="470.0" y="392.0" width="54.0" height="18.0" fill="#e7e7e7"><title>UK ATRS, A measured effect of the tool in use, its size, or a comparison with another way of doing the task: not asked</title></rect>
+<rect x="536.0" y="392.0" width="54.0" height="18.0" fill="#e7e7e7"><title>US federal, A measured effect of the tool in use, its size, or a comparison with another way of doing the task: not asked</title></rect>
+<rect x="602.0" y="392.0" width="54.0" height="18.0" fill="#e7e7e7"><title>Dutch, A measured effect of the tool in use, its size, or a comparison with another way of doing the task: not asked</title></rect>
+<rect x="668.0" y="392.0" width="54.0" height="18.0" fill="#e7e7e7"><title>Eurocities, A measured effect of the tool in use, its size, or a comparison with another way of doing the task: not asked</title></rect>
+<rect x="734.0" y="392.0" width="54.0" height="18.0" fill="#e7e7e7"><title>EU cases, A measured effect of the tool in use, its size, or a comparison with another way of doing the task: not asked</title></rect>
+<text x="24.0" y="444.0" font-size="12" fill="#191919" text-anchor="start">Who evaluated its effect, by what design, or where the evaluation</text>
+<text x="24.0" y="458.0" font-size="12" fill="#191919" text-anchor="start">can be read</text>
+<rect x="470.0" y="430.0" width="54.0" height="18.0" fill="#e7e7e7"><title>UK ATRS, Who evaluated its effect, by what design, or where the evaluation can be read: not asked</title></rect>
+<rect x="536.0" y="430.0" width="54.0" height="18.0" fill="#e7e7e7"><title>US federal, Who evaluated its effect, by what design, or where the evaluation can be read: not asked</title></rect>
+<rect x="602.0" y="430.0" width="54.0" height="18.0" fill="#e7e7e7"><title>Dutch, Who evaluated its effect, by what design, or where the evaluation can be read: not asked</title></rect>
+<rect x="668.0" y="430.0" width="54.0" height="18.0" fill="#e7e7e7"><title>Eurocities, Who evaluated its effect, by what design, or where the evaluation can be read: not asked</title></rect>
+<rect x="734.0" y="430.0" width="54.0" height="18.0" fill="#e7e7e7"><title>EU cases, Who evaluated its effect, by what design, or where the evaluation can be read: not asked</title></rect>
+<text x="24.0" y="482.0" font-size="12" fill="#191919" text-anchor="start">What the tool cost to buy, build or run</text>
+<rect x="470.0" y="468.0" width="54.0" height="18.0" fill="#e7e7e7"><title>UK ATRS, What the tool cost to buy, build or run: not asked</title></rect>
+<rect x="536.0" y="468.0" width="54.0" height="18.0" fill="#e7e7e7"><title>US federal, What the tool cost to buy, build or run: not asked</title></rect>
+<rect x="602.0" y="468.0" width="54.0" height="18.0" fill="#e7e7e7"><title>Dutch, What the tool cost to buy, build or run: not asked</title></rect>
+<rect x="668.0" y="468.0" width="54.0" height="18.0" fill="#e7e7e7"><title>Eurocities, What the tool cost to buy, build or run: not asked</title></rect>
+<rect x="734.0" y="468.0" width="54.0" height="18.0" fill="#e7e7e7"><title>EU cases, What the tool cost to buy, build or run: not asked</title></rect>
+<text x="24.0" y="506.0" font-size="12" fill="#191919" text-anchor="start">Whether the entry is a general assistant, or AI inside an ordinary</text>
+<text x="24.0" y="520.0" font-size="12" fill="#191919" text-anchor="start">product</text>
+<rect x="470.0" y="492.0" width="54.0" height="18.0" fill="#e7e7e7"><title>UK ATRS, Whether the entry is a general assistant, or AI inside an ordinary product: not asked</title></rect>
+<rect x="536.0" y="492.0" width="54.0" height="18.0" fill="#e7e7e7"><title>US federal, Whether the entry is a general assistant, or AI inside an ordinary product: not asked</title></rect>
+<rect x="602.0" y="492.0" width="54.0" height="18.0" fill="#e7e7e7"><title>Dutch, Whether the entry is a general assistant, or AI inside an ordinary product: not asked</title></rect>
+<rect x="668.0" y="492.0" width="54.0" height="18.0" fill="#e7e7e7"><title>Eurocities, Whether the entry is a general assistant, or AI inside an ordinary product: not asked</title></rect>
+<rect x="734.0" y="492.0" width="54.0" height="18.0" fill="#e7e7e7"><title>EU cases, Whether the entry is a general assistant, or AI inside an ordinary product: not asked</title></rect>
+<text x="24.0" y="552.0" font-size="11" fill="#666666" text-anchor="start">456 fields of nine published versions of five registers; the current version of each is shown. Forms only, not what bodies write in them.</text>
+</svg>

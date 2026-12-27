@@ -1,0 +1,2 @@
+# Keep every file byte for byte as released, so that the SHA-256 digests hold on any system.
+* -text

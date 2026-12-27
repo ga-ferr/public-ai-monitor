@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this release, please cite it as below, with its version."
+type: dataset
+title: "The Public AI Monitor (v0.1-alpha): Methodology and Exploratory Audit of the UK Algorithmic Transparency Recording Standard"
+authors:
+  - family-names: "Ferretti"
+    given-names: "Gabriele"
+version: "v0.1-alpha"
+date-released: "2026-12-28"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/ga-ferr/public-ai-monitor"
+url: "https://ga-ferr.github.io/public-ai-monitor/"
+abstract: >-
+  The Public AI Monitor is an independent research project on the use of AI in
+  UK public services and the public evidence that each tool works. This
+  pre-release sets out its method and applies it to the 162 records published
+  under the UK Algorithmic Transparency Recording Standard as of 13 December
+  2026. It contains nine data tables, a Working Paper, six charts and a
+  standalone verification script. All coded figures are exploratory: they rest
+  on automated coding, human validation is pending, and no public body has yet
+  had its right of reply. Data, charts, website and Working Paper are licensed
+  under CC BY 4.0, and code under the MIT License.
+keywords:
+  - "artificial intelligence"
+  - "public sector"
+  - "algorithmic transparency"
+  - "Algorithmic Transparency Recording Standard"
+  - "evidence grading"
+  - "evaluation"
+  - "United Kingdom"
+  - "open data"

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interactive 162-Record UK ATRS Explorer — Public AI Monitor (v0.1-alpha)</title>
+  <meta name="description" content="Search, filter, and inspect all 162 UK ATRS records archived on 13 December 2026 with reconciled owners, AI classifications, Evidence Scale v2 grades, and verbatim quotes.">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <div class="status-banner" role="region" aria-label="Release status notice">
+    <div class="status-banner__inner">
+      <div>
+        <span class="status-banner__tag">v0.1-alpha Pre-Release Consultation Draft</span>
+        Published UK ATRS Text Only (Snapshot 13 December 2026), <strong>Pre-Right-of-Reply</strong> ·
+        <strong>Exploratory:</strong> automated coding pending human validation.
+      </div>
+      <div>
+        <a href="https://github.com/ga-ferr/public-ai-monitor/discussions" target="_blank" rel="noopener">Submit consultation feedback &nearr;</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__top">
+          <span class="brand__name">Public AI Monitor</span>
+          <span class="brand__ver">v0.1-alpha</span>
+        </span>
+        <span class="brand__sub">UK Public-Sector AI Inventory &amp; Evidence Audit</span>
+      </a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" data-site-nav aria-label="Primary navigation">
+        <a href="index.html">Findings</a>
+        <a href="explorer.html" class="active" aria-current="page">ATRS Explorer (162)</a>
+        <a href="methodology.html">Methodology &amp; Paper</a>
+        <a href="data.html">Open Data &amp; Roadmap</a>
+        <a class="nav-ext" href="https://github.com/ga-ferr/public-ai-monitor" target="_blank" rel="noopener">GitHub &nearr;</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <div class="section__head" style="margin-bottom:14px;">
+        <h2>Interactive 162-Record UK ATRS Explorer</h2>
+        <p class="section__sub">Click any row to inspect reconciled owner, core facts, evidence grade, blind model codings, verbatim quotes, and line numbers.</p>
+      </div>
+
+      <div class="callout callout--warn">
+        <strong>Pre-Release Disclosure Notice (Published ATRS Text Only):</strong> Tool-level evidence grades and AI classifications shown below are <strong>exploratory</strong> (automated coding pending human validation) and reflect strictly published GOV.UK ATRS text archived on <strong>13 December 2026</strong> (<code>source_basis: published_atrs_2026-12-13</code>) prior to formal right of reply (<code>review_status: pre_right_of_reply</code>). Grades evaluate disclosed public evidence for a tool, never the owning public body.
+      </div>
+
+      <div class="presets" role="group" aria-label="Quick analytical views">
+        <button type="button" class="preset-btn" data-preset="all">All 162 records</button>
+        <button type="button" class="preset-btn" data-preset="in">Qualifying AI (111)</button>
+        <button type="button" class="preset-btn" data-preset="t1">Active on 13 Dec 2026 (86)</button>
+        <button type="button" class="preset-btn" data-preset="genai">Generative AI (56)</button>
+        <button type="button" class="preset-btn" data-preset="eval">Evaluations reported (11)</button>
+        <button type="button" class="preset-btn" data-preset="party_in">Case-handling AI: party=yes (58)</button>
+        <button type="button" class="preset-btn" data-preset="c4">No completed test: C4 (26)</button>
+        <button type="button" class="preset-btn" data-preset="thin">Thin records (4)</button>
+        <button type="button" class="preset-btn" data-preset="tp_in">Third-party AI (68)</button>
+      </div>
+
+      <div class="filter-panel">
+        <div class="filter-search-row">
+          <input id="f-search" type="search" placeholder="Search tool title, owning body, supplier, record ID, or verbatim quote text..." aria-label="Search ATRS records">
+          <button type="button" class="btn btn--secondary btn--sm" id="btn-reset">Reset filters</button>
+          <button type="button" class="btn btn--primary btn--sm" id="btn-export">Export filtered CSV</button>
+        </div>
+        <div class="filter-grid">
+          <div class="filter-field">
+            <label for="f-owner">Reconciled Owner</label>
+            <select id="f-owner"><option value="">Loading owners...</option></select>
+          </div>
+          <div class="filter-field">
+            <label for="f-stratum">PAIM Body Stratum</label>
+            <select id="f-stratum">
+              <option value="">All strata (162)</option>
+              <option value="core_executive">Core executive (101)</option>
+              <option value="exec_ndpb_clean">Executive NDPB / ALB (23)</option>
+              <option value="principal_council">Principal council (12)</option>
+              <option value="out_of_scope">Out of Edition 1 scope (16)</option>
+              <option value="not_on_register">Not on register (10)</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label for="f-result">AI Definition Status</label>
+            <select id="f-result">
+              <option value="">All statuses</option>
+              <option value="in">In — Qualifying AI (111)</option>
+              <option value="out">Out — Non-AI / Supplied (47)</option>
+              <option value="thin">Thin record — B-E0 (4)</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label for="f-t1">Active on Census Date (13 Dec)</label>
+            <select id="f-t1">
+              <option value="">All (counted &amp; uncounted)</option>
+              <option value="yes">Counted active on 13 Dec (86)</option>
+              <option value="no">Not counted on 13 Dec (76)</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label for="f-family">Technique Family</label>
+            <select id="f-family">
+              <option value="">All families</option>
+              <option value="generative_ai">Generative AI (56)</option>
+              <option value="other_ml">Other machine learning (51)</option>
+              <option value="predictive_statistics">Predictive statistics (8)</option>
+              <option value="rules_or_other">Rules or other (43)</option>
+              <option value="not_stated">Technique not stated (4)</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label for="f-class">Evidence Class (Rule C)</label>
+            <select id="f-class">
+              <option value="">All classes</option>
+              <option value="C1">C1 Comparative, report named (1)</option>
+              <option value="C2a">C2a Comparative, no report (9)</option>
+              <option value="C2b">C2b User feedback alone (1)</option>
+              <option value="C3a">C3a Quantified live tech test (7)</option>
+              <option value="C3b">C3b Prepared / described test (118)</option>
+              <option value="C4">C4 No completed test (26)</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label for="f-supplier">Third-Party Involvement</label>
+            <select id="f-supplier">
+              <option value="">All readings</option>
+              <option value="third party">Third party (98)</option>
+              <option value="in house">In house (62)</option>
+              <option value="conflicting">Conflicting (2)</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label for="f-coding">Core-Facts Coding Provenance</label>
+            <select id="f-coding">
+              <option value="">All (108 dual + 54 single)</option>
+              <option value="dual_coded_settled">Dual-coded, settled (108)</option>
+              <option value="single_coded">Single-coded (54)</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label for="f-use" title="party covers individuals, households, organisations, premises, and places">Operational Use Flag</label>
+            <select id="f-use">
+              <option value="">Any operational use</option>
+              <option value="party">party: known party's case (87)</option>
+              <option value="public">public: public-facing (70)</option>
+              <option value="internal">internal: used by staff (133)</option>
+              <option value="aggregate">aggregate: totals only (11)</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label for="f-eval">Evaluation Filter</label>
+            <select id="f-eval">
+              <option value="">All records</option>
+              <option value="yes">Any evaluation: C1–C2b (11)</option>
+              <option value="named">Evaluation naming study (5)</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label for="f-owner-check">Metadata–Owner Check</label>
+            <select id="f-owner-check">
+              <option value="">All match statuses</option>
+              <option value="match">Same organisation (72)</option>
+              <option value="related_org">Related parent/child (51)</option>
+              <option value="related_via_successor">Related via successor (13)</option>
+              <option value="outside_govuk_match">Matched outside GOV.UK (13)</option>
+              <option value="differs">Different organisation (8)</option>
+              <option value="near_match">Spelling variant (3)</option>
+              <option value="outside_govuk_unverified">Outside GOV.UK unverified (2)</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="summary-strip" aria-live="polite">
+        <div class="summary-strip__stats" id="summary-stats">Loading 162 records...</div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th><button type="button" class="sort-btn" data-sort="title">Tool Title &#8597;</button></th>
+              <th><button type="button" class="sort-btn" data-sort="owner">Reconciled Owner &#8597;</button></th>
+              <th><button type="button" class="sort-btn" data-sort="family">AI Status &amp; Family &#8597;</button></th>
+              <th><button type="button" class="sort-btn" data-sort="class">Evidence Grade &#8597;</button></th>
+              <th><button type="button" class="sort-btn" data-sort="supplier">Suppliers &#8597;</button></th>
+              <th><button type="button" class="sort-btn" data-sort="coding">Core Coding &#8597;</button></th>
+              <th class="num">Detail</th>
+            </tr>
+          </thead>
+          <tbody id="explorer-tbody">
+            <tr><td colspan="7" style="padding:24px;text-align:center;color:#5d6a7a;">Loading frozen ATRS dataset...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="drawer-backdrop" id="drawer-backdrop"></div>
+    <aside class="drawer" id="detail-drawer" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="drawer-title">
+      <div class="drawer__header">
+        <div class="drawer__topbar">
+          <div class="drawer__nav">
+            <button type="button" class="btn btn--secondary btn--sm" id="drawer-prev" title="Previous record (Left arrow)">&larr; Prev</button>
+            <button type="button" class="btn btn--secondary btn--sm" id="drawer-next" title="Next record (Right arrow)">Next &rarr;</button>
+            <button type="button" class="btn btn--secondary btn--sm" id="drawer-copy-link">Copy link</button>
+          </div>
+          <button type="button" class="btn btn--primary btn--sm" id="drawer-close">Close &times;</button>
+        </div>
+        <h3 class="drawer__title" id="drawer-title">Record Detail</h3>
+        <div id="drawer-sub" style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;"></div>
+      </div>
+      <div class="drawer__body" id="drawer-body"></div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div>
+        <h4>Public AI Monitor (v0.1-alpha)</h4>
+        <p style="margin:0 0 8px;">An independent research project led by <strong>Gabriele Ferretti</strong> at the London School of Economics and Political Science (MPA in Data Science for Public Policy). Independent of UK government departments and not formally endorsed by the LSE Data Science Institute or any public authority.</p>
+        <p style="margin:0;color:#9eb0c7;font-size:12px;">Frozen snapshot release (<code>source_basis: published_atrs_2026-12-13</code> · <code>review_status: pre_right_of_reply</code>). PAIM publishes frozen, dated, versioned snapshots with SHA-256 manifests — never rolling updates.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Findings &amp; Charts</a></li>
+          <li><a href="explorer.html">Interactive 162-Record Explorer</a></li>
+          <li><a href="methodology.html">Methodology &amp; Working Paper</a></li>
+          <li><a href="data.html">Open Data, SHA-256 &amp; Roadmap</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Repository &amp; Consultation</h4>
+        <ul>
+          <li><a href="https://github.com/ga-ferr/public-ai-monitor" target="_blank" rel="noopener">GitHub: ga-ferr/public-ai-monitor</a></li>
+          <li><a href="https://github.com/ga-ferr/public-ai-monitor/discussions" target="_blank" rel="noopener">Consultation Discussions</a></li>
+          <li><a href="https://github.com/ga-ferr/public-ai-monitor/issues" target="_blank" rel="noopener">Corrections &amp; Issues</a></li>
+          <li><a href="assets/paper/PAIM-v0.1-alpha-Working-Paper.pdf">Working Paper PDF (18 pp.)</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+  <script src="assets/explorer.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 478" width="820" height="478" role="img" aria-label="Owner in the ATRS metadata, against the owner in the record" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="17" fill="#191919" text-anchor="start" font-weight="600">Owner in the ATRS metadata, against the owner in the record</text>
+<text x="24.0" y="78.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Organisation in the metadata, against field 1.1 of the record (162 records)</text>
+<text x="260.0" y="112.0" font-size="12" fill="#191919" text-anchor="end">Same organisation</text>
+<path d="M270.0 99.0h486.0q4.0 0 4.0 4.0v10.0q0 4.0 -4.0 4.0h-486.0z" fill="#257de0"><title>Same organisation: 72 records</title></path>
+<text x="767.0" y="112.0" font-size="12" fill="#191919" text-anchor="start">72</text>
+<text x="260.0" y="138.0" font-size="12" fill="#191919" text-anchor="end">Related organisation (parent or child)</text>
+<path d="M270.0 125.0h343.1q4.0 0 4.0 4.0v10.0q0 4.0 -4.0 4.0h-343.1z" fill="#257de0"><title>Related organisation (parent or child): 51 records</title></path>
+<text x="624.1" y="138.0" font-size="12" fill="#191919" text-anchor="start">51</text>
+<text x="260.0" y="164.0" font-size="12" fill="#191919" text-anchor="end">Same, outside GOV.UK's list</text>
+<path d="M270.0 151.0h84.5q4.0 0 4.0 4.0v10.0q0 4.0 -4.0 4.0h-84.5z" fill="#257de0"><title>Same, outside GOV.UK's list: 13 records</title></path>
+<text x="365.5" y="164.0" font-size="12" fill="#191919" text-anchor="start">13</text>
+<text x="260.0" y="190.0" font-size="12" fill="#191919" text-anchor="end">Related through a successor body</text>
+<path d="M270.0 177.0h84.5q4.0 0 4.0 4.0v10.0q0 4.0 -4.0 4.0h-84.5z" fill="#257de0"><title>Related through a successor body: 13 records</title></path>
+<text x="365.5" y="190.0" font-size="12" fill="#191919" text-anchor="start">13</text>
+<text x="260.0" y="216.0" font-size="12" fill="#191919" text-anchor="end">Another organisation</text>
+<path d="M270.0 203.0h50.4q4.0 0 4.0 4.0v10.0q0 4.0 -4.0 4.0h-50.4z" fill="#257de0"><title>Another organisation: 8 records</title></path>
+<text x="331.4" y="216.0" font-size="12" fill="#191919" text-anchor="start">8</text>
+<text x="260.0" y="242.0" font-size="12" fill="#191919" text-anchor="end">Same, spelt differently</text>
+<path d="M270.0 229.0h16.4q4.0 0 4.0 4.0v10.0q0 4.0 -4.0 4.0h-16.4z" fill="#257de0"><title>Same, spelt differently: 3 records</title></path>
+<text x="297.4" y="242.0" font-size="12" fill="#191919" text-anchor="start">3</text>
+<text x="260.0" y="268.0" font-size="12" fill="#191919" text-anchor="end">Outside GOV.UK's list, not verified</text>
+<path d="M270.0 255.0h9.6q4.0 0 4.0 4.0v10.0q0 4.0 -4.0 4.0h-9.6z" fill="#257de0"><title>Outside GOV.UK's list, not verified: 2 records</title></path>
+<text x="290.6" y="268.0" font-size="12" fill="#191919" text-anchor="start">2</text>
+<line x1="270.0" y1="92.0" x2="270.0" y2="278.0" stroke="#c2c2c2" stroke-width="1.0"/>
+<text x="24.0" y="308.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Template used: 363 expected fields are absent, in 50 records</text>
+<text x="260.0" y="342.0" font-size="12" fill="#191919" text-anchor="end">Version 1.1</text>
+<path d="M270.0 329.0h34.5q4.0 0 4.0 4.0v10.0q0 4.0 -4.0 4.0h-34.5z" fill="#257de0"><title>Version 1.1: 7 records</title></path>
+<text x="315.5" y="342.0" font-size="12" fill="#191919" text-anchor="start">7</text>
+<text x="260.0" y="368.0" font-size="12" fill="#191919" text-anchor="end">Version 2.1</text>
+<path d="M270.0 355.0h18.0q4.0 0 4.0 4.0v10.0q0 4.0 -4.0 4.0h-18.0z" fill="#257de0"><title>Version 2.1: 4 records</title></path>
+<text x="299.0" y="368.0" font-size="12" fill="#191919" text-anchor="start">4</text>
+<text x="260.0" y="394.0" font-size="12" fill="#191919" text-anchor="end">Version 3.0</text>
+<path d="M270.0 381.0h486.0q4.0 0 4.0 4.0v10.0q0 4.0 -4.0 4.0h-486.0z" fill="#257de0"><title>Version 3.0: 89 records</title></path>
+<text x="767.0" y="394.0" font-size="12" fill="#191919" text-anchor="start">89</text>
+<text x="260.0" y="420.0" font-size="12" fill="#191919" text-anchor="end">Version 4.0</text>
+<path d="M270.0 407.0h337.3q4.0 0 4.0 4.0v10.0q0 4.0 -4.0 4.0h-337.3z" fill="#257de0"><title>Version 4.0: 62 records</title></path>
+<text x="618.3" y="420.0" font-size="12" fill="#191919" text-anchor="start">62</text>
+<line x1="270.0" y1="322.0" x2="270.0" y2="430.0" stroke="#c2c2c2" stroke-width="1.0"/>
+<text x="24.0" y="460.0" font-size="11" fill="#666666" text-anchor="start">UK ATRS, snapshot of 13 December 2026. Read by script. A difference does not say which side is right.</text>
+</svg>

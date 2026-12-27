@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open Data, Reproducibility &amp; Roadmap — Public AI Monitor (v0.1-alpha)</title>
+  <meta name="description" content="Download all nine frozen v0.1-alpha CSV tables, SHA-256 checksums, numbers.json, explorer-records.json, standalone verifier instructions, citation, and versioned release roadmap.">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <div class="status-banner" role="region" aria-label="Release status notice">
+    <div class="status-banner__inner">
+      <div>
+        <span class="status-banner__tag">v0.1-alpha Pre-Release Consultation Draft</span>
+        Published UK ATRS Text Only (Snapshot 13 December 2026), <strong>Pre-Right-of-Reply</strong> ·
+        <strong>Exploratory:</strong> automated coding pending human validation.
+      </div>
+      <div>
+        <a href="https://github.com/ga-ferr/public-ai-monitor/discussions" target="_blank" rel="noopener">Submit consultation feedback &nearr;</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__top">
+          <span class="brand__name">Public AI Monitor</span>
+          <span class="brand__ver">v0.1-alpha</span>
+        </span>
+        <span class="brand__sub">UK Public-Sector AI Inventory &amp; Evidence Audit</span>
+      </a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" data-site-nav aria-label="Primary navigation">
+        <a href="index.html">Findings</a>
+        <a href="explorer.html">ATRS Explorer (162)</a>
+        <a href="methodology.html">Methodology &amp; Paper</a>
+        <a href="data.html" class="active" aria-current="page">Open Data &amp; Roadmap</a>
+        <a class="nav-ext" href="https://github.com/ga-ferr/public-ai-monitor" target="_blank" rel="noopener">GitHub &nearr;</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <div class="section__head">
+        <h2>Open Data, Standalone Verification &amp; Release Roadmap</h2>
+        <p class="section__sub">Frozen <code>v0.1-alpha</code> snapshot (13 December 2026) · SHA-256 verified · Zero paywalled PDFs.</p>
+      </div>
+
+      <section class="section">
+        <div class="card">
+          <h3>Frozen Data Package (9 CSV Tables + JSON + SHA-256 Manifest)</h3>
+          <p style="margin-top:0;">Every figure on this site and in the 18-page Working Paper derives deterministically from the nine flat tables below and <a href="data/numbers.json"><code>numbers.json</code></a>. You can also download the full <a href="data/explorer-records.json"><code>explorer-records.json</code></a> (162 records with verbatim quotes) and the cryptographic manifest <a href="data/SHA256SUMS.txt"><code>SHA256SUMS.txt</code></a>.</p>
+          <div class="table-wrap" style="box-shadow:none;">
+            <table class="data-table">
+              <thead>
+                <tr><th>File</th><th class="num">Rows</th><th>Unit</th><th>Contents &amp; Provenance</th><th>SHA-256</th></tr>
+              </thead>
+              <tbody>
+          <tr>
+            <td><a href="data/bodies.csv"><code>bodies.csv</code></a></td>
+            <td class="num">1,241</td>
+            <td>UK public body</td>
+            <td>Deterministic rebuild from official UK, devolved, and council lists (1,241 audited; 697 in scope; statutory FOI columns excluded in v0.1-alpha)</td>
+            <td><code title="da5feee9117976e6f02f781c97e3965559b8bf973a9d46a026bbc670f0b7b1bd">da5feee9117976&hellip;</code></td>
+          </tr>
+          <tr>
+            <td><a href="data/atrs_owner_crosswalk.csv"><code>atrs_owner_crosswalk.csv</code></a></td>
+            <td class="num">162</td>
+            <td>ATRS record</td>
+            <td>Deterministic GOV.UK metadata vs. field 1.1 owner reconciliation and PAIM body-register join</td>
+            <td><code title="0373532495cd04cf3358dc2ffe43dab944216a77cd25d031bde56fae7a23f2d4">0373532495cd04&hellip;</code></td>
+          </tr>
+          <tr>
+            <td><a href="data/atrs_core_facts_162.csv"><code>atrs_core_facts_162.csv</code></a></td>
+            <td class="num">162</td>
+            <td>ATRS record (164 tools)</td>
+            <td>Exploratory AI inclusion, census-date count, technique family, operational uses, and coding provenance (108 dual / 54 single); pre_right_of_reply</td>
+            <td><code title="640ba287e10537d620a651f675a0f0d0e4ee912bc893328f89dc34d084b23d6b">640ba287e10537&hellip;</code></td>
+          </tr>
+          <tr>
+            <td><a href="data/atrs_evidence_items.csv"><code>atrs_evidence_items.csv</code></a></td>
+            <td class="num">180</td>
+            <td>Study &times; outcome item</td>
+            <td>Exploratory canonical evidence items with verbatim quotes, line numbers, design, outcome, direction, and Maryland SMS; pre_right_of_reply</td>
+            <td><code title="1a3f3044fe88b45568ee9841f0dc62ed99a29c55c798e6bc2f6a54cce5dbd96f">1a3f3044fe88b4&hellip;</code></td>
+          </tr>
+          <tr>
+            <td><a href="data/atrs_evidence_grades.csv"><code>atrs_evidence_grades.csv</code></a></td>
+            <td class="num">162</td>
+            <td>ATRS record</td>
+            <td>Deterministic Rule C class &amp; Rule A SMS level computed from evidence items, plus blind codings from both model families; pre_right_of_reply</td>
+            <td><code title="11ac9416c9b269c7b81256fa683541b4657cb2932979c810a7a1f3aa16ec75bf">11ac9416c9b269&hellip;</code></td>
+          </tr>
+          <tr>
+            <td><a href="data/atrs_suppliers_162.csv"><code>atrs_suppliers_162.csv</code></a></td>
+            <td class="num">162</td>
+            <td>ATRS record</td>
+            <td>Deterministic third-party involvement, named suppliers, and procurement routes with verbatim quotes and line numbers</td>
+            <td><code title="bed792461ee71cef2b9ca88d38e748298c6f01da65bf6db3d543d3710bb97f86">bed792461ee71c&hellip;</code></td>
+          </tr>
+          <tr>
+            <td><a href="data/inter_family_agreement.csv"><code>inter_family_agreement.csv</code></a></td>
+            <td class="num">94</td>
+            <td>Coding &times; field</td>
+            <td>Nominal Krippendorff's &alpha;, 95% bootstrap intervals, and Gwet's AC1 across held-out 126 evidence and 108 core-facts records (never pooled)</td>
+            <td><code title="a181b1bf2951a4795af305c0412135e6cf2ecec3ad803a9983ddfed901930e8f">a181b1bf2951a4&hellip;</code></td>
+          </tr>
+          <tr>
+            <td><a href="data/schema_comparison_summary.csv"><code>schema_comparison_summary.csv</code></a></td>
+            <td class="num">58</td>
+            <td>Schema topic</td>
+            <td>Deterministic 456-field audit across 9 published versions of 5 international public-sector AI registers</td>
+            <td><code title="17c35f69f3fb3a5ea5bf64904da5ec2dabd7f2043bf080c5b2423221dac6b11c">17c35f69f3fb3a&hellip;</code></td>
+          </tr>
+          <tr>
+            <td><a href="data/bibliography.csv"><code>bibliography.csv</code></a></td>
+            <td class="num">164</td>
+            <td>Cited work</td>
+            <td>Verified literature metadata &amp; persistent identifiers only (164 works, 103 with DOIs; zero PDFs)</td>
+            <td><code title="b7cc517276464bd8cc31401e33180839264f4dcf5e887a9e8f92cedc0e0580f1">b7cc517276464b&hellip;</code></td>
+          </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="section two-col">
+        <div class="card">
+          <h3>Standalone Verification (Python Standard Library Only)</h3>
+          <p style="margin-top:0;">Clone the clean public repository and run <code>verify_release.py</code> to independently recompute all SHA-256 hashes, 162-record joins, mandatory <code>pre_right_of_reply</code> status checks, Rule A &amp; Rule C evidence grades, Krippendorff's &alpha; / Gwet's AC1, and every headline count in <code>numbers.json</code>:</p>
+          <pre id="verify-cmd"><code>git clone https://github.com/ga-ferr/public-ai-monitor.git
+cd public-ai-monitor
+python3 -I -X utf8 production/pipeline/release_v01_alpha/verify_release.py</code></pre>
+          <button type="button" class="btn btn--secondary btn--sm" data-copy-target="verify-cmd">Copy command</button>
+          <a class="btn btn--primary btn--sm" href="https://github.com/ga-ferr/public-ai-monitor" target="_blank" rel="noopener" style="margin-left:6px;">View Public Repository &nearr;</a>
+        </div>
+
+        <div class="card">
+          <h3>Citation &amp; Archival Deposit</h3>
+          <p style="margin-top:0;">Cite this pre-release snapshot explicitly by version (<code>v0.1-alpha</code>) and census date (13 December 2026). A Zenodo archival DOI will be minted from the tagged <code>v0.1-alpha</code> GitHub Release; full machine-readable metadata is provided in <code>CITATION.cff</code>.</p>
+          <pre id="bibtex-box"><code>@techreport{ferretti2026paim,
+  author      = {Ferretti, Gabriele},
+  title       = {The Public AI Monitor (v0.1-alpha): Methodology and Exploratory Audit of the UK Algorithmic Transparency Recording Standard},
+  institution = {Public AI Monitor (Independent research project led at the London School of Economics and Political Science)},
+  year        = {2026},
+  month       = {December},
+  version     = {v0.1-alpha},
+  note        = {Pre-Release Consultation Draft — Published UK ATRS Text Only (Snapshot 13 December 2026), Pre-Right-of-Reply. Exploratory: automated coding pending human validation.},
+  url         = {https://github.com/ga-ferr/public-ai-monitor}
+}</code></pre>
+          <button type="button" class="btn btn--secondary btn--sm" data-copy-target="bibtex-box">Copy BibTeX</button>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section__head">
+          <h2>Versioned Release Roadmap (Frozen Snapshots, Never Rolling Updates)</h2>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr><th>Release</th><th>Institutional Scope</th><th>Sources &amp; Discovery</th><th>Validation &amp; Governance</th></tr>
+            </thead>
+            <tbody>
+              <tr style="background:#f4f7fb;">
+                <td><strong><code>v0.1-alpha</code></strong><br><span class="pill pill--orange">Current consultation draft</span></td>
+                <td>162 published UK ATRS records reconciled against the 697-body frame (119 core executive baseline)</td>
+                <td>Archived GOV.UK ATRS snapshot (13 December 2026), 5 international register schemas, 24-record non-ATRS thin-record pilot</td>
+                <td>Deterministic verifier (<code>verify_release.py</code>); blind cross-family coding (<strong>exploratory</strong>); <strong>pre-right-of-reply</strong></td>
+              </tr>
+              <tr>
+                <td><strong>Snapshot <code>0.1</code></strong><br><span class="pill pill--blue">Core Executive Edition</span></td>
+                <td>All <strong>119</strong> UK core executive bodies across all four nations + every published ATRS record</td>
+                <td>Uniform open-source discovery + <strong>structured FOI wave</strong> + external evaluation search + European register comparison + 1–2 documentary case studies</td>
+                <td>Formal <strong>right of reply</strong> for every named body; OSF pre-registered validation protocol; frozen release with Zenodo DOI</td>
+              </tr>
+              <tr>
+                <td><strong>Snapshot <code>1.0</code></strong><br><span class="pill pill--teal">Full Edition 1</span></td>
+                <td>All <strong>697</strong> in-scope UK public bodies (119 core executive + 196 executive NDPBs + 382 principal councils)</td>
+                <td>Full four-nation discovery + council FOI wave (census or probability sample) + remaining documentary case studies</td>
+                <td><strong>Dual blind human validation sample</strong> (95–590 tools) + design-based error correction lifting the <em>exploratory</em> label field by field</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section__head">
+          <h2>Open Consultation Questions (Before Snapshot 0.1)</h2>
+        </div>
+        <div class="card">
+          <p style="margin-top:0;">Officials (UK GDS ATRS team, Evaluation Task Force, Cabinet Office), OECD indicator researchers, and academic peers are invited to comment on five open methodological choices via GitHub Discussions or Issues on <code>ga-ferr/public-ai-monitor</code>:</p>
+          <ol>
+            <li><strong>OECD/EU definition narrowing:</strong> Retain PAIM's learning-from-data + case-scoring regression rule (<code>B-I1</code>) as primary headline while reporting an explicit secondary total adding back rules engines (<code>B-E1</code>) affecting known parties (<code>party = yes</code>)?</li>
+            <li><strong>Right-of-reply workflow:</strong> What notice window, submission format, and public corrections log best balance institutional fairness with independent transparency in Snapshot <code>0.1</code>?</li>
+            <li><strong>Evidence Scale v2 boundaries:</strong> Should <code>C3a</code> remain restricted to quantified output accuracy tested against a reference in live service (<code>E3</code>), and how should validated user-experience surveys be treated inside Level 2+ quasi-experimental evaluations?</li>
+            <li><strong>Validation gating (Option V3):</strong> Should PAIM adopt conservative distinction-level gating (&alpha; &ge; 0.800, conservative lower limit &ge; 0.667, minimum 20 units per category, rare categories shown as quote-backed lists) ahead of human validation?</li>
+            <li><strong>Minimum viable evaluation fields for official registers:</strong> Which compact structured fields (completed comparative evaluation indicator, comparator type, study link, pilot expiry date, total lifecycle cost) offer the highest accountability value without undue reporting burden?</li>
+          </ol>
+          <div style="margin-top:14px;display:flex;flex-wrap:wrap;gap:10px;">
+            <a class="btn btn--primary" href="https://github.com/ga-ferr/public-ai-monitor/discussions" target="_blank" rel="noopener">Join Consultation Discussions &nearr;</a>
+            <a class="btn btn--secondary" href="https://github.com/ga-ferr/public-ai-monitor/issues" target="_blank" rel="noopener">Report a Data Correction / Issue &nearr;</a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div>
+        <h4>Public AI Monitor (v0.1-alpha)</h4>
+        <p style="margin:0 0 8px;">An independent research project led by <strong>Gabriele Ferretti</strong> at the London School of Economics and Political Science (MPA in Data Science for Public Policy). Independent of UK government departments and not formally endorsed by the LSE Data Science Institute or any public authority.</p>
+        <p style="margin:0;color:#9eb0c7;font-size:12px;">Frozen snapshot release (<code>source_basis: published_atrs_2026-12-13</code> · <code>review_status: pre_right_of_reply</code>). PAIM publishes frozen, dated, versioned snapshots with SHA-256 manifests — never rolling updates.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Findings &amp; Charts</a></li>
+          <li><a href="explorer.html">Interactive 162-Record Explorer</a></li>
+          <li><a href="methodology.html">Methodology &amp; Working Paper</a></li>
+          <li><a href="data.html">Open Data, SHA-256 &amp; Roadmap</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Repository &amp; Consultation</h4>
+        <ul>
+          <li><a href="https://github.com/ga-ferr/public-ai-monitor" target="_blank" rel="noopener">GitHub: ga-ferr/public-ai-monitor</a></li>
+          <li><a href="https://github.com/ga-ferr/public-ai-monitor/discussions" target="_blank" rel="noopener">Consultation Discussions</a></li>
+          <li><a href="https://github.com/ga-ferr/public-ai-monitor/issues" target="_blank" rel="noopener">Corrections &amp; Issues</a></li>
+          <li><a href="assets/paper/PAIM-v0.1-alpha-Working-Paper.pdf">Working Paper PDF (18 pp.)</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+
+</body>
+</html>

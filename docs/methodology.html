@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Methodology &amp; Working Paper — Public AI Monitor (v0.1-alpha)</title>
+  <meta name="description" content="Methodology, OECD/EU AI definition cross-check, Evidence Scale v2, COPE AI coding disclosure, validation protocol, and downloadable 18-page Working Paper PDF.">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <div class="status-banner" role="region" aria-label="Release status notice">
+    <div class="status-banner__inner">
+      <div>
+        <span class="status-banner__tag">v0.1-alpha Pre-Release Consultation Draft</span>
+        Published UK ATRS Text Only (Snapshot 13 December 2026), <strong>Pre-Right-of-Reply</strong> ·
+        <strong>Exploratory:</strong> automated coding pending human validation.
+      </div>
+      <div>
+        <a href="https://github.com/ga-ferr/public-ai-monitor/discussions" target="_blank" rel="noopener">Submit consultation feedback &nearr;</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__top">
+          <span class="brand__name">Public AI Monitor</span>
+          <span class="brand__ver">v0.1-alpha</span>
+        </span>
+        <span class="brand__sub">UK Public-Sector AI Inventory &amp; Evidence Audit</span>
+      </a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" data-site-nav aria-label="Primary navigation">
+        <a href="index.html">Findings</a>
+        <a href="explorer.html">ATRS Explorer (162)</a>
+        <a href="methodology.html" class="active" aria-current="page">Methodology &amp; Paper</a>
+        <a href="data.html">Open Data &amp; Roadmap</a>
+        <a class="nav-ext" href="https://github.com/ga-ferr/public-ai-monitor" target="_blank" rel="noopener">GitHub &nearr;</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container container--narrow">
+      <section class="hero" style="margin-bottom:24px;">
+        <p class="hero__kicker">Methodology &amp; Working Paper · v0.1-alpha</p>
+        <h1>The Public AI Monitor (v0.1-alpha): Methodology and Exploratory Audit of the UK ATRS</h1>
+        <p class="hero__lead">Complete 18-page consultation working paper by <strong>Gabriele Ferretti</strong> documenting PAIM's four-nation UK body frame, OECD/EU AI definition audit, 456-field register schema comparison, Evidence Scale v2, AI-assisted coding and validation protocol, and exploratory baseline findings across all 162 UK ATRS records.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="assets/paper/PAIM-v0.1-alpha-Working-Paper.pdf">Download Working Paper (PDF, 18 pp.)</a>
+          <a class="btn btn--secondary" href="assets/paper/working-paper.md">Read Markdown Source (.md)</a>
+          <a class="btn btn--secondary" href="data.html">Open Data &amp; Verifier</a>
+        </div>
+        <div class="hero__meta">
+          <span><strong>Affiliation:</strong> Independent research project led at LSE (MPA in Data Science for Public Policy)</span>
+          <span><strong>Status:</strong> Exploratory · Pre-Right-of-Reply · Snapshot 13 December 2026</span>
+        </div>
+      </section>
+
+      <section class="section" id="body-frame">
+        <div class="section__head">
+          <h2>1. Four-Nation Body Frame (1,241 Audited &rarr; 697 in Scope)</h2>
+        </div>
+        <div class="card">
+          <p style="margin-top:0;">Official directories across England, Scotland, Wales, and Northern Ireland classify comparable bodies inconsistently (for example, Northern Ireland lists policing, fire services, and further-education colleges as NDPBs while England and Wales do not). PAIM rebuilds <code>bodies.csv</code> deterministically from SHA-256 archived statutory lists, excluding <strong>468</strong> bodies at listing and <strong>76</strong> bodies under one identical functional filter across all four nations (21 health service/regulator, 17 commercial/infrastructure, 12 police/fire, 9 education, 8 legislative/audit/ombudsman/advisory, 6 courts/tribunals, 2 ministerial offices counted with Cabinet Office, 1 predecessor).</p>
+          <div class="table-wrap" style="box-shadow:none;">
+            <table class="data-table">
+              <thead>
+                <tr><th>Nested Stratum</th><th>Introduced</th><th class="num">UK</th><th class="num">England</th><th class="num">Scotland</th><th class="num">Wales</th><th class="num">N. Ireland</th><th class="num">Total</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><code>core_executive</code> (Departments, agencies, devolved govs)</td><td>Snapshot 0.1</td><td class="num">73</td><td class="num">0</td><td class="num">21</td><td class="num">6</td><td class="num">19</td><td class="num"><strong>119</strong></td></tr>
+                <tr><td><code>exec_ndpb_clean</code> (Executive NDPBs / ALBs passing filter)</td><td>Snapshot 1.0</td><td class="num">97</td><td class="num">0</td><td class="num">40</td><td class="num">14</td><td class="num">45</td><td class="num"><strong>196</strong></td></tr>
+                <tr><td><code>principal_council</code> (Principal councils)</td><td>Snapshot 1.0</td><td class="num">0</td><td class="num">317</td><td class="num">32</td><td class="num">22</td><td class="num">11</td><td class="num"><strong>382</strong></td></tr>
+                <tr style="background:#f4f7fb;"><td><strong>Snapshot 1.0 cumulative total in scope</strong></td><td></td><td class="num"><strong>170</strong></td><td class="num"><strong>317</strong></td><td class="num"><strong>93</strong></td><td class="num"><strong>42</strong></td><td class="num"><strong>75</strong></td><td class="num"><strong>697</strong></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="definition">
+        <div class="section__head">
+          <h2>2. Operationalising the OECD &amp; EU AI Definitions</h2>
+        </div>
+        <div class="card">
+          <p style="margin-top:0;">Starting from Regulation (EU) 2024/1689 Article 3(1) and the OECD Recommendation on AI (OECD/LEGAL/0449), PAIM narrows its count to one of the two routes to inference: <strong>systems that learn from data how to produce their outputs</strong>, plus supervised predictive statistical models scoring individual cases (<code>B-I1</code>). A clause-by-clause audit against the OECD (2024) Explanatory Memorandum confirmed its explicit permission to tailor scope in practice (p. 9) while documenting exact tensions where OECD counts knowledge-based rules engines (<code>B-E1</code>) and manually built decision trees or optimisation (<code>B-E3</code>). Because PAIM records <code>technique_family</code> and four operational use flags across all 162 records, analysts can reconstruct broader OECD/EU counts directly from <code>atrs_core_facts_162.csv</code>.</p>
+          <ul style="margin-bottom:0;">
+            <li><strong>Census-date rule (<code>T1</code>, 13 December 2026):</strong> Counts tools in pilot, beta, or production on the census date; expired-term pilots without live evidence are marked <code>stage_unverified</code> and held outside the active count (yielding <strong>86–87</strong> active tools).</li>
+            <li><strong>Embedded commercial AI:</strong> Following US Advancing American AI Act &sect;7223 and UK NAO (2024), AI options inside ordinary commercial products used as supplied without local set-up are excluded (3 ATRS records).</li>
+            <li><strong>Precision on <code>party</code>:</strong> Records whether a tool is used in handling the case of an identified party known to the body — covering <strong>individuals, households, organisations, premises, and places</strong> (not strictly individuals alone).</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="schemas">
+        <div class="section__head">
+          <h2>3. International Register Schema Audit (456 Fields, 5 Registers)</h2>
+        </div>
+        <div class="card">
+          <p style="margin-top:0;">PAIM extracted all <strong>456</strong> fields across <strong>9</strong> published schema versions of five international public-sector registers from SHA-256 archived specifications. No current register asks for a measured real-world effect, comparator, evaluation design/link, total cost, or embedded/general-assistant status, and <strong>7 of 16</strong> definition facts are asked outright by none.</p>
+          <div class="chart-card__viz" style="margin-top:12px;">
+            <img src="assets/charts/5-schema-gap.svg" alt="Comparison of five international public-sector AI register schemas">
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="evidence-scale">
+        <div class="section__head">
+          <h2>4. Evidence Scale v2 (Item-Level Facts &rarr; Deterministic Rules C &amp; A)</h2>
+        </div>
+        <div class="card">
+          <p style="margin-top:0;">Coders extract canonical study&times;outcome rows (<code>atrs_evidence_items.csv</code>, <strong>180</strong> items) under six evidentiary rules (<code>E1</code>–<code>E6</code>). Deterministic code (<code>adopted_scale.py</code>) computes two orthogonal statements:</p>
+          <ul>
+            <li><strong>Rule C (Evidence Class):</strong> <code>C1</code> Comparative evaluation with report named/linked (1); <code>C2a</code> Comparative evaluation, no report named (9); <code>C2b</code> User feedback alone (1); <code>C3a</code> Quantified live technical performance (7); <code>C3b</code> Prepared-case or described test (118); <code>C4</code> No completed test reported (26).</li>
+            <li><strong>Rule A (Maryland Scientific Methods Scale):</strong> Scores comparative non-self-reported evaluations from Level 1 (unadjusted before–after/comparison) to Level 5 (RCT). <strong>Level 3 is the minimum threshold for causal inference</strong>; all 10 comparative ATRS evaluations sit at Level 1 (<strong>0 above Level 1</strong>).</li>
+            <li><strong>Mandatory display rules:</strong> Never show an evaluation count without the study-named sub-count (<strong>11 evaluations, 5 naming the study</strong>) and direction of effect, so an evaluation showing harm never carries an unqualified top badge.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="validation">
+        <div class="section__head">
+          <h2>5. COPE AI Methods Disclosure, Cross-Family Reliability &amp; Validation Protocol</h2>
+        </div>
+        <div class="callout">
+          <strong>Clinical AI Methods Disclosure:</strong> First-pass text coding was performed using <strong>Anthropic Claude (Opus 5.6)</strong> on 26–27 December 2026. Independent blind second coding was performed using <strong>Google Gemini 4 Neon</strong> (evidence on 26 December 2026 across all 162 records; core facts on 27 December 2026 across 108 held-out records). Hidden control texts scored <strong>174/174</strong> stated and <strong>11/12</strong> made-up records for both families on evidence, and <strong>120/120</strong> stated and <strong>12/12</strong> made-up records for Google Gemini 4 Neon on core facts. Disagreements (60/204 evidence items; 38 core-fact values across 31 tools) were settled on 27 December 2026 against primary archived records by <strong>the same automated model family as the first-pass coding</strong>. Core-facts provenance is always reported split between <strong>108 dual-coded settled</strong> records and <strong>54 single-coded</strong> records (36 from an earlier blind worked test). Agreement between two model families is not human validation; all coded figures remain <strong>exploratory</strong> pending human validation.
+        </div>
+
+        <div class="card">
+          <h3>Held-Out Inter-Family Agreement (Never Pooled with Design Records)</h3>
+          <p>Nominal Krippendorff's &alpha; (2,000-draw record bootstrap 95% CI) and Gwet's AC1 between Anthropic Claude (Opus 5.6) and Google Gemini 4 Neon. Raw component counts (&alpha; = 0.51) failed reliability and are withheld from reporting.</p>
+          <div class="chart-card__viz" style="margin:12px 0 16px;">
+            <img src="assets/charts/6-agreement.svg" alt="Inter-family agreement Krippendorff's alpha and 95% bootstrap intervals">
+          </div>
+          <h3>Draft Validation Protocol &amp; Non-ATRS Pilot</h3>
+          <p>Ahead of Snapshot <code>0.1</code>, PAIM's draft validation protocol recommends conservative distinction-level gating (<strong>Option V3</strong>: &alpha; &ge; 0.800, conservative lower limit &ge; 0.667, minimum 20 units per category, rare categories shown as quote-verified lists). Lifting the <em>exploratory</em> label requires dual blind human coding of <strong>95–130</strong> tools (common binary fields at true &alpha; = 0.90; 220–305 at 0.85) or <strong>240–360</strong> stratified tools (5–10% rare categories; 390–590 at 0.85), plus an <strong>80-tool</strong> evidence-recall audit.</p>
+          <p style="margin-bottom:0;">A calibration pilot of <strong>24</strong> non-ATRS records (<strong>12</strong> procurement notices + <strong>12</strong> council papers, coded twice within one model family as a development diagnostic) left <strong>15–19</strong> records thin (<strong>0</strong> procurement notices qualifying as AI), demonstrating why structured FOI requests are essential for Snapshot <code>0.1</code>.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div>
+        <h4>Public AI Monitor (v0.1-alpha)</h4>
+        <p style="margin:0 0 8px;">An independent research project led by <strong>Gabriele Ferretti</strong> at the London School of Economics and Political Science (MPA in Data Science for Public Policy). Independent of UK government departments and not formally endorsed by the LSE Data Science Institute or any public authority.</p>
+        <p style="margin:0;color:#9eb0c7;font-size:12px;">Frozen snapshot release (<code>source_basis: published_atrs_2026-12-13</code> · <code>review_status: pre_right_of_reply</code>). PAIM publishes frozen, dated, versioned snapshots with SHA-256 manifests — never rolling updates.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Findings &amp; Charts</a></li>
+          <li><a href="explorer.html">Interactive 162-Record Explorer</a></li>
+          <li><a href="methodology.html">Methodology &amp; Working Paper</a></li>
+          <li><a href="data.html">Open Data, SHA-256 &amp; Roadmap</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Repository &amp; Consultation</h4>
+        <ul>
+          <li><a href="https://github.com/ga-ferr/public-ai-monitor" target="_blank" rel="noopener">GitHub: ga-ferr/public-ai-monitor</a></li>
+          <li><a href="https://github.com/ga-ferr/public-ai-monitor/discussions" target="_blank" rel="noopener">Consultation Discussions</a></li>
+          <li><a href="https://github.com/ga-ferr/public-ai-monitor/issues" target="_blank" rel="noopener">Corrections &amp; Issues</a></li>
+          <li><a href="assets/paper/PAIM-v0.1-alpha-Working-Paper.pdf">Working Paper PDF (18 pp.)</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+
+</body>
+</html>

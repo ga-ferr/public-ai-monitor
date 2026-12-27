@@ -1,0 +1,163 @@
+record_id,sample_no,class,class_label,level,evaluations,study_named,direction_of_effect,items,highest_independence,testers,agreement_set,class_google_gemini_4_neon,class_anthropic_claude,review_status,source_basis
+ai-writing-assistant-social-care,37,C4,No completed test of the tool reported,,0,,,0,,,held_out_126,C4,C4,pre_right_of_reply,published_atrs_2026-12-13
+barnet-council-ami-chatbot,13,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+bduk-intervention-area-design-algorithms,38,C4,No completed test of the tool reported,,0,,,0,,,held_out_126,C4,C3b,pre_right_of_reply,published_atrs_2026-12-13
+bduk-project-gigabit-voucher-eligibility-engine,20,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+bristol-city-council-not-in-education-employment-or-training-model,30,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+cabinet-office-assist,39,C2b,Evaluation from user feedback alone,,1,yes,efficiency: favourable,3,internal,internal; not_stated,held_out_126,C2b,C2b,pre_right_of_reply,published_atrs_2026-12-13
+cabinet-office-automated-digital-document-review,40,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,apart_36,C3b,C2a,pre_right_of_reply,published_atrs_2026-12-13
+cabinet-office-civil-service-verbal-and-numerical-tests,17,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+cafcass-genesys-chatbot,41,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,apart_36,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+camden-council-rentsense,29,C3a,Quantified technical performance in live use,,0,,,1,vendor,vendor,held_out_126,C3a,C3a,pre_right_of_reply,published_atrs_2026-12-13
+care-quality-commission-fees-calculator-application,42,C4,No completed test of the tool reported,,0,,,0,,,held_out_126,C4,C4,pre_right_of_reply,published_atrs_2026-12-13
+care-quality-commission-relativity-active-learning,43,C4,No completed test of the tool reported,,0,,,0,,,held_out_126,C4,C4,pre_right_of_reply,published_atrs_2026-12-13
+care-quality-commission-risk-categorisation,44,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+career-choices-dewis-gyrfa-ltd-ccdg-cari-16-18-triage-chatbot,45,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+dbt-ai-chatbot,24,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+dbt-business-growth-service-ai-summariser,46,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+dbt-business-intelligence-bi-subject-tagger,47,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+dbt-expenses-fraud-detector,48,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+dbt-find-exporters,49,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+dbt-redbox,50,C3b,"Test on prepared cases, or described test",,0,,,2,internal,internal; not_stated,apart_36,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+dcms-structured-information-from-text-sift,7,C4,No completed test of the tool reported,,0,,,0,,,held_out_126,C4,C4,pre_right_of_reply,published_atrs_2026-12-13
+defra-ask-the-toolkit,51,C3b,"Test on prepared cases, or described test",,0,,,2,internal,internal; not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+defra-local-authority-waste-collection-cost-groupings,36,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+department-for-health-and-social-care-and-nhs-digital-qcovid-algorithm,22,C4,No completed test of the tool reported,,0,,,0,,,held_out_126,C4,C4,pre_right_of_reply,published_atrs_2026-12-13
+desnz-find-ways-to-save-energy-in-your-home,52,C3b,"Test on prepared cases, or described test",,0,,,2,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+desnz-green-deal-reduction-calculator,53,C4,No completed test of the tool reported,,0,,,0,,,held_out_126,C4,C4,pre_right_of_reply,published_atrs_2026-12-13
+desnz-heat-pump-suitability-tool,1,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+desnz-home-energy-advice,54,C3b,"Test on prepared cases, or described test",,0,,,3,internal,internal; not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+desnz-warm-home-discount-eligibility-energy-cost-modelling,55,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,apart_36,C3b,C2a,pre_right_of_reply,published_atrs_2026-12-13
+desnz-warm-homes-local-grant,56,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+dfe-apprenticeship-withdrawal-rate-ai,27,C3b,"Test on prepared cases, or described test",,0,,,1,vendor,vendor,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+dfe-attendance-reports-using-similar-schools,57,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+dfe-correspondence-drafter,58,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,held_out_126,C2a,C2a,pre_right_of_reply,published_atrs_2026-12-13
+dfe-student-loans-forecast-modelling-pipeline,10,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+dfe-virtual-assistant-for-education-providers-and-learners-davina,59,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+dft-ai-consultation-analysis-tool-cat,60,C3a,Quantified technical performance in live use,,0,,,1,internal,internal,apart_36,C3a,C3a,pre_right_of_reply,published_atrs_2026-12-13
+disclosure-and-barring-service-barring-referral-ai-summary-tool,61,C2a,"Comparative evaluation, no report named",1,1,yes,efficiency: favourable; user_experience: not_reported,3,internal,internal,apart_36,C2a,C2a,pre_right_of_reply,published_atrs_2026-12-13
+dorset-council-formulate-for-adult-social-care,21,C3b,"Test on prepared cases, or described test",,0,,,2,vendor,vendor; not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+dsit-ask-ops-chatbot,62,C4,No completed test of the tool reported,,0,,,0,,,held_out_126,C4,C4,pre_right_of_reply,published_atrs_2026-12-13
+dsit-consult,63,C2a,"Comparative evaluation, no report named",1,1,yes,efficiency: favourable,2,internal,internal,apart_36,C2a,C2a,pre_right_of_reply,published_atrs_2026-12-13
+dsit-gov-dot-uk-chat,64,C2a,"Comparative evaluation, no report named",1,2,yes,efficiency: mixed; user_experience: mixed,3,internal,internal,apart_36,C2a,C2a,pre_right_of_reply,published_atrs_2026-12-13
+dsit-gov-dot-uk-one-login-liveness-and-likeness-checks,65,C3b,"Test on prepared cases, or described test",,0,,,2,independent,independent; not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+dsit-gov-dot-uk-site-search,66,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,apart_36,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+dsit-parlex,67,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,apart_36,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+dsit-redbox,68,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,apart_36,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+dsit-succession-select,69,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,held_out_126,C2a,C2a,pre_right_of_reply,published_atrs_2026-12-13
+dvla-contact-centre-chatbot-service,70,C4,No completed test of the tool reported,,0,,,0,,,apart_36,C4,C3b,pre_right_of_reply,published_atrs_2026-12-13
+dvla-contact-centre-natural-language-ivr,71,C2a,"Comparative evaluation, no report named",1,2,no,efficiency: favourable; user_experience: favourable,3,internal,internal; not_stated,apart_36,C2a,C2a,pre_right_of_reply,published_atrs_2026-12-13
+dvla-drivers-medical-casework-system,72,C3b,"Test on prepared cases, or described test",,0,,,2,internal,internal; not_stated,apart_36,C3b,C2a,pre_right_of_reply,published_atrs_2026-12-13
+dvsa-mot-risk-rating,73,C4,No completed test of the tool reported,,0,,,0,,,held_out_126,C4,C4,pre_right_of_reply,published_atrs_2026-12-13
+dwp-child-maintenance-service-cms-predictive-analytics-compliance,74,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+dwp-cmg-return-letters-processing,75,C4,No completed test of the tool reported,,0,,,0,,,held_out_126,C4,C4,pre_right_of_reply,published_atrs_2026-12-13
+dwp-conversational-platform,76,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,apart_36,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+dwp-dwp-ask,11,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+dwp-employment-and-support-allowance-online-medical-matching,77,C3a,Quantified technical performance in live use,,0,,,1,not_stated,not_stated,apart_36,C3a,C2a,pre_right_of_reply,published_atrs_2026-12-13
+dwp-universal-credit-advances-model,78,C1,Comparative evaluation with a report named or linked,1,1,yes,service: unfavourable,2,internal,internal,held_out_126,C1,C1,pre_right_of_reply,published_atrs_2026-12-13
+dwp-urgent-journal-messages,79,C3a,Quantified technical performance in live use,,0,,,1,not_stated,not_stated,held_out_126,C3a,C3a,pre_right_of_reply,published_atrs_2026-12-13
+dwp-work-hub,80,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+ealing-council-adult-social-care-annual-financial-expenditure-forecast,8,C3a,Quantified technical performance in live use,,0,,,1,not_stated,not_stated,held_out_126,C3a,C3a,pre_right_of_reply,published_atrs_2026-12-13
+electronic-prescription-service-assist-me,81,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+environment-agency-hello-lamp-post,34,C2a,"Comparative evaluation, no report named",1,1,no,service: favourable,1,not_stated,not_stated,apart_36,C2a,C2a,pre_right_of_reply,published_atrs_2026-12-13
+environment-agency-regulatory-guidance-assistant,82,C4,No completed test of the tool reported,,0,,,0,,,apart_36,C4,C4,pre_right_of_reply,published_atrs_2026-12-13
+ev-chargepoint-grant-photos-fraud-tool,83,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,apart_36,C2a,C2a,pre_right_of_reply,published_atrs_2026-12-13
+fcdo-consular-digital-triage-written-enquiries-llm,84,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+fcdo-correspondence-triage,33,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,apart_36,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+food-standards-agency-food-hygiene-rating-scheme-ai,28,C3b,"Test on prepared cases, or described test",,0,,,1,vendor,vendor,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+gov-dot-uk-data-labs-cabinet-office-related-links,85,C4,No completed test of the tool reported,,0,,,0,,,apart_36,C4,C2a,pre_right_of_reply,published_atrs_2026-12-13
+greater-cambridge-partnership-smart-pedestrian-crossing-trial,16,C4,No completed test of the tool reported,,0,,,0,,,apart_36,C4,C4,pre_right_of_reply,published_atrs_2026-12-13
+greater-london-authority-london-building-stock-model-2,86,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+hampshire-and-thames-valley-police-darat,87,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+health-research-authority-proportionate-review-toolkit,4,C2a,"Comparative evaluation, no report named",1,1,no,service: favourable,2,internal,internal; not_stated,apart_36,C2a,C2a,pre_right_of_reply,published_atrs_2026-12-13
+hm-courts-and-tribunals-service-benchnotes,88,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+hmpps-assisted-intelligence-sanitisation,89,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+hmpps-key-work-quality-assurance-automation,90,C3b,"Test on prepared cases, or described test",,0,,,2,internal,internal,held_out_126,C3b,C2b,pre_right_of_reply,published_atrs_2026-12-13
+hmpps-risk-of-reoffending-tools,91,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+hmpps-violence-in-prisons-estimator,92,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,apart_36,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+hmrc-ask-hmrc-online,93,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,held_out_126,C3a,C3a,pre_right_of_reply,published_atrs_2026-12-13
+hmrc-ask-security,94,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+hmrc-business-propensity-to-pay,95,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+hmrc-logo-detection-and-classification-toolkit-ldk,96,C2a,"Comparative evaluation, no report named",1,1,no,efficiency: favourable,3,internal,internal; not_stated,apart_36,C2a,C2a,pre_right_of_reply,published_atrs_2026-12-13
+hmrc-vat-assist,19,C4,No completed test of the tool reported,,0,,,0,,,held_out_126,C4,C3b,pre_right_of_reply,published_atrs_2026-12-13
+hmrc-vat-return-analysis-tool,97,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+hmt-correspondence-triage-automation-tool,98,C3b,"Test on prepared cases, or described test",,0,,,2,internal,internal; not_stated,apart_36,C2a,C2a,pre_right_of_reply,published_atrs_2026-12-13
+hmt-hermes-hmts-excerpt-retrieval-messaging-system,99,C3b,"Test on prepared cases, or described test",,0,,,2,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+hmt-modelling-policy-engine,100,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+home-office-complexity-application-routing-solution-visits,101,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+ico-chatbot,102,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,apart_36,C3b,C2a,pre_right_of_reply,published_atrs_2026-12-13
+ico-ice-360-case-creation-automation,103,C4,No completed test of the tool reported,,0,,,0,,,held_out_126,C4,C4,pre_right_of_reply,published_atrs_2026-12-13
+information-commissioners-office-registration-inbox-ai,104,C4,No completed test of the tool reported,,0,,,0,,,held_out_126,C4,C4,pre_right_of_reply,published_atrs_2026-12-13
+insolvency-service-director-conduct-reporting-service-rules-engine,105,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+insolvency-service-redundancy-payment-calculation-engine,106,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+ipo-check-if-you-could-register-your-trade-mark-tool,107,C3b,"Test on prepared cases, or described test",,0,,,2,internal,internal; not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+leeds-city-council-money-information-centre-chatbot,108,C3b,"Test on prepared cases, or described test",,0,,,1,vendor,vendor,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+leeds-city-council-xylo-core,26,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+lgsco-lgsco-chatbot,109,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+london-borough-of-sutton-access-assure-technology-enabled-care,35,C3b,"Test on prepared cases, or described test",,0,,,2,vendor,vendor; not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+maritime-and-coastguard-agency-proview-proctoring-tool,9,C3b,"Test on prepared cases, or described test",,0,,,1,vendor,vendor,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+maritime-and-coastguard-agency-themis,110,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+met-office-weather-and-climate-forecasting,23,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+mhclg-safer-greener-buildings-building-image-recognition-tool,111,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+mining-remediation-authority-experian-commercial-delphi-score,15,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+mod-textio,112,C3b,"Test on prepared cases, or described test",,0,,,1,vendor,vendor,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+moj-aice-chatbot-nova,113,C4,No completed test of the tool reported,,0,,,0,,,apart_36,C4,C4,pre_right_of_reply,published_atrs_2026-12-13
+moj-check-in-with-your-probation-officer-e-supervision,14,C4,No completed test of the tool reported,,0,,,0,,,held_out_126,C4,C4,pre_right_of_reply,published_atrs_2026-12-13
+moj-data-first-splink,114,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+moj-ndelius-contact-log-semantic-search,115,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+moj-polyai-slash-luna,5,C3b,"Test on prepared cases, or described test",,0,,,2,vendor,vendor,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+moj-splink-master-record,116,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+money-and-pensions-service-budget-planner,3,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+money-and-pensions-service-mortgage-affordability-calculator,117,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+money-and-pensions-service-mortgage-repayment-calculator,118,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+money-and-pensions-service-pension-calculator,119,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,apart_36,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+money-and-pensions-service-redundancy-pay-calculator,120,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+national-highways-highways-webchat,25,C3b,"Test on prepared cases, or described test",,0,,,2,internal,internal; not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+natural-england-ai4peat,121,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+natural-england-living-england,122,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+network-rail-digital-assistant,123,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,held_out_126,C3b,C3a,pre_right_of_reply,published_atrs_2026-12-13
+newcastle-city-council-aws-contact-centre-services-amazon-q-and-contact-lens,124,C4,No completed test of the tool reported,,0,,,0,,,held_out_126,C4,C4,pre_right_of_reply,published_atrs_2026-12-13
+newcastle-city-council-magic-notes,125,C3b,"Test on prepared cases, or described test",,0,,,1,vendor,vendor,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+nhs-blood-and-transplant-organ-offering-scheme-algorithms,126,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,apart_36,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+nhs-bsa-residency-checker-for-ehic-slash-ghic-slash-prc,127,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,apart_36,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+nhs-england-nhs-dot-uk-reviews-automoderation-tool,128,C3a,Quantified technical performance in live use,,0,,,1,internal,internal,held_out_126,C3a,C3a,pre_right_of_reply,published_atrs_2026-12-13
+nhsbsa-prescriptions-and-dental-exemption-check,129,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+nice-cochrane-randomised-controlled-trials-rct-classifier,130,C3b,"Test on prepared cases, or described test",,0,,,2,internal,internal; not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+nice-norma-nice-ons-recommendation-matching-algorithm,131,C2a,"Comparative evaluation, no report named",1,1,no,efficiency: favourable,2,not_stated,not_stated,held_out_126,C2a,C2a,pre_right_of_reply,published_atrs_2026-12-13
+nice-priority-screening-algorithm,132,C4,No completed test of the tool reported,,0,,,0,,,held_out_126,C4,C4,pre_right_of_reply,published_atrs_2026-12-13
+ns-and-i-customer-chatbot,133,C3b,"Test on prepared cases, or described test",,0,,,2,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+ns-and-i-polyai,134,C3b,"Test on prepared cases, or described test",,0,,,2,internal,internal; vendor,apart_36,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+oak-national-academy-aila-oaks-ai-lesson-assistant,135,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,apart_36,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+office-for-national-statistics-survey-assist,136,C4,No completed test of the tool reported,,0,,,0,,,held_out_126,C4,C4,pre_right_of_reply,published_atrs_2026-12-13
+office-for-students-teaching-funding-allocations,137,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+office-of-public-guardian-investigations-assistant,138,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,apart_36,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+organisational-listening-tool,139,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+osbc-interest-calculator,140,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+public-sector-fraud-authority-fraud-risk-assessment-accelerator,12,C3b,"Test on prepared cases, or described test",,0,,,3,independent,independent; internal,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+recruit-an-apprentice-ai-vacancy-quality-assurance-api,141,C3b,"Test on prepared cases, or described test",,0,,,1,vendor,vendor,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+royal-armouries-ai-avatar-of-fictional-character-thomas-wardley,142,C3b,"Test on prepared cases, or described test",,0,,,2,internal,internal; vendor,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+salix-finance-fraud-risk-assessment-reviewer,143,C3b,"Test on prepared cases, or described test",,0,,,1,vendor,vendor,apart_36,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+slc-advanced-learning-loans-assessment-rules,144,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+social-care-wales-qualification-chatbot,145,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+standards-and-testing-agency-colossyan-ai-for-voiceovers-and-videos,146,C4,No completed test of the tool reported,,0,,,0,,,held_out_126,C4,C4,pre_right_of_reply,published_atrs_2026-12-13
+standards-and-testing-agency-key-stage-2-test-administration-form-rules,147,C3b,"Test on prepared cases, or described test",,0,,,2,internal,internal; vendor,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+standards-and-testing-agency-llm-ks2-writing-sample-generator,148,C2a,"Comparative evaluation, no report named",1,1,no,efficiency: favourable,2,not_stated,not_stated,apart_36,C2a,C2a,pre_right_of_reply,published_atrs_2026-12-13
+standards-and-testing-agency-reception-baseline-assessment-routing,149,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+student-loans-company-postgraduate-assessment-rules,150,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+survey-summarisation-tool,151,C3b,"Test on prepared cases, or described test",,0,,,2,internal,internal,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+the-crown-prosecution-service-beam-notes,152,C3b,"Test on prepared cases, or described test",,0,,,2,internal,internal; vendor,held_out_126,C2b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+the-crown-prosecution-service-correspondence-drafting-tool,6,C3b,"Test on prepared cases, or described test",,0,,,2,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+the-gambling-commission-illegal-gambling-website-identification-tool,153,C4,No completed test of the tool reported,,0,,,0,,,held_out_126,C4,C2a,pre_right_of_reply,published_atrs_2026-12-13
+the-probation-service-effective-proposal-framework,154,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+trustid,155,C4,No completed test of the tool reported,,0,,,0,,,held_out_126,C4,C4,pre_right_of_reply,published_atrs_2026-12-13
+uk-export-finance-prism-portfolio-risk-simulation-model,156,C3b,"Test on prepared cases, or described test",,0,,,3,independent,independent; internal; not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+uk-heath-security-agency-tb-country-of-birth-support-tool,157,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+ukho-tidal-harmonic-analysis-and-prediction,32,C4,No completed test of the tool reported,,0,,,0,,,held_out_126,C4,C3b,pre_right_of_reply,published_atrs_2026-12-13
+valuation-office-agency-automated-valuation-model,18,C3b,"Test on prepared cases, or described test",,0,,,2,independent,independent; internal,held_out_126,C2a,C2a,pre_right_of_reply,published_atrs_2026-12-13
+warwickshire-county-council-domestic-epc-estimates,158,C3a,Quantified technical performance in live use,,0,,,1,not_stated,not_stated,held_out_126,C3a,C3a,pre_right_of_reply,published_atrs_2026-12-13
+welsh-government-dylun-a-content-design-assistant,159,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+welsh-government-mapping-ancient-woodland-image-segmentation-model,160,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+west-berkshire-council-apply-for-a-larger-rubbish-bin,2,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+west-midlands-police-exploratory-analysis-of-sexual-convictions,161,C3b,"Test on prepared cases, or described test",,0,,,1,internal,internal,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+whitemail-insights-and-vulnerability-scanner,162,C3b,"Test on prepared cases, or described test",,0,,,1,not_stated,not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13
+wilton-park-data-cleaning-tool,31,C3b,"Test on prepared cases, or described test",,0,,,2,internal,internal; not_stated,held_out_126,C3b,C3b,pre_right_of_reply,published_atrs_2026-12-13

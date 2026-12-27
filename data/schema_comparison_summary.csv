@@ -1,0 +1,59 @@
+group,topic,label,current_registers_asking,ATRS4_fields,ATRS4_second_topic,ATRS3_fields,ATRS3_second_topic,ATRS21_fields,ATRS21_second_topic,ATRS11_fields,ATRS11_second_topic,US25_fields,US25_second_topic,US24_fields,US24_second_topic,NL_fields,NL_second_topic,EC_fields,EC_second_topic,EU_fields,EU_second_topic
+Record,record_id,Identifier of the record,4,0,0,1,0,1,0,0,0,1,0,1,0,1,0,1,0,1,0
+Record,record_admin,"Version, language, search words and remarks",2,0,0,4,0,2,0,0,0,0,0,0,0,3,0,4,0,0,0
+Record,record_dates,When the record was published or last changed,2,0,0,3,0,3,0,0,0,0,0,0,0,0,0,4,0,1,0
+Record,name,Name,5,2,0,2,0,2,0,1,0,1,0,1,0,1,0,1,0,1,0
+Record,summary,Short description,4,2,0,2,0,2,0,1,0,0,0,0,0,1,0,1,0,1,0
+Record,links,"Web page, source or further documents",4,1,0,1,0,1,0,1,0,0,0,0,0,2,0,4,0,3,0
+Record,contact,Contact point,4,1,0,1,0,1,0,1,0,1,0,1,0,1,0,3,0,0,0
+Who,body,Responsible body,5,2,0,2,0,2,0,1,0,2,0,1,0,1,0,1,0,1,0
+Who,body_type,Kind of body,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+Who,owner,"Unit, team or person accountable",3,2,0,2,0,2,0,2,0,1,0,1,0,0,0,1,0,0,0
+Who,place,Place or region,3,1,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,4,0
+Who,policy_area,Policy area or function,4,0,0,1,0,0,0,0,0,1,0,1,0,1,0,1,0,3,0
+Who,supplier,Supplier's name or number,4,2,0,2,0,2,0,2,0,1,0,0,0,1,0,0,0,4,0
+Who,origin,"Bought, built in-house or both; the supplier's part",4,2,0,2,0,2,0,1,0,1,0,1,0,0,1,0,0,1,0
+Who,contract,Procurement route or funding,2,1,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,4,0
+Use,purpose,"Purpose, problem or kind of application",5,0,2,1,1,1,1,1,1,1,0,1,0,1,1,1,1,1,0
+Use,benefit,Expected benefit,5,1,0,1,0,1,0,1,0,1,0,0,1,0,1,0,2,18,0
+Use,previous_process,What the tool replaced,1,1,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+Use,alternatives,"Alternatives considered, or why the tool is justified",3,1,0,1,0,1,0,1,0,0,0,0,0,1,0,2,0,0,0
+Use,process,Place in a process or decision,3,1,0,1,0,1,0,1,0,0,0,2,0,0,0,2,0,1,0
+Use,people,How the public meets the tool,3,0,0,0,0,0,0,0,0,0,0,2,0,0,1,1,0,1,0
+Use,input,Input,2,2,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+Use,output,Output,3,2,1,2,0,1,0,1,0,1,0,1,0,0,2,0,0,0,0
+Use,human_review,Human review or intervention,4,1,0,1,0,1,0,1,0,1,0,0,1,1,0,1,0,0,0
+Use,scale,How often and how widely it is used,1,1,0,1,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
+Use,training,Training of the people who use it,2,1,0,1,0,1,0,1,0,1,0,0,0,0,0,0,0,0,0
+Use,appeal,"Appeal, objection or opting out",3,1,0,1,0,1,0,1,0,1,0,2,0,0,0,1,0,0,0
+Use,notice,"Notice to, or consultation of, the people affected",1,0,0,0,0,0,0,0,0,1,0,2,0,0,0,0,0,0,0
+Use,legal_basis,Legal basis,2,0,0,0,0,0,0,0,0,0,0,0,0,3,0,1,0,0,0
+Stage,stage,Stage,5,1,0,2,0,2,0,1,0,1,0,1,0,1,0,1,0,1,0
+Stage,start_date,Date of start,3,0,0,0,0,0,0,0,0,1,0,3,0,1,0,0,0,1,0
+Stage,end_date,Date of end,2,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,1,0
+Stage,maintenance,Maintenance and review schedule,1,1,0,1,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
+Technique,technique_class,"Class of technique, from a closed list",3,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,7,0
+Technique,method,"Method or type of model, in words",4,1,1,1,1,1,0,1,0,0,0,0,0,0,1,1,0,1,0
+Technique,how_it_works,How the tool works,3,2,0,2,0,2,0,1,0,0,0,0,0,1,0,1,0,0,0
+Technique,components,The models inside the tool,1,2,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Technique,model_identity,Name and version of the model,1,2,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Technique,code,Source code and open components,4,0,0,0,0,0,0,0,0,2,0,2,0,1,0,1,0,2,0
+Technique,off_the_shelf,Whether it is an off-the-shelf product,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+Technique,infrastructure,The body's own tooling for development,0,0,0,0,0,0,0,0,0,0,0,6,0,0,0,0,0,0,0
+Data,training_data,Data used to develop the tool,4,26,0,8,0,4,0,4,0,2,0,1,0,0,3,1,0,0,0
+Data,live_data,Data used in operation,4,2,0,0,0,0,4,0,4,0,1,0,0,3,0,2,0,0,0
+Data,personal_data,Personal or sensitive data,3,3,0,1,0,0,1,0,1,2,0,2,0,1,1,0,0,0,0
+Data,data_quality,"Completeness, cleaning and bias of the data",2,4,0,2,0,2,0,0,0,0,0,1,0,0,0,1,0,0,0
+Data,data_access,"Access, sharing and storage",1,7,0,3,0,3,0,3,0,0,0,0,0,0,0,0,0,0,0
+Risk,risk_class,Risk or impact class,3,0,0,0,0,0,0,0,0,2,0,1,0,1,0,1,0,0,0
+Risk,impact_assessment,Impact assessments,4,1,0,1,0,1,0,4,0,2,0,2,0,3,0,4,0,0,0
+Risk,risks,Risks and how they are reduced,4,1,0,1,0,1,0,3,0,1,0,2,0,1,0,2,0,0,0
+Risk,approval,"Authorisations, waivers and withholding",1,0,0,0,0,0,0,0,0,3,0,3,0,0,0,0,0,0,0
+Evidence,performance,Technical performance,2,1,0,1,0,1,0,0,0,0,0,1,1,0,0,1,1,0,0
+Evidence,testing,Whether the tool was tested,2,0,1,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0
+Evidence,independent_check,Whether someone independent reviewed it,1,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0
+Evidence,monitoring,Monitoring in use,2,0,0,0,0,0,0,0,0,1,0,1,0,0,0,1,0,0,0
+Asked by none,measured_effect,"A measured effect of the tool in use, its size, or a comparison with another way of doing the task",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Asked by none,evaluation,"Who evaluated its effect, by what design, or where the evaluation can be read",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Asked by none,cost,"What the tool cost to buy, build or run",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Asked by none,assistant_or_embedded,"Whether the entry is a general assistant, or AI inside an ordinary product",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
