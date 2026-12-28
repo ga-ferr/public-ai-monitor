@@ -6,6 +6,7 @@ authors:
   - family-names: "Ferretti"
     given-names: "Gabriele"
 version: "v0.1-alpha"
+doi: "10.5281/zenodo.25700985"
 date-released: "2026-12-28"
 license: "CC-BY-4.0"
 repository-code: "https://github.com/ga-ferr/public-ai-monitor"

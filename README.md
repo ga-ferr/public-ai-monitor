@@ -95,7 +95,7 @@ The Public AI Monitor is an independent research project led by Gabriele Ferrett
 
 > Ferretti, G. (2026). *The Public AI Monitor (v0.1-alpha): Methodology and Exploratory Audit of the UK Algorithmic Transparency Recording Standard*. Pre-release consultation draft, December 2026. https://github.com/ga-ferr/public-ai-monitor
 
-DOI: to be assigned by Zenodo when the tagged release is archived. Until then, please cite the version (`v0.1-alpha`) and the repository address.
+DOI: [10.5281/zenodo.25700985](https://doi.org/10.5281/zenodo.25700985)
 
 - **Code** under `production/`: MIT License.
 - **Data, charts, website and Working Paper:** Creative Commons Attribution 4.0 International (CC BY 4.0).
